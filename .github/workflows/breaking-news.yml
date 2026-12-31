@@ -1,0 +1,33 @@
+name: Veille Breaking News Rugby (Quasi Temps Réel)
+
+on:
+  schedule:
+    # Surveillance continue indépendante du cycle 2h
+    - cron: '*/15 * * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  breaking:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+      - name: Setup Node.js 22
+        uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+      - name: Install dependencies
+        run: npm ci
+      - name: Collecter Breaking News presse rugby
+        run: npm run collect:breaking
+      - name: Publier les nouvelles dépêches
+        run: |
+          git config user.name "ovalia-bot"
+          git config user.email "ovalia-bot@users.noreply.github.com"
+          git add public/data/breaking.json public/data/feed-health.json
+          git diff --staged --quiet || git commit -m "chore(breaking): nouvelles dépêches presse rugby"
+          git push

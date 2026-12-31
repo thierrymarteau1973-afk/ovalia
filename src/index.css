@@ -1,0 +1,89 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    color-scheme: dark;
+    background-color: #0E0E10;
+    color: #F4F4F5;
+    font-family: 'Inter', 'Segoe UI', system-ui, -apple-system, sans-serif;
+  }
+
+  /* Scrollbar style Twitch sombre */
+  ::-webkit-scrollbar {
+    width: 6px;
+    height: 6px;
+  }
+  ::-webkit-scrollbar-track {
+    background: #0E0E10;
+  }
+  ::-webkit-scrollbar-thumb {
+    background: #2D2D35;
+    border-radius: 9999px;
+  }
+  ::-webkit-scrollbar-thumb:hover {
+    background: #00A8FF;
+  }
+}
+
+/* Animation Infoline Breaking News (définie ici pour ne jamais être purgée par Tailwind) */
+@keyframes ovaliaTicker {
+  0% {
+    transform: translateX(0%);
+  }
+  100% {
+    transform: translateX(-50%);
+  }
+}
+
+/* Bandeau Infoline : défilement lent accessible (difficultés de lecture / malvoyants) + pause au survol/focus */
+.breaking-ticker-track {
+  display: flex;
+  width: max-content;
+  animation: ovaliaTicker 160s linear infinite;
+  will-change: transform;
+}
+
+.breaking-ticker-container:hover .breaking-ticker-track,
+.breaking-ticker-container:focus-within .breaking-ticker-track {
+  animation-play-state: paused;
+}
+
+/* Volet mécanique aéroport (Split-Flap Display) */
+.split-flap-cell {
+  perspective: 400px;
+  position: relative;
+  background: linear-gradient(180deg, #1A1B20 0%, #111216 49%, #090A0D 50%, #16171C 100%);
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.12), 0 3px 10px rgba(0, 0, 0, 0.7);
+}
+
+.split-flap-cell::after {
+  content: '';
+  position: absolute;
+  left: 0;
+  right: 0;
+  top: 50%;
+  height: 1.5px;
+  background: rgba(0, 0, 0, 0.85);
+  box-shadow: 0 1px 0 rgba(255, 255, 255, 0.08);
+  pointer-events: none;
+}
+
+/* Style Twitch broadcast card glow */
+.twitch-card {
+  background: linear-gradient(145deg, #18181B 0%, #121216 100%);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  transition: transform 180ms ease, border-color 180ms ease, box-shadow 180ms ease;
+}
+
+.twitch-card:hover {
+  transform: translateY(-2px);
+  border-color: rgba(0, 168, 255, 0.65);
+  box-shadow: 0 8px 28px -6px rgba(0, 168, 255, 0.35);
+}
+
+.twitch-card-yellow:hover {
+  border-color: rgba(255, 214, 0, 0.75);
+  box-shadow: 0 8px 28px -6px rgba(255, 214, 0, 0.32);
+}

@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-label="Logo OVALIA">
+  <defs>
+    <radialGradient id="bg" cx="50%" cy="45%" r="60%">
+      <stop offset="0%" stop-color="#1A2234" />
+      <stop offset="100%" stop-color="#0E0E10" />
+    </radialGradient>
+    <linearGradient id="ballGrad" x1="15%" y1="15%" x2="85%" y2="85%">
+      <stop offset="0%" stop-color="#272D3D" />
+      <stop offset="50%" stop-color="#121620" />
+      <stop offset="100%" stop-color="#0A0D14" />
+    </linearGradient>
+    <linearGradient id="elec" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#38BDF8" />
+      <stop offset="100%" stop-color="#00A8FF" />
+    </linearGradient>
+    <linearGradient id="gold" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#FFF066" />
+      <stop offset="55%" stop-color="#FFD600" />
+      <stop offset="100%" stop-color="#C99A00" />
+    </linearGradient>
+    <filter id="glowBlue" x="-25%" y="-25%" width="150%" height="150%">
+      <feGaussianBlur stdDeviation="7" result="blur" />
+      <feMerge>
+        <feMergeNode in="blur" />
+        <feMergeNode in="SourceGraphic" />
+      </feMerge>
+    </filter>
+  </defs>
+  <rect width="512" height="512" rx="96" fill="url(#bg)" />
+  <rect x="14" y="14" width="484" height="484" rx="84" fill="none" stroke="#00A8FF" stroke-opacity="0.35" stroke-width="4" />
+  <g transform="translate(256 256) rotate(-28)">
+    <ellipse cx="0" cy="0" rx="205" ry="122" fill="url(#ballGrad)" stroke="url(#elec)" stroke-width="8" filter="url(#glowBlue)" />
+    <path d="M -185 -38 Q 0 -92 185 -38" fill="none" stroke="#00A8FF" stroke-width="5" stroke-opacity="0.85" />
+    <path d="M -185 38 Q 0 92 185 38" fill="none" stroke="#00A8FF" stroke-width="5" stroke-opacity="0.85" />
+    <path d="M -145 -86 Q -110 0 -145 86" fill="none" stroke="#FFD600" stroke-width="5" stroke-opacity="0.9" />
+    <path d="M 145 -86 Q 110 0 145 86" fill="none" stroke="#FFD600" stroke-width="5" stroke-opacity="0.9" />
+    <text x="0" y="18" text-anchor="middle" fill="url(#gold)" font-family="Georgia, 'Times New Roman', serif" font-weight="900" font-size="56" letter-spacing="8">OVALIA</text>
+  </g>
+</svg>
