@@ -1,6 +1,32 @@
 {
-  "updatedAt": "2026-12-31T15:48:56.050Z",
+  "updatedAt": "2026-12-31T16:38:50.045Z",
   "articles": [
+    {
+      "id": "rugbyrama-xllI7uo7tgSWhs",
+      "title": "Top 14 - 66 % de victoires, une charnière qui retrouve des couleurs : cinq raisons d'espérer pour La Rochelle avant de recevoir le leader du championnat",
+      "summary": "Longtemps, Pau aurait abordé ce déplacement à Marcel-Deflandre en outsider. Cette fois, la Section se présentera en leader, tandis que La Rochelle cherche à se relancer. Les Maritimes ont pourtant quelques raisons...",
+      "source": "Rugbyrama",
+      "url": "https://www.rugbyrama.fr/2026/12/31/top-14-66-de-victoires-une-charniere-qui-retrouve-des-couleurs-cinq-raisons-desperer-pour-la-rochelle-avant-de-recevoir-le-leader-du-championnat-13726327.php",
+      "publishedAt": "2026-12-31T16:11:47.000Z",
+      "category": "presse",
+      "competition": "general",
+      "audioUrl": "https://images.rugbyrama.fr/api/v1/images/view/6b3663b9450ba9958404d6b8/standard/image.jpg?v=12",
+      "tags": [
+        "top14"
+      ]
+    },
+    {
+      "id": "rugbyrama-1a4qcaA-3gs4ly",
+      "title": "Insolite - \"Justice pour Jordie !\" Sept ans après son expulsion, Barrett retrouve le stade de sa mésaventure",
+      "summary": "En 2019, Jordie Barrett avait écopé de 24 heures d’interdiction de stade pour avoir terminé sa bière dans les tribunes du Melbourne Cricket Ground. Ce lundi, les supporters néo-zélandais lui ont rendu un hommage pour...",
+      "source": "Rugbyrama",
+      "url": "https://www.rugbyrama.fr/2026/12/31/insolite-justice-pour-jordie-sept-ans-apres-son-expulsion-barrett-retrouve-le-stade-de-sa-mesaventure-13726502.php",
+      "publishedAt": "2026-12-31T16:00:15.000Z",
+      "category": "presse",
+      "competition": "general",
+      "audioUrl": "https://images.rugbyrama.fr/api/v1/images/view/6b3667070963b3e6080b534e/standard/image.jpg?v=9",
+      "tags": []
+    },
     {
       "id": "ladepeche-rugby-81Es77aBINfo6p",
       "title": "Stade Toulousain : \"Je pense que j'étais l'ennemi public numéro un de Toulouse et ses environs\" Ugo Mola revient sur ses difficultés quand il a pris la succession de Guy Novès",
@@ -2114,21 +2140,6 @@
       ]
     },
     {
-      "id": "rugbyrama-s_wg9UOd2ybZqb",
-      "title": "Top 14 - Vannes frappe un grand coup dans la course au maintien en s'offrant le scalp de La Rochelle !",
-      "summary": "Quelle rencontre à La Rabine ! Le RCV, porté par un énorme Ioane Iashagashvili et à la faveur de deux essais marqués à l'heure de jeu, s'est imposé face à La Rochelle sur le score de 32 à 30. Les Bretons frappent un...",
-      "source": "Rugbyrama",
-      "url": "https://www.rugbyrama.fr/2026/12/27/top-14-vannes-frappe-un-grand-coup-dans-la-course-au-maintien-en-soffrant-le-scalp-de-la-rochelle-13721648.php",
-      "publishedAt": "2026-12-27T18:26:53.000Z",
-      "category": "presse",
-      "competition": "general",
-      "audioUrl": "https://images.rugbyrama.fr/api/v1/images/view/6b313d225bcdbd6e2609524f/standard/image.jpg?v=3",
-      "tags": [
-        "top14",
-        "france"
-      ]
-    },
-    {
       "id": "rugbyrama-pNExUeN-2u4hTr",
       "title": "Top 14 - \"Les joueurs ont répondu comme des adultes\", se satisfait Yannick Bru après la large victoire de l'UBB à Castres",
       "summary": "Après la large victoire des siens à Castres (17-45), Yannick Bru était forcément satisfait de la prestation des siens. Le manager girondin a salué la réponse de ses hommes après la lourde défaite contre Pau la semaine...",
@@ -2208,20 +2219,6 @@
       "category": "presse",
       "competition": "general",
       "audioUrl": "https://images.rugbyrama.fr/api/v1/images/view/6b31457b08e40aa9df0493c6/standard/image.jpg?v=1",
-      "tags": [
-        "top14"
-      ]
-    },
-    {
-      "id": "rugbyrama-uIrO2Ag1SBqznR",
-      "title": "Top 14 - Perpignan s'impose contre Lyon après une fin de match irrespirable !",
-      "summary": "Perpignan a mis fin à sa série de six revers de rang à Aimé-Giral en Top 14 ! Les Catalans ont dominé Lyon 17-15 après une fin de match irrespirable. Les coéquipiers de Baptiste Couilloud, de leur côté, pourront...",
-      "source": "Rugbyrama",
-      "url": "https://www.rugbyrama.fr/2026/12/27/top-14-perpignan-simpose-contre-lyon-apres-une-fin-de-match-irrespirable-13721639.php",
-      "publishedAt": "2026-12-27T17:38:27.000Z",
-      "category": "presse",
-      "competition": "general",
-      "audioUrl": "https://images.rugbyrama.fr/api/v1/images/view/6b3135ffdfaf0420f0026a32/standard/image.jpg?v=3",
       "tags": [
         "top14"
       ]

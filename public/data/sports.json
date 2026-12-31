@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2026-12-31T15:48:56.069Z",
-  "season": "2025-2026",
+  "updatedAt": "2026-12-31T16:38:50.054Z",
+  "season": "2026-2027",
   "competitions": {
     "top14": {
       "competitionId": "top14",
-      "season": "2025-2026",
-      "updatedAt": "2026-12-31T15:48:56.069Z",
+      "season": "2026-2027",
+      "updatedAt": "2026-12-31T16:38:50.054Z",
       "sourceName": "LNR Top 14 / ESPN Rugby",
       "sourceUrl": "https://top14.lnr.fr/",
       "results": [],
@@ -319,8 +319,8 @@
     },
     "prod2": {
       "competitionId": "prod2",
-      "season": "2025-2026",
-      "updatedAt": "2026-12-31T15:48:56.069Z",
+      "season": "2026-2027",
+      "updatedAt": "2026-12-31T16:38:50.054Z",
       "sourceName": "LNR Pro D2",
       "sourceUrl": "https://prod2.lnr.fr/",
       "results": [],
@@ -331,8 +331,8 @@
     },
     "elite1": {
       "competitionId": "elite1",
-      "season": "2025-2026",
-      "updatedAt": "2026-12-31T15:48:56.069Z",
+      "season": "2026-2027",
+      "updatedAt": "2026-12-31T16:38:50.054Z",
       "sourceName": "FFR Compétitions — Élite 1 Féminine",
       "sourceUrl": "https://competitions.ffr.fr/competitions/elite-1-feminine.html",
       "results": [],
@@ -343,8 +343,8 @@
     },
     "elite2": {
       "competitionId": "elite2",
-      "season": "2025-2026",
-      "updatedAt": "2026-12-31T15:48:56.069Z",
+      "season": "2026-2027",
+      "updatedAt": "2026-12-31T16:38:50.054Z",
       "sourceName": "FFR Compétitions — Élite 2 Féminine",
       "sourceUrl": "https://competitions.ffr.fr/competitions/elite-2-feminine.html",
       "results": [],
@@ -355,8 +355,8 @@
     },
     "champions-cup": {
       "competitionId": "champions-cup",
-      "season": "2025-2026",
-      "updatedAt": "2026-12-31T15:48:56.069Z",
+      "season": "2026-2027",
+      "updatedAt": "2026-12-31T16:38:50.054Z",
       "sourceName": "EPCR Champions Cup",
       "sourceUrl": "https://www.epcrugby.com/champions-cup/",
       "results": [],
@@ -720,8 +720,8 @@
     },
     "challenge-cup": {
       "competitionId": "challenge-cup",
-      "season": "2025-2026",
-      "updatedAt": "2026-12-31T15:48:56.069Z",
+      "season": "2026-2027",
+      "updatedAt": "2026-12-31T16:38:50.054Z",
       "sourceName": "EPCR Challenge Cup",
       "sourceUrl": "https://www.epcrugby.com/challenge-cup/",
       "results": [],
@@ -1018,7 +1018,7 @@
   "france": {
     "xv-masculin": {
       "teamId": "xv-masculin",
-      "updatedAt": "2026-12-31T15:48:56.069Z",
+      "updatedAt": "2026-12-31T16:38:50.054Z",
       "sourceName": "FFR / Six Nations / World Rugby",
       "sourceUrl": "https://www.ffr.fr/equipe-de-france/rugby-a-xv/xv-de-france-masculin",
       "worldRugbyRank": null,
@@ -1129,7 +1129,7 @@
     },
     "xv-feminin": {
       "teamId": "xv-feminin",
-      "updatedAt": "2026-12-31T15:48:56.069Z",
+      "updatedAt": "2026-12-31T16:38:50.054Z",
       "sourceName": "FFR — XV de France Féminin",
       "sourceUrl": "https://www.ffr.fr/equipe-de-france/rugby-a-xv/xv-de-france-feminin",
       "worldRugbyRank": null,
@@ -1139,7 +1139,7 @@
     },
     "france-u20": {
       "teamId": "france-u20",
-      "updatedAt": "2026-12-31T15:48:56.069Z",
+      "updatedAt": "2026-12-31T16:38:50.054Z",
       "sourceName": "FFR — France moins 20 ans",
       "sourceUrl": "https://www.ffr.fr/equipe-de-france/rugby-a-xv/france-moins-20-ans",
       "worldRugbyRank": null,
