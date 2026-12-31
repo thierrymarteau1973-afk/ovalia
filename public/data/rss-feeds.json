@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-31T16:38:50.045Z",
+  "updatedAt": "2026-12-31T18:33:06.415Z",
   "articles": [
     {
       "id": "rugbyrama-xllI7uo7tgSWhs",
@@ -2542,20 +2542,6 @@
       ]
     },
     {
-      "id": "rmc-rugby-bB4jmcyyT57LOw",
-      "title": "Fabien Galthié",
-      "summary": "Fabien Galthié est né le 20 mars 1969 à Cahors. Ancien rugbymen international français de rugby à XV, il évoluait au poste de demi de mêlée. Il est actuellement le sélectionneur de l’Equipe de France depuis 2019 après avoir entraîné notamment le Stade français et Montpellier.",
-      "source": "RMC Sport Rugby",
-      "url": "https://rmcsport.bfmtv.com/rugby/fabien-galthie_DN-202108310597.html",
-      "publishedAt": "2026-12-25T16:41:45.000Z",
-      "category": "presse",
-      "competition": "general",
-      "audioUrl": "https://io-fsly-bfmtv.cdn.nextradiotv.com/UYDriF9v61mkXKFIioZJ5I2mWGU=/0x0:1968x1107/800x0/images/Fabien-Galthie-France-990364.jpg",
-      "tags": [
-        "france"
-      ]
-    },
-    {
       "id": "rmc-rugby-E-YYl3lkHDWsuC",
       "title": "\"Tu touchais combien chez eux?\": quand Fabien Galthié appelait Thierry Lacroix avant de devenir consultant pour France Télévisions",
       "summary": "Dans un rare entretien accordé à L'Équipe, Thierry Lacroix a révélé avoir reçu un appel de Fabien Galthié dès son départ de France Télévisions en 2007, dont il avait été le consultant phare, lui demandant son salaire avant de prendre sa place.",
@@ -2565,6 +2551,20 @@
       "category": "presse",
       "competition": "general",
       "audioUrl": "https://io-fsly-bfmtv.cdn.nextradiotv.com/twcsE4yi9OzSGtMrN77bCwJg-Vc=/0x106:2048x1258/800x0/images/Fabien-Galthie-le-29-novembre-2026-2401660.jpg",
+      "tags": [
+        "france"
+      ]
+    },
+    {
+      "id": "rmc-rugby-bB4jmcyyT57LOw",
+      "title": "Fabien Galthié",
+      "summary": "Fabien Galthié est né le 20 mars 1969 à Cahors. Ancien rugbymen international français de rugby à XV, il évoluait au poste de demi de mêlée. Il est actuellement le sélectionneur de l’Equipe de France depuis 2019 après avoir entraîné notamment le Stade français et Montpellier.",
+      "source": "RMC Sport Rugby",
+      "url": "https://rmcsport.bfmtv.com/rugby/fabien-galthie_DN-202108310597.html",
+      "publishedAt": "2026-12-25T16:41:45.000Z",
+      "category": "presse",
+      "competition": "general",
+      "audioUrl": "https://io-fsly-bfmtv.cdn.nextradiotv.com/UYDriF9v61mkXKFIioZJ5I2mWGU=/0x0:1968x1107/800x0/images/Fabien-Galthie-France-990364.jpg",
       "tags": [
         "france"
       ]
