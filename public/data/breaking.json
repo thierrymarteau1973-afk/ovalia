@@ -1,6 +1,22 @@
 {
-  "updatedAt": "2027-01-01T20:44:56.562Z",
+  "updatedAt": "2027-01-01T21:18:38.667Z",
   "items": [
+    {
+      "id": "breaking-rugbyrama-F3MTKtAQ5wTRzA",
+      "title": "Pro D2 - \"Qualifier Nice de mercenaires, c'est un peu facile, je trouve\" : Étienne Falgoux se livre sur son départ de Clermont et son arrivée à Nissa Rugby",
+      "summary": "Étienne Falgoux en rigole : jamais, à Clermont, il n'aurait pu se promener en short et en tee-shirt au mois de décembre. Assis au soleil, le pilier gauche international français (trois capes) s'est confié sur son...",
+      "source": "Rugbyrama",
+      "url": "https://www.rugbyrama.fr/2027/01/01/pro-d2-qualifier-nice-de-mercenaire-cest-un-peu-facile-je-trouve-etienne-falgoux-se-livre-sur-son-depart-de-clermont-et-son-arrivee-a-nissa-rugby-13718795.php",
+      "publishedAt": "2027-01-01T21:14:24.000Z"
+    },
+    {
+      "id": "breaking-lequipe-n1_qW5pDyEH7RQ",
+      "title": "La Section Paloise a-t-elle franchi un cap ?",
+      "summary": "",
+      "source": "L'Équipe Rugby",
+      "url": "https://www.lequipe.fr/collection/podcasts/serie/crunch/#at_medium=RSS_feeds",
+      "publishedAt": "2027-01-01T20:57:00.000Z"
+    },
     {
       "id": "breaking-lequipe-9HVGhoEQEHcfJB",
       "title": "Clément Fontaine, l'ancien joueur de Nationale qui cherche un club... sur LinkedIn : « Ça ne vous tombe pas dessus tout seul, il faut mettre son ego de côté »",
@@ -16,14 +32,6 @@
       "source": "La Dépêche Rugby XV",
       "url": "https://www.ladepeche.fr/2027/01/01/stade-toulousain-une-charniere-graou-mallia-marchand-capitaine-willis-sur-le-banc-decouvrez-la-composition-des-rouge-et-noir-pour-defier-bayonne-a-13727452.php",
       "publishedAt": "2027-01-01T18:59:51.000Z"
-    },
-    {
-      "id": "breaking-rugbyrama-F3MTKtAQ5wTRzA",
-      "title": "Pro D2 - \"Qualifier Nice de mercenaire, c'est un peu facile, je trouve\" : Étienne Falgoux se livre sur son départ de Clermont et son arrivée à Nissa Rugby",
-      "summary": "Étienne Falgoux en rigole : jamais, à Clermont, il n'aurait pu se promener en short et en tee-shirt au mois de décembre. Assis au soleil, le pilier gauche international français (trois capes) s'est confié sur son...",
-      "source": "Rugbyrama",
-      "url": "https://www.rugbyrama.fr/2027/01/01/pro-d2-qualifier-nice-de-mercenaire-cest-un-peu-facile-je-trouve-etienne-falgoux-se-livre-sur-son-depart-de-clermont-et-son-arrivee-a-nissa-rugby-13718795.php",
-      "publishedAt": "2027-01-01T18:56:02.000Z"
     },
     {
       "id": "breaking-lequipe-BnWp7sqHooZ0jx",
@@ -146,20 +154,12 @@
       "publishedAt": "2027-01-01T13:24:25.000Z"
     },
     {
-      "id": "breaking-rugbyrama-xIekYDx2uC7aZQ",
-      "title": "Top 14 - \"Certains jeunes ont pris des claques, cela fait du bien à tout le monde !\" affirme Baptiste Jauneau avant Clermont - Vannes",
-      "summary": "Baptiste Jauneau et les Clermontois veulent démarrer l'année en trombe face à Vannes (samedi, 16h35). Le capitaine des Jaunards n'a pas manqué de souligner l'excellent travail de ses plus jeunes partenaires, qui ont...",
+      "id": "breaking-rugbyrama-tB_SBvPUXZzM5W",
+      "title": "Top 14 - \"50 heures spéciales, comme un véritable déclic\" : pour O’Gara, Noël n’était finalement pas \"détruit\"",
+      "summary": "Dans sa dernière chronique pour le Irish Examiner, le manager rochelais s’est épanché sur la période des fêtes. Alors qu’il était peu enclin à quitter La Rochelle pour les célébrations, il est finalement rentré en...",
       "source": "Rugbyrama",
-      "url": "https://www.rugbyrama.fr/2027/01/01/top-14-certains-jeunes-ont-pris-des-claques-cela-fait-du-bien-a-tout-le-monde-affirme-baptiste-jauneau-avant-clermont-vannes-13727229.php",
-      "publishedAt": "2027-01-01T12:31:02.000Z"
-    },
-    {
-      "id": "breaking-rugbyrama--UNlfB_pbl1w2s",
-      "title": "Top 14 - Toulouse trébuche, La Rochelle s'embourbe... Nos pronostics pour la quatorzième journée de championnat",
-      "summary": "De jolis duels sont au programme ce week-end et pour démarrer l'année ! Le Top 14 offrira un alléchant La Rochelle - Pau samedi à 14h30. S'ensuivront en affiches de la journée Bayonne - Toulouse samedi soir et Toulon ...",
-      "source": "Rugbyrama",
-      "url": "https://www.rugbyrama.fr/2027/01/01/top-14-toulouse-trebuche-la-rochelle-sembourbe-nos-pronostics-pour-la-quatorzieme-journee-de-championnat-13726281.php",
-      "publishedAt": "2027-01-01T11:01:02.000Z"
+      "url": "https://www.rugbyrama.fr/2027/01/01/top-14-50-heures-speciales-comme-un-veritable-declic-pour-ogara-noel-netait-finalement-pas-detruit-13727201.php",
+      "publishedAt": "2027-01-01T13:22:38.000Z"
     }
   ]
 }
