@@ -1,6 +1,110 @@
 {
-  "updatedAt": "2027-01-01T14:40:42.753Z",
+  "updatedAt": "2027-01-01T16:37:25.951Z",
   "articles": [
+    {
+      "id": "sudouest-rugby-BU-sE-0ZV4GIZT",
+      "title": "Comptes de campagne. « Pour moi, le risque d’inéligibilité est de 100 % » : Serge Blanco sur la sellette, quels scénarios se dessinent ?",
+      "summary": "Trois semaines de retard pourraient lui coûter son fauteuil : pour avoir déposé ses comptes de campagne hors délai, le maire de Biarritz, Serge Blanco, se retrouve sur la sellette et risque jusqu’à trois",
+      "source": "Sud Ouest Rugby",
+      "url": "https://www.sudouest.fr/pyrenees-atlantiques/biarritz/comptes-de-campagne-pour-moi-le-risque-d-ineligibilite-est-de-100-serge-blanco-sur-la-sellette-quels-scenarios-se-dessinent-32056937.php",
+      "publishedAt": "2027-01-01T16:25:00.000Z",
+      "category": "presse-regionale",
+      "competition": "general",
+      "tags": []
+    },
+    {
+      "id": "rugbyrama--9qyEirEg5Dvt0",
+      "title": "Top 14 - \"Parfois, ça ne fonctionne pas comme on le souhaiterai\" : à Toulouse, une équation offensive à régler avant Bayonne",
+      "summary": "La phase aller du Stade toulousain présente de grandes similitudes avec la précédente. La principale différence réside dans son efficacité dans les zones de marque.",
+      "source": "Rugbyrama",
+      "url": "https://www.rugbyrama.fr/2027/01/01/top-14-parfois-ca-ne-fonctionne-pas-comme-on-le-souhaiterai-a-toulouse-une-equation-offensive-a-regler-avant-bayonne-13724937.php",
+      "publishedAt": "2027-01-01T16:01:03.000Z",
+      "category": "presse",
+      "competition": "general",
+      "audioUrl": "https://images.rugbyrama.fr/api/v1/images/view/6b34c3acf62518738f0ccd9f/standard/image.jpg?v=4",
+      "tags": [
+        "top14"
+      ]
+    },
+    {
+      "id": "lequipe-rugby-bdmIcT_FeTwLmo",
+      "title": "Les 10 événements marquants de 2027 : les Bleus du rugby espèrent enfin conquérir leur première couronne mondiale en Australie",
+      "summary": "De janvier à décembre, le calendrier sportif de 2027 ne va pas manquer d'événements marquants. La Coupe du monde de rugby, organisée en Australie du 1er octobre au 13 novembre, en fait évidemment partie.",
+      "source": "L'Équipe Rugby",
+      "url": "https://www.lequipe.fr/Rugby/Actualites/Les-10-evenements-marquants-de-2027-les-bleus-du-rugby-esperent-enfin-conquerir-leur-premiere-couronne-mondiale-en-australie/1754055#at_medium=RSS_feeds",
+      "publishedAt": "2027-01-01T15:59:00.000Z",
+      "category": "presse",
+      "competition": "general",
+      "audioUrl": "https://medias.lequipe.fr/img-photo-jpg/antoine-dupont-et-les-bleus-ne-viseront-rien-d-autre-que-le-titre-mondial-en-fin-d-annee-a-mounic-l-equipe/1500000002693617/0:0,1999:1333-828-552-75/ebefa.jpg",
+      "tags": [
+        "france"
+      ]
+    },
+    {
+      "id": "sudouest-landes-MZk6n7mU0PBP4b",
+      "title": "Landes : Naës est le premier bébé de l’année 2027",
+      "summary": "Naës Christophe-Lapeyre est né ce vendredi 1er janvier, à 3 h 19, à la maternité de Dax. Il est le premier bébé né dans les Landes en 2027",
+      "source": "Sud Ouest Landes",
+      "url": "https://www.sudouest.fr/landes/dax/landes-naes-est-le-premier-bebe-landais-de-l-annee-2027-32080661.php",
+      "publishedAt": "2027-01-01T15:55:51.000Z",
+      "category": "presse-locale",
+      "competition": "general",
+      "clubSlug": "stade-montois",
+      "tags": []
+    },
+    {
+      "id": "rugbyrama-IgrSREbdD93_Lh",
+      "title": "XV de France. À dix mois du Mondial en Australie, quel programme pour les Bleus du XV de France en 2027",
+      "summary": "En 2027, les Bleus auront pour objectif de ramener le titre suprême, celui de champion du monde. D'ici là, se déroulera un Tournoi des 6 Nations toujours important et une préparation millimétrée dont nous vous...",
+      "source": "Rugbyrama",
+      "url": "https://www.rugbyrama.fr/2027/01/01/xv-de-france-a-dix-mois-du-mondial-en-australie-quel-programme-pour-les-bleus-du-xv-de-france-en-2027-13727224.php",
+      "publishedAt": "2027-01-01T15:26:28.000Z",
+      "category": "presse",
+      "competition": "general",
+      "audioUrl": "https://images.rugbyrama.fr/api/v1/images/view/6b37a2ef4a1de32a610da26e/standard/image.jpg?v=5",
+      "tags": [
+        "france"
+      ]
+    },
+    {
+      "id": "sudouest-landes-uBoLFGQMuRTuYo",
+      "title": "Tempête Éric dans les Landes : un épisode pluvieux exceptionnel et des rafales de vent à 115 km/h à Biscarrosse",
+      "summary": "Ce sont les deux tiers du nord des Landes qui sont particulièrement touchés par les précipitations. Ce vendredi 1er janvier après-midi, aucun dégât majeur n’est à déplorer",
+      "source": "Sud Ouest Landes",
+      "url": "https://www.sudouest.fr/landes/biscarrosse/tempete-eric-dans-les-landes-un-episode-pluvieux-exceptionnel-et-des-rafales-de-vent-a-115-km-h-a-biscarrosse-32080572.php",
+      "publishedAt": "2027-01-01T15:10:12.000Z",
+      "category": "presse-locale",
+      "competition": "general",
+      "clubSlug": "stade-montois",
+      "tags": []
+    },
+    {
+      "id": "lequipe-rugby-o25Lj5MAKfkyc2",
+      "title": "L'Angleterre jouera contre l'Irlande, la France et l'Italie en préparation à la Coupe du monde 2027",
+      "summary": "Comme prévu, l'Angleterre affrontera la France, le 11 septembre à Twickenham, en préparation de la Coupe du monde 2027 en Australie (du 1er octobre au 13 novembre). Avant cela, le XV de la Rose recevra l'Irlande, le 28 août.",
+      "source": "L'Équipe Rugby",
+      "url": "https://www.lequipe.fr/Rugby/Actualites/L-angleterre-jouera-contre-l-irlande-la-france-et-l-italie-en-preparation-a-la-coupe-du-monde-2027/1754125#at_medium=RSS_feeds",
+      "publishedAt": "2027-01-01T14:58:20.000Z",
+      "category": "presse",
+      "competition": "general",
+      "audioUrl": "https://medias.lequipe.fr/img-photo-jpg/ollie-chessum-et-steve-borthwick-selectionneur-de-l-angleterre-a-mounic-l-equipe/1500000002693805/0:0,2000:1333-828-552-75/708e4.jpg",
+      "tags": [
+        "france"
+      ]
+    },
+    {
+      "id": "sudouest-rugby-YCcSO5byzyvDSV",
+      "title": "XV de France : les Bleus se testeront face à l’Angleterre en préparation de la Coupe du monde 2027",
+      "summary": "Le XV de la Rose a annoncé son programme avant le Mondial 2027 en Australie. Les Bleus sont au menu de leur préparation et ce sera à Twickenham, le 11 septembre",
+      "source": "Sud Ouest Rugby",
+      "url": "https://www.sudouest.fr/sport/rugby/coupe-du-monde-de-rugby/xv-de-france-les-bleus-se-testeront-face-a-l-angleterre-en-preparation-de-la-coupe-du-monde-2027-32080364.php",
+      "publishedAt": "2027-01-01T14:49:14.000Z",
+      "category": "presse-regionale",
+      "competition": "general",
+      "tags": [
+        "france"
+      ]
+    },
     {
       "id": "sudouest-landes-eqAeOgnpoSk6ZB",
       "title": "Tempête Éric : les recommandations de la préfecture des Landes pour le passage en vigilance rouge",
@@ -91,20 +195,6 @@
       "category": "presse",
       "competition": "general",
       "audioUrl": "https://medias.lequipe.fr/img-photo-jpg/le-clermontois-killian-tixeront-et-le-bordelais-tom-willis-m-blondeau-aoppress-presse-sports-et-a-mounic-l-equipe/1500000002693272/0:0,1500:1000-828-552-75/c87b2.jpg",
-      "tags": [
-        "top14"
-      ]
-    },
-    {
-      "id": "rmc-rugby-OJ41jky7kPPptA",
-      "title": "Très serrée la course au maintien? \"C’est une très bonne nouvelle pour le Top 14\"",
-      "summary": "Trois clubs en un point. Cette année, la course au maintien dans le TOP 14 tient tous les spectateurs en haleine. La bagarre entre Castres, Vannes et Perpignan promet une belle deuxième partie de saison.",
-      "source": "RMC Sport Rugby",
-      "url": "https://rmcsport.bfmtv.com/rugby/top-14/tres-serree-la-course-au-maintien-c-est-une-tres-bonne-nouvelle-pour-le-top-14_AV-202701010240.html",
-      "publishedAt": "2027-01-01T13:48:56.000Z",
-      "category": "presse",
-      "competition": "general",
-      "audioUrl": "https://io-fsly-bfmtv.cdn.nextradiotv.com/Q5n61m2yZQEe9Y9laiaJ16LtlvU=/0x106:2048x1258/800x0/images/Florent-Vanverberghe-et-les-Castrais-le-27-decembre-2026-en-Top-14-2409474.jpg",
       "tags": [
         "top14"
       ]
@@ -268,20 +358,6 @@
       "tags": []
     },
     {
-      "id": "rmc-rugby-mDyD2QioYyfLEW",
-      "title": "Top 14 : Le programme de la J14 avec Stade Rochelais - Section Paloise",
-      "summary": "Quatorzième journée de Top 14, à suivre les 2 et 3 janvier. Le leader Pau se déplace à La Rochelle. Son dauphin Toulouse est en déplacement à Bayonne. Le RC Toulon accueille Montpellier.",
-      "source": "RMC Sport Rugby",
-      "url": "https://rmcsport.bfmtv.com/rugby/top-14/video-top-14-le-programme-de-la-j14-avec-stade-rochelais-section-paloise_VN-202701010171.html",
-      "publishedAt": "2027-01-01T09:14:42.000Z",
-      "category": "presse",
-      "competition": "general",
-      "audioUrl": "https://io-fsly-bfmtv.cdn.nextradiotv.com/Bna-94BWAC6J6KXJqU1v82Mm7sE=/0x0:1280x720/800x0/images/Top-14-Le-programme-de-la-J14-avec-Stade-Rochelais-Section-Paloise-2409418.jpg",
-      "tags": [
-        "top14"
-      ]
-    },
-    {
       "id": "ladepeche-rugby-r_3OJcPLLLmgpK",
       "title": "ENTRETIEN. \"Les deux dernières défaites nous ont fait mal\"... Après plusieurs revers consécutifs, le SCA mise sur les vacances pour repartir sur de bonnes bases",
       "summary": "À la trêve des confiseurs, le SCA pointe à une inhabituelle 8e place. Les Albigeois viennent d'encaisser trois défaites consécutives, dont deux lourdes face à Carcassonne à domicile et Orléans à l'extérieur....",
@@ -292,20 +368,6 @@
       "competition": "general",
       "audioUrl": "https://images.ladepeche.fr/api/v1/images/view/6b328ed65412463bdd06ddae/standard/image.jpg?v=1",
       "tags": []
-    },
-    {
-      "id": "lequipe-rugby-bdmIcT_FeTwLmo",
-      "title": "Les 10 événements marquants de 2027 : les Bleus du rugby espèrent enfin conquérir leur première couronne mondiale en Australie",
-      "summary": "De janvier à décembre, le calendrier sportif de 2027 ne va pas manquer d'événements marquants. La Coupe du monde de rugby, organisée en Australie du 1er octobre au 13 novembre, en fait évidemment partie.",
-      "source": "L'Équipe Rugby",
-      "url": "https://www.lequipe.fr/Rugby/Actualites/Les-10-evenements-marquants-de-2027-les-bleus-du-rugby-esperent-enfin-conquerir-leur-premiere-couronne-mondiale-en-australie/1754055#at_medium=RSS_feeds",
-      "publishedAt": "2027-01-01T08:40:00.000Z",
-      "category": "presse",
-      "competition": "general",
-      "audioUrl": "https://medias.lequipe.fr/img-photo-jpg/antoine-dupont-et-les-bleus-ne-viseront-rien-d-autre-que-le-titre-mondial-en-fin-d-annee-a-mounic-l-equipe/1500000002693617/0:0,1999:1333-828-552-75/ebefa.jpg",
-      "tags": [
-        "france"
-      ]
     },
     {
       "id": "rugbyrama-URRKpqtSoFe5CX",
@@ -722,32 +784,6 @@
       "competition": "general",
       "tags": [
         "top14"
-      ]
-    },
-    {
-      "id": "sudouest-landes-sb60qGjFwZVSkt",
-      "title": "Morcenx-la-Nouvelle : les photos d’iris de Michel Carrincazeaux transforment le regard en œuvre d’art",
-      "summary": "Le photographe, bien connu pour son studio itinérant sur le marché de Morcenx, propose désormais de sublimer la beauté insoupçonnée des regards à travers des clichés d’iris",
-      "source": "Sud Ouest Landes",
-      "url": "https://www.sudouest.fr/landes/morcenx/morcenx-la-nouvelle-les-photos-d-iris-de-michel-carrincazeaux-transforment-le-regard-en-oeuvre-d-art-32017935.php",
-      "publishedAt": "2026-12-31T14:18:17.000Z",
-      "category": "presse-locale",
-      "competition": "general",
-      "clubSlug": "stade-montois",
-      "tags": []
-    },
-    {
-      "id": "sudouest-landes-ZPCx1A5YwABfJl",
-      "title": "Corrida de Saint-Sever : Daniel Luque, Marco Perez et Julio Norte dans le cartel du dimanche 27 juin 2027",
-      "summary": "Les organisateurs ont joué la carte du changement et de la jeunesse pour cette édition 2027 : Daniel Luque sera chef de lidia avec deux grands espoirs de la tauromachie",
-      "source": "Sud Ouest Landes",
-      "url": "https://www.sudouest.fr/culture/toros/corrida-de-saint-sever-daniel-luque-marco-perez-et-julio-norte-dans-le-cartel-du-dimanche-27-juin-2027-32071873.php",
-      "publishedAt": "2026-12-31T14:07:07.000Z",
-      "category": "presse-locale",
-      "competition": "general",
-      "clubSlug": "stade-montois",
-      "tags": [
-        "sass-saint-sever"
       ]
     },
     {
@@ -1650,19 +1686,6 @@
       ]
     },
     {
-      "id": "sudouest-rugby-55CHX5lP7paVLa",
-      "title": "VIDEO. “Pour les enfants, ça représente beaucoup” : les joueurs de l’UBB distribuent des cadeaux pour un Noël solidaire au stade Chaban-Delmas",
-      "summary": "Maxime Lucu et ses coéquipiers ont troqué les crampons contre les bonnets de Père Noël, afin d’offrir un moment privilégié à une centaine d’enfants des Restos du cœur, du Secours populaire et de la Croix-Rouge",
-      "source": "Sud Ouest Rugby",
-      "url": "https://www.sudouest.fr/gironde/bordeaux/bordeaux-les-joueurs-de-l-ubb-distribuent-des-cadeaux-pour-un-noel-solidaire-au-stade-chaban-delmas-32058486.php",
-      "publishedAt": "2026-12-29T18:48:16.000Z",
-      "category": "presse-regionale",
-      "competition": "general",
-      "tags": [
-        "france"
-      ]
-    },
-    {
       "id": "rugbyrama-qLy7dAAYuQ-QtG",
       "title": "Top 14 - L'évidence Tom Willis (UBB), l'incontournable Dimitri Delibes (Montpellier) : les tops du recrutement 2026-2027 à mi-saison",
       "summary": "Le Top 14 est arrivé à mi-chemin et l'heure du premier bilan a sonné pour les recrues. Tom Willis à Bordeaux ou encore Dimitri Delibes à Montpellier semblent comme des poissons dans l'eau. Découvrez notre top des...",
@@ -1989,17 +2012,6 @@
       "category": "presse",
       "competition": "general",
       "audioUrl": "https://images.rugbyrama.fr/api/v1/images/view/6b328586924da6576c0f4d16/standard/image.jpg?v=4",
-      "tags": []
-    },
-    {
-      "id": "sudouest-rugby-lJ5Dbdtmlyb7LA",
-      "title": "« J’ai besoin de couper mentalement avec le rugby » : pour Diogo Hasse Ferreira, joueur de l’US Dax, les fêtes de fin d’année riment avec équilibre",
-      "summary": "Le joueur de l’US Dax a retrouvé sa famille au Portugal pour les fêtes. S’il entend profiter de cette parenthèse, il sait qu’il ne peut pas faire l’impasse sur la préparation physique. Une leçon apprise",
-      "source": "Sud Ouest Rugby",
-      "url": "https://www.sudouest.fr/sport/rugby/us-dax/j-ai-besoin-de-couper-mentalement-avec-le-rugby-pour-diogo-hasse-ferreira-joueur-de-l-us-dax-les-fetes-de-fin-d-annee-riment-avec-equilibre-31944036.php",
-      "publishedAt": "2026-12-28T17:17:08.000Z",
-      "category": "presse-regionale",
-      "competition": "general",
       "tags": []
     },
     {
@@ -2742,34 +2754,6 @@
       "tags": []
     },
     {
-      "id": "rugbyrama-gA8mWXW0PHWyym",
-      "title": "Vidéo. Top 14 - Pau leader, gros coups de l'Usap et de Vannes... le débrief de la 13e journée de championnat dans la Troisième Mi-Temps !",
-      "summary": "Comme tous les dimanches, on débriefe le week-end de Top 14 dans la Troisième Mi-Temps. Pour cette journée de Boxing day, on retient la nouvelle victoire de Pau, qui conforte sa position de leader et qui, pour la...",
-      "source": "Rugbyrama",
-      "url": "https://www.rugbyrama.fr/2026/12/27/video-top-14-pau-leader-gros-coups-de-lusap-et-de-vannes-le-debrief-de-la-13e-journee-de-championnat-dans-la-troisieme-mi-temps-13721903.php",
-      "publishedAt": "2026-12-27T19:34:45.000Z",
-      "category": "presse",
-      "competition": "general",
-      "audioUrl": "https://images.rugbyrama.fr/api/v1/images/view/6b316755bc77bbbcc80131bd/standard/image.png?v=17",
-      "tags": [
-        "top14"
-      ]
-    },
-    {
-      "id": "rugbyrama-SeDqFBwlv5lOUo",
-      "title": "Top 14 – \"De la joie et de la fierté pour mon premier essai chez les grands\", Raphaël Audebert savoure après le succès face à Bayonne",
-      "summary": "Le jeune flanker du MHR a contribué au succès des siens par son essai et 70 minutes pleines à son actif face aux Bayonnais. Raphaël Audebert gagne du temps de jeu et profite de cette expérience pour s’affirmer parmi...",
-      "source": "Rugbyrama",
-      "url": "https://www.rugbyrama.fr/2026/12/27/top-14-de-la-joie-et-de-la-fierte-pour-mon-premier-essai-chez-les-grands-raphael-audebert-savoure-apres-le-succes-face-a-bayonne-13721742.php",
-      "publishedAt": "2026-12-27T19:33:56.000Z",
-      "category": "presse",
-      "competition": "general",
-      "audioUrl": "https://images.rugbyrama.fr/api/v1/images/view/6b315aee95477e26e009c0fd/standard/image.jpg?v=1",
-      "tags": [
-        "top14"
-      ]
-    },
-    {
       "id": "lequipe-rugby-RHZ5lz88tAdImG",
       "title": "Pour sa dernière à l'Arena, le Racing 92 s'incline de justesse dans le derby face au Stade Français",
       "summary": "Pour son 119e et dernier match à l'Arena dimanche, le Racing 92 a raté sa sortie et son derby en s'inclinant à la dernière minute face au Stade Français (37-39).",
@@ -2951,6 +2935,20 @@
       "category": "presse",
       "competition": "general",
       "audioUrl": "https://medias.lequipe.fr/img-photo-jpg/christophe-laussucq-le-19-decembre-a-la-rochelle-ou-castres-s-est-impose-25-12-quittant-ainsi-la-derniere-place-du-classement-de-top-14-l-cousin-icon-sport/1500000002691724/0:688,2000:2021-828-552-75/30d44.jpg",
+      "tags": [
+        "top14"
+      ]
+    },
+    {
+      "id": "lequipe-rugby-fT-SNx4k9LjcoC",
+      "title": "À quelle heure et sur quelle chaîne voir Stade Toulousain - Toulon en Top 14 ?",
+      "summary": "Pour le compte de la treizième journée de Top 14, le Stade Toulousain reçoit le RC Toulon dimanche. Retrouvez ici toutes les informations concernant la rencontre.",
+      "source": "L'Équipe Rugby",
+      "url": "https://www.lequipe.fr/Rugby/Actualites/A-quelle-heure-et-sur-quelle-chaine-voir-stade-toulousain-toulon-en-top-14/1752867#at_medium=RSS_feeds",
+      "publishedAt": "2026-12-27T07:20:00.000Z",
+      "category": "presse",
+      "competition": "general",
+      "audioUrl": "https://medias.lequipe.fr/img-photo-jpg/peato-mauvaka-et-toulouse-s-etaient-largement-imposes-51-27-lors-de-leur-dernier-match-contre-toulon-le-9-mai-a-mounic-l-equipe/1500000002690588/0:0,1999:1332-828-552-75/7fd14.jpg",
       "tags": [
         "top14"
       ]

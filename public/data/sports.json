@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2027-01-01T14:40:42.757Z",
+  "updatedAt": "2027-01-01T16:37:25.954Z",
   "season": "2026-2027",
   "competitions": {
     "top14": {
       "competitionId": "top14",
       "season": "2026-2027",
-      "updatedAt": "2027-01-01T14:40:44.846Z",
+      "updatedAt": "2027-01-01T16:37:28.070Z",
       "sourceName": "LNR Top 14 (Officiel)",
       "sourceUrl": "https://top14.lnr.fr/",
       "results": [
@@ -531,7 +531,7 @@
     "prod2": {
       "competitionId": "prod2",
       "season": "2026-2027",
-      "updatedAt": "2027-01-01T14:40:44.885Z",
+      "updatedAt": "2027-01-01T16:37:28.309Z",
       "sourceName": "LNR Pro D2 (Officiel)",
       "sourceUrl": "https://prod2.lnr.fr/",
       "results": [
@@ -1130,7 +1130,7 @@
     "elite1": {
       "competitionId": "elite1",
       "season": "2026-2027",
-      "updatedAt": "2027-01-01T14:40:42.757Z",
+      "updatedAt": "2027-01-01T16:37:25.954Z",
       "sourceName": "FFR Compétitions / ItsRugby — Élite 1 Féminine",
       "sourceUrl": "https://competitions.ffr.fr/competitions/elite-1-feminine.html",
       "results": [],
@@ -1283,7 +1283,7 @@
     "elite2": {
       "competitionId": "elite2",
       "season": "2026-2027",
-      "updatedAt": "2027-01-01T14:40:42.757Z",
+      "updatedAt": "2027-01-01T16:37:25.954Z",
       "sourceName": "FFR Compétitions / ItsRugby — Élite 2 Féminine",
       "sourceUrl": "https://competitions.ffr.fr/competitions/elite-2-feminine.html",
       "results": [],
@@ -1436,7 +1436,7 @@
     "champions-cup": {
       "competitionId": "champions-cup",
       "season": "2026-2027",
-      "updatedAt": "2027-01-01T14:40:42.757Z",
+      "updatedAt": "2027-01-01T16:37:25.954Z",
       "sourceName": "EPCR Champions Cup (Officiel)",
       "sourceUrl": "https://www.epcrugby.com/champions-cup/matches/pool-tables",
       "results": [],
@@ -1809,7 +1809,7 @@
     "challenge-cup": {
       "competitionId": "challenge-cup",
       "season": "2026-2027",
-      "updatedAt": "2027-01-01T14:40:42.757Z",
+      "updatedAt": "2027-01-01T16:37:25.954Z",
       "sourceName": "EPCR Challenge Cup (Officiel)",
       "sourceUrl": "https://www.epcrugby.com/challenge-cup/matches/pool-tables",
       "results": [],
@@ -2093,7 +2093,7 @@
   "france": {
     "xv-masculin": {
       "teamId": "xv-masculin",
-      "updatedAt": "2027-01-01T14:40:42.757Z",
+      "updatedAt": "2027-01-01T16:37:25.954Z",
       "sourceName": "FFR / Tournoi des 6 Nations",
       "sourceUrl": "https://www.ffr.fr/equipe-de-france/rugby-a-xv/xv-de-france-masculin",
       "worldRugbyRank": null,
@@ -2188,7 +2188,7 @@
     },
     "xv-feminin": {
       "teamId": "xv-feminin",
-      "updatedAt": "2027-01-01T14:40:42.757Z",
+      "updatedAt": "2027-01-01T16:37:25.954Z",
       "sourceName": "FFR / Tournoi des 6 Nations Féminin",
       "sourceUrl": "https://www.ffr.fr/equipe-de-france/rugby-a-xv/xv-de-france-feminin",
       "worldRugbyRank": null,
@@ -2283,7 +2283,7 @@
     },
     "france-u20": {
       "teamId": "france-u20",
-      "updatedAt": "2027-01-01T14:40:42.757Z",
+      "updatedAt": "2027-01-01T16:37:25.954Z",
       "sourceName": "FFR / Tournoi des 6 Nations U20",
       "sourceUrl": "https://www.ffr.fr/equipe-de-france/rugby-a-xv/france-moins-20-ans",
       "worldRugbyRank": null,
