@@ -51,6 +51,16 @@ export function usePwaInstall() {
       setInstallFeedback('OVALIA est déjà installée sur cet appareil.');
       return;
     }
+    const ua = typeof navigator !== 'undefined' ? navigator.userAgent : '';
+    const isIos =
+      /iPad|iPhone|iPod/i.test(ua) ||
+      (typeof navigator !== 'undefined' && navigator.platform === 'MacIntel' && navigator.maxTouchPoints > 1);
+    if (isIos) {
+      setInstallFeedback(
+        'Sur iPhone/iPad (Safari) : touchez le bouton Partager (carré avec flèche vers le haut), puis « Sur l’écran d’accueil ».'
+      );
+      return;
+    }
     setInstallFeedback(
       'Pour installer OVALIA : ouvrez le menu du navigateur (⋮ ou icône d’installation dans la barre d’adresse) puis « Installer l’application ».'
     );

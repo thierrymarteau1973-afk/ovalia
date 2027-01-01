@@ -1,4 +1,4 @@
-import React, { useMemo, useState } from 'react';
+import React, { useEffect, useMemo, useState } from 'react';
 import { Check, Search, Star, X } from 'lucide-react';
 import { ClubRecord } from '../types/ovalia';
 
@@ -20,6 +20,12 @@ export const FavoriteClubsModal: React.FC<FavoriteClubsModalProps> = ({
   const [query, setQuery] = useState('');
   const [divisionFilter, setDivisionFilter] = useState<string>('all');
   const [draft, setDraft] = useState<string[]>(selectedSlugs);
+
+  useEffect(() => {
+    if (open) {
+      setDraft(selectedSlugs);
+    }
+  }, [open, selectedSlugs]);
 
   const filtered = useMemo(() => {
     const q = query.trim().toLowerCase();
@@ -45,12 +51,12 @@ export const FavoriteClubsModal: React.FC<FavoriteClubsModalProps> = ({
 
   return (
     <div
-      className="fixed inset-0 z-50 flex items-center justify-center bg-black/80 p-4 backdrop-blur-sm"
+      className="fixed inset-0 z-50 flex items-center justify-center bg-black/80 p-2 backdrop-blur-sm sm:p-4"
       role="dialog"
       aria-modal="true"
       aria-labelledby="fav-clubs-title"
     >
-      <div className="flex max-h-[90vh] w-full max-w-3xl flex-col rounded-2xl border border-[#00A8FF]/50 bg-[#18181B] p-6 shadow-twitch">
+      <div className="flex max-h-[92dvh] w-full max-w-3xl flex-col rounded-2xl border border-[#00A8FF]/50 bg-[#18181B] p-4 shadow-twitch sm:p-6">
         <div className="mb-4 flex items-center justify-between">
           <div className="flex items-center gap-2">
             <Star className="h-5 w-5 text-[#FFD600]" />
@@ -88,6 +94,7 @@ export const FavoriteClubsModal: React.FC<FavoriteClubsModalProps> = ({
             <option value="all">Toutes divisions (M &amp; F)</option>
             <option value="top14">Top 14 (M)</option>
             <option value="prod2">Pro D2 (M)</option>
+            <option value="nationale">Nationale (M)</option>
             <option value="elite1">Élite 1 (F)</option>
             <option value="elite2">Élite 2 (F)</option>
             <option value="federale-2">Fédérale / Territoire</option>

@@ -82,6 +82,9 @@ export function useVoiceAccessibility(): VoiceAccessibilityAPI {
   const abortControllerRef = useRef<AbortController | null>(null);
   const bufferCacheRef = useRef<Map<string, AudioBuffer>>(new Map());
   const playTokenRef = useRef<number>(0);
+  const apiTtsAvailableRef = useRef<boolean>(
+    typeof window !== 'undefined' && !window.location.hostname.endsWith('github.io')
+  );
 
   const ensureAudioContext = useCallback((): AudioContext | null => {
     if (typeof window === 'undefined') return null;
@@ -194,6 +197,14 @@ export function useVoiceAccessibility(): VoiceAccessibilityAPI {
 
       stopAudioOnly();
       const myToken = playTokenRef.current;
+
+      // Sur hébergement statique (ex. GitHub Pages) ou après échec de /api/tts, utiliser Web Speech
+      // de manière synchrone avant tout await pour fiabiliser iOS Safari & Android Chrome.
+      if (!apiTtsAvailableRef.current) {
+        speakBrowserFallback(clean);
+        return;
+      }
+
       const ctx = ensureAudioContext();
 
       if (!ctx) {
@@ -212,6 +223,7 @@ export function useVoiceAccessibility(): VoiceAccessibilityAPI {
           const res = await fetch(ttsUrl, { signal: controller.signal });
           if (playTokenRef.current !== myToken) return;
           if (!res.ok) {
+            apiTtsAvailableRef.current = false;
             speakBrowserFallback(clean);
             return;
           }
@@ -228,6 +240,7 @@ export function useVoiceAccessibility(): VoiceAccessibilityAPI {
         } catch (err) {
           if (err instanceof DOMException && err.name === 'AbortError') return;
           if (playTokenRef.current !== myToken) return;
+          apiTtsAvailableRef.current = false;
           speakBrowserFallback(clean);
           return;
         }
@@ -350,6 +363,7 @@ export function useVoiceAccessibility(): VoiceAccessibilityAPI {
     document.addEventListener('touchstart', handleTouchStart, { passive: true, capture: true });
     document.addEventListener('touchend', handleTouchEnd, { passive: true, capture: true });
     document.addEventListener('touchmove', handleTouchEnd, { passive: true, capture: true });
+    document.addEventListener('touchcancel', handleTouchEnd, { passive: true, capture: true });
 
     return () => {
       clearTimers();
@@ -359,6 +373,7 @@ export function useVoiceAccessibility(): VoiceAccessibilityAPI {
       document.removeEventListener('touchstart', handleTouchStart, true);
       document.removeEventListener('touchend', handleTouchEnd, true);
       document.removeEventListener('touchmove', handleTouchEnd, true);
+      document.removeEventListener('touchcancel', handleTouchEnd, true);
     };
   }, [enabled, supported, scheduleSpeak, speakImmediate, clearTimers]);
 

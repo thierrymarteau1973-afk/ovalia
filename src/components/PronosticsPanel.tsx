@@ -1,4 +1,4 @@
-import React, { useMemo, useState } from 'react';
+import React, { useEffect, useMemo, useState } from 'react';
 import { CheckCircle2, Frown, Info, Meh, Target, ThumbsUp, Trophy, Volume2 } from 'lucide-react';
 import { VoiceAccessibilityAPI } from '../hooks/useVoiceAccessibility';
 import { sanitizeText } from '../security/sanitize';
@@ -12,10 +12,44 @@ export type OutcomePick = 'home' | 'draw' | 'away';
 export interface MatchPrediction {
   matchId: string;
   competition: 'top14' | 'prod2';
+  round?: string;
+  homeTeam?: string;
+  awayTeam?: string;
   outcome: OutcomePick;
   offensiveBonus: boolean;
   defensiveBonus: boolean;
+  evaluatedOutcome?: OutcomePick;
+  finalHomeScore?: number;
+  finalAwayScore?: number;
   savedAt: string;
+}
+
+function normTeam(s?: string): string {
+  return String(s || '')
+    .toLowerCase()
+    .normalize('NFD')
+    .replace(/[\u0300-\u036f]/g, '')
+    .replace(/[^a-z0-9]+/g, '-')
+    .replace(/^-+|-+$/g, '');
+}
+
+function buildMatchFallbackKey(
+  competition: string,
+  round?: string,
+  homeTeam?: string,
+  awayTeam?: string
+): string | null {
+  if (!homeTeam || !awayTeam) return null;
+  return `${competition}|${normTeam(round)}|${normTeam(homeTeam)}|${normTeam(awayTeam)}`;
+}
+
+function hasActualDefensiveBonus(homeScore?: number | null, awayScore?: number | null): boolean | null {
+  if (homeScore === null || homeScore === undefined || awayScore === null || awayScore === undefined) {
+    return null;
+  }
+  const margin = Math.abs(homeScore - awayScore);
+  // Règlement LNR (Top 14 & Pro D2) : bonus défensif pour une défaite de 5 points ou moins
+  return margin >= 1 && margin <= 5;
 }
 
 interface PronosticsPanelProps {
@@ -69,6 +103,10 @@ export const PronosticsPanel: React.FC<PronosticsPanelProps> = ({
     user ? loadUserPredictions(user.id) : {}
   );
 
+  useEffect(() => {
+    setPredictions(user ? loadUserPredictions(user.id) : {});
+  }, [user]);
+
   const activeData = league === 'top14' ? top14 : prod2;
   const allLeagueMatches = useMemo(() => {
     const upcoming = activeData?.upcoming || [];
@@ -76,24 +114,76 @@ export const PronosticsPanel: React.FC<PronosticsPanelProps> = ({
     return [...upcoming, ...results];
   }, [activeData]);
 
-  // Calcul global du pourcentage de réussite sur l'ensemble des rencontres terminées pronostiquées (Top 14 + Pro D2)
-  const stats = useMemo(() => {
-    const allMatches = [
+  const allMatchesLookup = useMemo(() => {
+    const list = [
       ...(top14?.results || []),
       ...(top14?.upcoming || []),
       ...(prod2?.results || []),
       ...(prod2?.upcoming || []),
     ];
-    const byId = new Map(allMatches.map((m) => [m.id, m]));
+    const byId = new Map<string, MatchItem>();
+    const byKey = new Map<string, MatchItem>();
+    for (const m of list) {
+      byId.set(m.id, m);
+      const fk = buildMatchFallbackKey(m.competition, m.round, m.homeTeam, m.awayTeam);
+      if (fk) byKey.set(fk, m);
+    }
+    return { byId, byKey };
+  }, [top14, prod2]);
 
-    let evaluated = 0;
-    let correct = 0;
-    let totalPicked = Object.keys(predictions).length;
+  // Figer automatiquement le résultat final dès qu'un match pronostiqué passe à "finished"
+  // afin de ne jamais perdre l'historique quand les anciennes journées sortent du flux (2 journées glissantes).
+  useEffect(() => {
+    if (!user) return;
+    let changed = false;
+    const next: Record<string, MatchPrediction> = { ...predictions };
 
-    for (const pred of Object.values(predictions)) {
-      const m = byId.get(pred.matchId);
+    for (const [predKey, pred] of Object.entries(next)) {
+      const fk = buildMatchFallbackKey(pred.competition, pred.round, pred.homeTeam, pred.awayTeam);
+      const m = allMatchesLookup.byId.get(pred.matchId) || (fk ? allMatchesLookup.byKey.get(fk) : undefined);
       if (!m) continue;
       const actual = evaluateMatchOutcome(m);
+      if (
+        actual &&
+        m.homeScore !== null &&
+        m.homeScore !== undefined &&
+        m.awayScore !== null &&
+        m.awayScore !== undefined &&
+        (pred.evaluatedOutcome !== actual ||
+          pred.finalHomeScore !== m.homeScore ||
+          pred.finalAwayScore !== m.awayScore ||
+          pred.matchId !== m.id)
+      ) {
+        next[predKey] = {
+          ...pred,
+          matchId: m.id,
+          round: pred.round || m.round,
+          homeTeam: pred.homeTeam || m.homeTeam,
+          awayTeam: pred.awayTeam || m.awayTeam,
+          evaluatedOutcome: actual,
+          finalHomeScore: m.homeScore,
+          finalAwayScore: m.awayScore,
+        };
+        changed = true;
+      }
+    }
+
+    if (changed) {
+      setPredictions(next);
+      saveUserPredictions(user.id, next);
+    }
+  }, [user, allMatchesLookup, predictions]);
+
+  // Calcul global du pourcentage de réussite sur l'ensemble des rencontres terminées pronostiquées (Top 14 + Pro D2)
+  const stats = useMemo(() => {
+    let evaluated = 0;
+    let correct = 0;
+    const totalPicked = Object.keys(predictions).length;
+
+    for (const pred of Object.values(predictions)) {
+      const fk = buildMatchFallbackKey(pred.competition, pred.round, pred.homeTeam, pred.awayTeam);
+      const m = allMatchesLookup.byId.get(pred.matchId) || (fk ? allMatchesLookup.byKey.get(fk) : undefined);
+      const actual = (m ? evaluateMatchOutcome(m) : null) || pred.evaluatedOutcome || null;
       if (!actual) continue;
       evaluated++;
       if (pred.outcome === actual) correct++;
@@ -101,7 +191,7 @@ export const PronosticsPanel: React.FC<PronosticsPanelProps> = ({
 
     const pct = evaluated > 0 ? Math.round((correct / evaluated) * 100) : null;
     return { totalPicked, evaluated, correct, pct };
-  }, [predictions, top14, prod2]);
+  }, [predictions, allMatchesLookup]);
 
   const handleUpdatePick = (
     match: MatchItem,
@@ -114,6 +204,9 @@ export const PronosticsPanel: React.FC<PronosticsPanelProps> = ({
     const existing = predictions[match.id] || {
       matchId: match.id,
       competition: league,
+      round: match.round,
+      homeTeam: match.homeTeam,
+      awayTeam: match.awayTeam,
       outcome: 'home' as OutcomePick,
       offensiveBonus: false,
       defensiveBonus: false,
@@ -124,6 +217,9 @@ export const PronosticsPanel: React.FC<PronosticsPanelProps> = ({
       [match.id]: {
         ...existing,
         ...patch,
+        round: match.round || existing.round,
+        homeTeam: match.homeTeam || existing.homeTeam,
+        awayTeam: match.awayTeam || existing.awayTeam,
         savedAt: new Date().toISOString(),
       },
     };
@@ -401,16 +497,38 @@ export const PronosticsPanel: React.FC<PronosticsPanelProps> = ({
                     </label>
                   </div>
 
-                  {isLocked && pick && (
-                    <span
-                      className={`inline-flex items-center gap-1 font-black ${
-                        isWin ? 'text-emerald-400' : 'text-rose-400'
-                      }`}
-                    >
-                      <CheckCircle2 className="h-3.5 w-3.5" />
-                      {isWin ? 'Bonne réponse' : 'Manqué'}
-                    </span>
-                  )}
+                  {isLocked && pick && (() => {
+                    const actualBd = hasActualDefensiveBonus(m.homeScore, m.awayScore);
+                    const bdVerdict =
+                      pick.defensiveBonus && actualBd !== null
+                        ? actualBd
+                          ? 'BD OK (≤5 pts)'
+                          : 'BD manqué'
+                        : null;
+                    return (
+                      <div className="flex flex-wrap items-center gap-2">
+                        <span
+                          className={`inline-flex items-center gap-1 font-black ${
+                            isWin ? 'text-emerald-400' : 'text-rose-400'
+                          }`}
+                        >
+                          <CheckCircle2 className="h-3.5 w-3.5" />
+                          {isWin ? 'Bonne réponse' : 'Manqué'}
+                        </span>
+                        {bdVerdict && (
+                          <span
+                            className={`rounded px-1.5 py-0.5 text-[10px] font-black ${
+                              actualBd
+                                ? 'bg-[#00A8FF]/20 text-[#38BDF8]'
+                                : 'bg-zinc-800 text-zinc-400'
+                            }`}
+                          >
+                            {bdVerdict}
+                          </span>
+                        )}
+                      </div>
+                    );
+                  })()}
                 </div>
               </div>
             );

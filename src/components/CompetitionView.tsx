@@ -119,7 +119,7 @@ export const CompetitionView: React.FC<CompetitionViewProps> = ({
             onClick={onBack}
             data-speak="Bouton Retour"
             aria-label="Retour"
-            className="inline-flex items-center gap-1.5 rounded-xl border-2 border-[#FFD600] bg-[#FFD600] px-4 py-2 text-xs font-black uppercase tracking-wide text-[#0E0E10] shadow-yellow transition hover:bg-yellow-300"
+            className="hidden items-center gap-1.5 rounded-xl border-2 border-[#FFD600] bg-[#FFD600] px-4 py-2 text-xs font-black uppercase tracking-wide text-[#0E0E10] shadow-yellow transition hover:bg-yellow-300 lg:inline-flex"
           >
             <ArrowLeft className="h-4 w-4 stroke-[3]" />
             Retour
@@ -140,7 +140,7 @@ export const CompetitionView: React.FC<CompetitionViewProps> = ({
 
         {/* Onglets directs : Clubs en 1er */}
         <div
-          className="flex flex-wrap gap-1.5 rounded-xl border border-zinc-800 bg-[#141418] p-1"
+          className="no-scrollbar flex w-full flex-nowrap gap-1.5 overflow-x-auto rounded-xl border border-zinc-800 bg-[#141418] p-1 lg:w-auto lg:flex-wrap"
           role="tablist"
         >
           {(
@@ -160,7 +160,7 @@ export const CompetitionView: React.FC<CompetitionViewProps> = ({
               aria-selected={subTab === id}
               onClick={() => setSubTab(id)}
               data-speak={`${meta.title}, ${label}`}
-              className={`inline-flex items-center gap-1.5 rounded-lg px-3 py-1.5 text-xs font-black transition ${
+              className={`inline-flex shrink-0 items-center gap-1.5 whitespace-nowrap rounded-lg px-3 py-2 text-xs font-black transition lg:py-1.5 ${
                 subTab === id
                   ? 'bg-[#00A8FF] text-[#0E0E10] shadow-electric'
                   : 'text-zinc-300 hover:bg-zinc-800 hover:text-white'

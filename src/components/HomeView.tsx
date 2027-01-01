@@ -150,7 +150,7 @@ export const HomeView: React.FC<HomeViewProps> = ({
     <div className="grid grid-cols-1 gap-3 lg:h-full lg:grid-cols-12 lg:overflow-hidden">
       {/* COLONNE GAUCHE : 6 COMPÉTITIONS (GRILLE 2x3) + LIGNE PARTAGÉE FAVORIS / TROISIÈME MI-TEMPS */}
       <div className="flex flex-col gap-2.5 lg:col-span-7 lg:min-h-0">
-        <div className="grid flex-1 grid-cols-1 gap-2.5 sm:grid-cols-2 lg:min-h-0 lg:grid-rows-3">
+        <div className="grid flex-1 grid-cols-2 gap-2 sm:gap-2.5 lg:min-h-0 lg:grid-rows-3">
           {competitions.map((comp) => {
             const Emblem = comp.Emblem;
             const isYellow = comp.accent === 'yellow';
@@ -162,13 +162,13 @@ export const HomeView: React.FC<HomeViewProps> = ({
                 data-speak={comp.speak}
                 className={`twitch-card ${
                   isYellow ? 'twitch-card-yellow' : ''
-                } group flex items-center justify-between rounded-2xl px-4 py-3 text-left focus:outline-none focus-visible:ring-2 ${
+                } group flex flex-col items-start justify-between gap-1.5 rounded-2xl px-3 py-2.5 text-left focus:outline-none focus-visible:ring-2 sm:flex-row sm:items-center sm:px-4 sm:py-3 ${
                   isYellow ? 'focus-visible:ring-[#FFD600]' : 'focus-visible:ring-[#00A8FF]'
                 }`}
               >
-                <div className="flex min-w-0 items-center gap-3.5">
-                  <Emblem className="h-14 w-14 shrink-0 transition group-hover:scale-105 xl:h-16 xl:w-16" />
-                  <div className="min-w-0">
+                <div className="flex w-full min-w-0 flex-col items-start gap-2 sm:flex-row sm:items-center sm:gap-3.5">
+                  <Emblem className="h-10 w-10 shrink-0 transition group-hover:scale-105 sm:h-14 sm:w-14 xl:h-16 xl:w-16" />
+                  <div className="w-full min-w-0">
                     <span
                       className={`inline-block rounded px-1.5 py-0.5 text-[9px] font-black uppercase tracking-wider ${
                         isYellow
@@ -179,17 +179,17 @@ export const HomeView: React.FC<HomeViewProps> = ({
                       {comp.badge}
                     </span>
                     <h3
-                      className={`mt-0.5 truncate text-lg font-black text-white xl:text-xl ${
+                      className={`mt-0.5 truncate text-sm font-black text-white sm:text-lg xl:text-xl ${
                         isYellow ? 'group-hover:text-[#FFD600]' : 'group-hover:text-[#00A8FF]'
                       }`}
                     >
                       {comp.title}
                     </h3>
-                    <p className="truncate text-[11px] text-zinc-400">{comp.desc}</p>
+                    <p className="line-clamp-1 text-[10px] text-zinc-400 sm:truncate sm:text-[11px]">{comp.desc}</p>
                   </div>
                 </div>
                 <ChevronRight
-                  className={`h-5 w-5 shrink-0 text-zinc-600 transition group-hover:translate-x-1 ${
+                  className={`hidden h-5 w-5 shrink-0 text-zinc-600 transition group-hover:translate-x-1 sm:block ${
                     isYellow ? 'group-hover:text-[#FFD600]' : 'group-hover:text-[#00A8FF]'
                   }`}
                 />
@@ -277,11 +277,11 @@ export const HomeView: React.FC<HomeViewProps> = ({
             )}
           </section>
 
-          {/* Bloc 2 : Troisième mi-temps (accès direct aux 5 sous-onglets) */}
+          {/* Bloc 2 : Troisième mi-temps (accès direct aux 6 sous-onglets) */}
           <button
             type="button"
             onClick={() => onNavigate({ type: 'vestiaire' })}
-            data-speak="Bouton Troisième mi-temps : Perles et citations, Pronostics, Records, Histoire et Bibliothèque rugby"
+            data-speak="Bouton Troisième mi-temps : Perles et citations, Pronostics, Quiz sur 20, Records, Histoire et Bibliothèque rugby"
             className="twitch-card twitch-card-yellow group flex items-center justify-between gap-3 rounded-2xl border-[#FFD600]/55 bg-gradient-to-r from-[#1A1812] via-[#151822] to-[#18181B] px-4 py-2.5 text-left focus:outline-none focus-visible:ring-2 focus-visible:ring-[#FFD600]"
           >
             <div className="flex min-w-0 items-center gap-3">
@@ -290,13 +290,13 @@ export const HomeView: React.FC<HomeViewProps> = ({
               </div>
               <div className="min-w-0">
                 <span className="inline-block rounded bg-[#FFD600]/15 px-1.5 py-0.5 text-[9px] font-black uppercase tracking-wider text-[#FFD600]">
-                  5 sous-onglets
+                  6 sous-onglets
                 </span>
                 <h2 className="truncate text-sm font-black text-white group-hover:text-[#FFD600]">
                   Troisième mi-temps
                 </h2>
                 <p className="truncate text-[10px] text-zinc-400">
-                  Perles &amp; Humour • Pronostics • Records • Histoire • Livres
+                  Perles • Pronostics • Quiz /20 • Records • Histoire • Livres
                 </p>
               </div>
             </div>
@@ -325,7 +325,7 @@ export const HomeView: React.FC<HomeViewProps> = ({
               aria-selected={rightTab === tabId}
               onClick={() => setRightTab(tabId)}
               data-speak={speakLabel}
-              className={`inline-flex items-center justify-center gap-1.5 rounded-lg px-2 py-1.5 text-[11px] font-black transition ${
+              className={`inline-flex items-center justify-center gap-1 rounded-lg px-1.5 py-2 text-[11px] font-black transition sm:gap-1.5 sm:px-2 sm:py-1.5 sm:text-[11px] ${
                 rightTab === tabId
                   ? 'bg-[#00A8FF] text-[#0E0E10] shadow-electric'
                   : 'text-zinc-300 hover:bg-zinc-800 hover:text-white'

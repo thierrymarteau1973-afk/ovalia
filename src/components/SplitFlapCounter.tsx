@@ -44,14 +44,14 @@ export const SplitFlapCounter: React.FC<SplitFlapCounterProps> = ({
       aria-label={`Compteur administrateur : ${safeVal} inscrit${safeVal > 1 ? 's' : ''}`}
       data-speak={`Compteur administrateur, ${safeVal} inscrit${safeVal > 1 ? 's' : ''}, cliquer pour ouvrir le tableau de bord`}
       title={`${safeVal} inscrit(s)`}
-      className="group inline-flex items-center gap-1 rounded-xl border border-[#FFD600]/55 bg-[#090A0D] px-2.5 py-1.5 shadow-twitch transition hover:border-[#00A8FF] hover:shadow-electric focus:outline-none focus-visible:ring-2 focus-visible:ring-[#FFD600]"
+      className="group inline-flex items-center gap-0.5 rounded-xl border border-[#FFD600]/55 bg-[#090A0D] px-1.5 py-1 shadow-twitch transition hover:border-[#00A8FF] hover:shadow-electric focus:outline-none focus-visible:ring-2 focus-visible:ring-[#FFD600] sm:gap-1 sm:px-2.5 sm:py-1.5"
     >
-      <span className="mr-1 h-2 w-2 rounded-full bg-emerald-400 shadow-[0_0_8px_#34D399]" aria-hidden="true" />
-      <div className="flex items-center gap-1" aria-hidden="true">
+      <span className="mr-0.5 h-1.5 w-1.5 rounded-full bg-emerald-400 shadow-[0_0_8px_#34D399] sm:mr-1 sm:h-2 sm:w-2" aria-hidden="true" />
+      <div className="flex items-center gap-0.5 sm:gap-1" aria-hidden="true">
         {formatted.split('').map((digit, idx) => (
           <span
             key={idx}
-            className={`split-flap-cell inline-flex h-8 w-6 items-center justify-center rounded-md border border-zinc-700/90 font-mono text-lg font-black tracking-tight text-[#FFD600] ${
+            className={`split-flap-cell inline-flex h-6 w-4 items-center justify-center rounded-md border border-zinc-700/90 font-mono text-xs font-black tracking-tight text-[#FFD600] sm:h-8 sm:w-6 sm:text-lg ${
               flippingIndices.has(idx) ? 'animate-flap-down' : ''
             }`}
           >

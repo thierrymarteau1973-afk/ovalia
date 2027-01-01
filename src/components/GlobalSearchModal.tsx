@@ -68,12 +68,12 @@ export const GlobalSearchModal: React.FC<GlobalSearchModalProps> = ({
 
   return (
     <div
-      className="fixed inset-0 z-50 flex items-start justify-center bg-black/80 p-4 pt-14 backdrop-blur-sm"
+      className="fixed inset-0 z-50 flex items-start justify-center bg-black/80 p-2 pt-3 backdrop-blur-sm sm:p-4 sm:pt-14"
       role="dialog"
       aria-modal="true"
       aria-label="Recherche universelle OVALIA"
     >
-      <div className="flex max-h-[84vh] w-full max-w-4xl flex-col rounded-2xl border border-[#00A8FF]/55 bg-[#141418] p-5 shadow-twitch">
+      <div className="flex max-h-[92dvh] w-full max-w-4xl flex-col rounded-2xl border border-[#00A8FF]/55 bg-[#141418] p-4 shadow-twitch sm:p-5">
         <div className="flex items-center gap-3 border-b border-zinc-800 pb-3">
           <Search className="h-5 w-5 text-[#00A8FF]" />
           <input

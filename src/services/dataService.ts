@@ -61,6 +61,7 @@ export interface OvaliaLiveBundle {
     france: Partial<Record<FranceTeamId, FranceSportsData>>;
   };
   clubSquads: Record<string, PlayerRecord[]>;
+  playerHonours: Record<string, string[]>;
   health: Record<string, FeedHealthEntry>;
 }
 
@@ -77,7 +78,7 @@ async function fetchJsonSafe<T>(relativePath: string, fallback: T): Promise<T> {
 }
 
 export async function loadOvaliaLiveBundle(): Promise<OvaliaLiveBundle> {
-  const [breaking, rss, youtube, podcasts, books, history, sports, squadsJson, health] = await Promise.all([
+  const [breaking, rss, youtube, podcasts, books, history, sports, squadsJson, honoursJson, health] = await Promise.all([
     fetchJsonSafe<{ updatedAt: string | null; items: BreakingNewsItem[] }>('./data/breaking.json', {
       updatedAt: null,
       items: [],
@@ -112,6 +113,9 @@ export async function loadOvaliaLiveBundle(): Promise<OvaliaLiveBundle> {
     fetchJsonSafe<{ clubs?: Record<string, PlayerRecord[]> }>('./data/club-squads.json', {
       clubs: {},
     }),
+    fetchJsonSafe<{ honours?: Record<string, string[]> }>('./data/player-honours.json', {
+      honours: {},
+    }),
     fetchJsonSafe<Record<string, FeedHealthEntry>>('./data/feed-health.json', {}),
   ]);
 
@@ -124,6 +128,7 @@ export async function loadOvaliaLiveBundle(): Promise<OvaliaLiveBundle> {
     history,
     sports,
     clubSquads: squadsJson.clubs || {},
+    playerHonours: honoursJson.honours || {},
     health,
   };
 }

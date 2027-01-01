@@ -8,6 +8,20 @@
     background-color: #0E0E10;
     color: #F4F4F5;
     font-family: 'Inter', 'Segoe UI', system-ui, -apple-system, sans-serif;
+    overscroll-behavior-y: none;
+    -webkit-tap-highlight-color: transparent;
+  }
+
+  body {
+    overscroll-behavior-y: none;
+    -webkit-tap-highlight-color: transparent;
+  }
+
+  button,
+  a,
+  [role="button"],
+  [role="tab"] {
+    touch-action: manipulation;
   }
 
   /* Scrollbar style Twitch sombre */
@@ -46,8 +60,40 @@
 }
 
 .breaking-ticker-container:hover .breaking-ticker-track,
-.breaking-ticker-container:focus-within .breaking-ticker-track {
+.breaking-ticker-container:focus-within .breaking-ticker-track,
+.breaking-ticker-container:active .breaking-ticker-track {
   animation-play-state: paused;
+}
+
+/* Zones sûres encoches / barre système mobile & défilement tactile sans barre visible */
+.pb-safe {
+  padding-bottom: env(safe-area-inset-bottom, 0px);
+}
+
+.pt-safe {
+  padding-top: env(safe-area-inset-top, 0px);
+}
+
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+  -webkit-overflow-scrolling: touch;
+}
+
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+
+/* Évite le zoom automatique d'iOS Safari au focus des champs de saisie */
+@media (max-width: 639px) {
+  input[type="text"],
+  input[type="email"],
+  input[type="password"],
+  input[type="search"],
+  textarea,
+  select {
+    font-size: 16px;
+  }
 }
 
 /* Volet mécanique aéroport (Split-Flap Display) */

@@ -1,4 +1,4 @@
-import React, { useState } from 'react';
+import React, { useEffect, useState } from 'react';
 import { Bell, BellOff, Check, X } from 'lucide-react';
 import {
   DEFAULT_PUSH_TARGET,
@@ -36,6 +36,14 @@ export const NotificationPreferencesModal: React.FC<NotificationPreferencesModal
   const [prefs, setPrefs] = useState<UserNotificationPrefs>(user.notificationPrefs);
   const [permStatus, setPermStatus] = useState(getNotificationPermission());
   const [savedMsg, setSavedMsg] = useState<string | null>(null);
+
+  useEffect(() => {
+    if (open) {
+      setPrefs(user.notificationPrefs);
+      setPermStatus(getNotificationPermission());
+      setSavedMsg(null);
+    }
+  }, [open, user.notificationPrefs]);
 
   if (!open) return null;
 
@@ -88,12 +96,12 @@ export const NotificationPreferencesModal: React.FC<NotificationPreferencesModal
 
   return (
     <div
-      className="fixed inset-0 z-50 flex items-center justify-center bg-black/80 p-4 backdrop-blur-sm"
+      className="fixed inset-0 z-50 flex items-center justify-center bg-black/80 p-2 backdrop-blur-sm sm:p-4"
       role="dialog"
       aria-modal="true"
       aria-labelledby="notif-modal-title"
     >
-      <div className="max-h-[90vh] w-full max-w-2xl overflow-y-auto rounded-2xl border border-[#00A8FF]/45 bg-[#18181B] p-6 shadow-twitch">
+      <div className="max-h-[92dvh] w-full max-w-2xl overflow-y-auto rounded-2xl border border-[#00A8FF]/45 bg-[#18181B] p-4 shadow-twitch sm:p-6">
         <div className="mb-4 flex items-center justify-between border-b border-zinc-800 pb-3">
           <div className="flex items-center gap-2">
             <Bell className="h-5 w-5 text-[#FFD600]" />

@@ -80,7 +80,7 @@ export const EuropeView: React.FC<EuropeViewProps> = ({
             onClick={onBack}
             data-speak="Bouton Retour"
             aria-label="Retour"
-            className="inline-flex items-center gap-1.5 rounded-xl border-2 border-[#FFD600] bg-[#FFD600] px-4 py-2 text-xs font-black uppercase tracking-wide text-[#0E0E10] shadow-yellow transition hover:bg-yellow-300"
+            className="hidden items-center gap-1.5 rounded-xl border-2 border-[#FFD600] bg-[#FFD600] px-4 py-2 text-xs font-black uppercase tracking-wide text-[#0E0E10] shadow-yellow transition hover:bg-yellow-300 lg:inline-flex"
           >
             <ArrowLeft className="h-4 w-4 stroke-[3]" />
             Retour
@@ -125,7 +125,7 @@ export const EuropeView: React.FC<EuropeViewProps> = ({
             </button>
           </div>
 
-          <div className="flex flex-wrap gap-1 rounded-xl border border-zinc-800 bg-[#141418] p-1" role="tablist">
+          <div className="no-scrollbar flex w-full flex-nowrap gap-1 overflow-x-auto rounded-xl border border-zinc-800 bg-[#141418] p-1 lg:w-auto lg:flex-wrap" role="tablist">
             {(
               [
                 ['clubs', `Équipes (${europeanClubs.length})`, Shield],
@@ -142,7 +142,7 @@ export const EuropeView: React.FC<EuropeViewProps> = ({
                 role="tab"
                 aria-selected={subTab === id}
                 onClick={() => setSubTab(id)}
-                className={`inline-flex items-center gap-1 rounded-lg px-2.5 py-1 text-xs font-black transition ${
+                className={`inline-flex shrink-0 items-center gap-1 whitespace-nowrap rounded-lg px-2.5 py-2 text-xs font-black transition lg:py-1 ${
                   subTab === id
                     ? 'bg-[#00A8FF] text-[#0E0E10]'
                     : 'text-zinc-300 hover:bg-zinc-800 hover:text-white'

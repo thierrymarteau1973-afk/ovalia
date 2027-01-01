@@ -5,12 +5,65 @@ import { sanitizeText } from '../security/sanitize';
 import { LeaderboardEntry, MatchItem, StandingRow } from '../types/ovalia';
 import { SpeakButton } from './SpeakButton';
 
-function resolveClubSlugByName(name: string): string | null {
+const CLUB_ALIASES: { pattern: RegExp; slug: string; feminine?: boolean }[] = [
+  // Clubs féminins Élite 1 & Élite 2 (prioritaires quand feminine = true)
+  { pattern: /\bromagnat\b/, slug: 'asm-romagnat', feminine: true },
+  { pattern: /\blou\b/, slug: 'lou-rugby-feminin', feminine: true },
+  { pattern: /\bracing\b/, slug: 'racing-cf-feminin', feminine: true },
+  { pattern: /\blille\b|villeneuv/, slug: 'stade-villeneuvois', feminine: true },
+  { pattern: /\blons\b/, slug: 'lons-section-paloise', feminine: true },
+  { pattern: /\bvalkyries\b|\bnormandie\b/, slug: 'valkyries-normandie', feminine: true },
+  { pattern: /\bstade francais\b|pink rockets/, slug: 'stade-francais-pink-rockets', feminine: true },
+  { pattern: /\ba\.?s\.?\s*bayonne|bayonnaise/, slug: 'as-bayonnaise-feminin', feminine: true },
+  { pattern: /\bbrive\b/, slug: 'ca-brive-feminin', feminine: true },
+  { pattern: /\bcolomiers\b/, slug: 'colomiers-feminin', feminine: true },
+  { pattern: /\bbobigny\b/, slug: 'ac-bobigny-93', feminine: true },
+  { pattern: /\bgrenoble\b|amazones/, slug: 'fc-grenoble-amazones', feminine: true },
+  { pattern: /\bla rochelle\b|rochelais/, slug: 'stade-rochelais-feminin', feminine: true },
+  { pattern: /\bmontpellier\b|\bmhr\b/, slug: 'montpellier-feminin', feminine: true },
+  { pattern: /\btoulon\b|mediterranee|\brctpm\b/, slug: 'rc-tpm-feminin', feminine: true },
+  { pattern: /\bblagnac\b/, slug: 'blagnac-feminin', feminine: true },
+  { pattern: /\bbordelais\b/, slug: 'stade-bordelais-feminin', feminine: true },
+  { pattern: /\btoulousain\b|\btoulouse\b/, slug: 'stade-toulousain-feminin', feminine: true },
+  { pattern: /\brennes\b|\brennais\b/, slug: 'stade-rennais-rugby', feminine: true },
+  { pattern: /\bnancy\b|\bseichamps\b/, slug: 'nancy-seichamps-feminin', feminine: true },
+  // Clubs masculins Top 14, Pro D2 & Nationale
+  { pattern: /\bpau\b|section paloise/, slug: 'section-paloise', feminine: false },
+  { pattern: /\blou\b|\blyon\b/, slug: 'lou-rugby', feminine: false },
+  { pattern: /\bbordeaux\b|\bubb\b/, slug: 'ubb', feminine: false },
+  { pattern: /\bstade francais\b/, slug: 'stade-francais-paris', feminine: false },
+  { pattern: /\bmontpellier\b|\bmhr\b/, slug: 'montpellier-hr', feminine: false },
+  { pattern: /\bperpignan\b|\busap\b/, slug: 'usa-perpignan', feminine: false },
+  { pattern: /\btoulon\b|\brct\b/, slug: 'rc-toulon', feminine: false },
+  { pattern: /\bclermont\b|\basm\b/, slug: 'asm-clermont', feminine: false },
+  { pattern: /\bbayonne\b|aviron bayonnais/, slug: 'aviron-bayonnais', feminine: false },
+  { pattern: /\bla rochelle\b|stade rochelais/, slug: 'stade-rochelais', feminine: false },
+  { pattern: /\bprovence\b|\baix\b/, slug: 'provence-rugby', feminine: false },
+  { pattern: /\bvalence\b|\bvrdr\b/, slug: 'valence-romans', feminine: false },
+  { pattern: /\bsoyaux\b|\bangouleme\b|\bsaxv\b/, slug: 'soyaux-angouleme', feminine: false },
+  { pattern: /\bnissa\b|\bnice\b/, slug: 'nissa-rugby', feminine: false },
+  { pattern: /\bnarbonn/, slug: 'rc-narbonne', feminine: false },
+  { pattern: /\bmont de marsan\b|\bmontois\b/, slug: 'stade-montois', feminine: false },
+];
+
+function resolveClubSlugByName(name: string, feminine = false): string | null {
   const norm = name
     .toLowerCase()
     .normalize('NFD')
-    .replace(/[\u0300-\u036f]/g, '');
-  for (const club of CLUBS_CATALOG) {
+    .replace(/[\u0300-\u036f]/g, '')
+    .replace(/[^a-z0-9.\s]+/g, ' ')
+    .replace(/\s+/g, ' ')
+    .trim();
+
+  for (const entry of CLUB_ALIASES) {
+    if (entry.feminine === feminine && entry.pattern.test(norm)) {
+      return entry.slug;
+    }
+  }
+
+  const pool = CLUBS_CATALOG.filter((c) => (feminine ? c.gender === 'feminin' : c.gender === 'masculin'));
+
+  for (const club of pool) {
     const cName = club.name
       .toLowerCase()
       .normalize('NFD')
@@ -19,7 +72,14 @@ function resolveClubSlugByName(name: string): string | null {
       .toLowerCase()
       .normalize('NFD')
       .replace(/[\u0300-\u036f]/g, '');
-    if (cName === norm || cName.includes(norm) || norm.includes(cName) || (cCity.length >= 4 && norm.includes(cCity))) {
+    const cCode = club.shortCode.toLowerCase();
+    if (
+      cName === norm ||
+      cName.includes(norm) ||
+      norm.includes(cName) ||
+      (cCity.length >= 3 && (norm === cCity || new RegExp(`\\b${cCity.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')}\\b`).test(norm))) ||
+      (cCode.length >= 3 && new RegExp(`\\b${cCode}\\b`).test(norm))
+    ) {
       return club.slug;
     }
   }
@@ -69,13 +129,13 @@ export const MatchResultsList: React.FC<MatchResultsListProps> = ({
               </div>
             </div>
             <div className="flex items-center justify-between gap-2">
-              <span className="flex-1 text-right text-xs font-bold text-white">
+              <span className="min-w-0 flex-1 break-words text-right text-[11px] font-bold leading-tight text-white sm:text-xs">
                 {sanitizeText(m.homeTeam)}
               </span>
-              <span className="rounded-lg border border-[#FFD600]/40 bg-[#0E0E10] px-2.5 py-0.5 font-mono text-sm font-black text-[#FFD600]">
+              <span className="shrink-0 rounded-lg border border-[#FFD600]/40 bg-[#0E0E10] px-2.5 py-0.5 font-mono text-sm font-black text-[#FFD600]">
                 {m.homeScore ?? '-'} — {m.awayScore ?? '-'}
               </span>
-              <span className="flex-1 text-left text-xs font-bold text-white">
+              <span className="min-w-0 flex-1 break-words text-left text-[11px] font-bold leading-tight text-white sm:text-xs">
                 {sanitizeText(m.awayTeam)}
               </span>
             </div>
@@ -106,99 +166,117 @@ export const StandingsAndLeadersPanel: React.FC<StandingsTableProps> = ({
   sourceName,
   onSelectClub,
 }) => {
+  const groupedPools = React.useMemo(() => {
+    const hasPools = standings.some((r) => Boolean(r.pool));
+    if (!hasPools) return [{ poolName: null as string | null, rows: standings }];
+    const map = new Map<string, StandingRow[]>();
+    for (const row of standings) {
+      const key = row.pool || 'Classement général';
+      if (!map.has(key)) map.set(key, []);
+      map.get(key)!.push(row);
+    }
+    return Array.from(map.entries()).map(([poolName, rows]) => ({ poolName, rows }));
+  }, [standings]);
+
   return (
     <div className="space-y-4">
-      <div className="overflow-x-auto rounded-2xl border border-zinc-800 bg-[#141418]">
-        {standings.length === 0 ? (
+      {standings.length === 0 ? (
+        <div className="overflow-x-auto rounded-2xl border border-zinc-800 bg-[#141418]">
           <div className="p-4 text-xs text-zinc-400">
             <p className="font-semibold text-zinc-200">Classement en attente de synchronisation</p>
             <p className="mt-1">
               Le classement officiel ({sourceName}) n’est pas encore exposé en flux ouvert pour cette division. Utilisez l’onglet Clubs pour consulter toutes les équipes et leurs joueurs.
             </p>
           </div>
-        ) : (
-          <div>
-            <div className="flex items-center justify-between border-b border-zinc-800 bg-[#0E0E10] px-3 py-2">
-              <span className="text-[11px] font-black uppercase tracking-wider text-[#FFD600]">
-                Classement ({standings.length} clubs)
-              </span>
+        </div>
+      ) : (
+        groupedPools.map(({ poolName, rows }) => (
+          <div key={poolName || 'main'} className="overflow-x-auto rounded-2xl border border-zinc-800 bg-[#141418]">
+            <div className="flex items-center justify-between gap-2 border-b border-zinc-800 bg-[#0E0E10] px-3 py-2">
+              <div className="flex items-center gap-2">
+                <span className="text-[11px] font-black uppercase tracking-wider text-[#FFD600]">
+                  {poolName ? `${poolName} (${rows.length} clubs)` : `Classement (${rows.length} clubs)`}
+                </span>
+                <span className="text-[10px] font-semibold text-zinc-500 sm:hidden">← Glisser →</span>
+              </div>
               <SpeakButton
                 compact
                 label="Lecture classement"
-                speakLabel="Bouton Lecture du classement"
-                text={`Classement ${sourceName}. ${standings
+                speakLabel={`Bouton Lecture du classement ${poolName || sourceName}`}
+                text={`Classement ${poolName ? `${poolName}, ` : ''}${sourceName}. ${rows
                   .slice(0, 6)
                   .map((r) => `${r.rank}e ${r.clubName} avec ${r.points} points`)
                   .join('. ')}`}
               />
             </div>
-            <table className="w-full min-w-[580px] border-collapse text-left text-xs">
-            <thead>
-              <tr className="border-b border-zinc-800 bg-[#0E0E10] text-[10px] font-black uppercase tracking-wider text-zinc-400">
-                <th className="px-3 py-2">#</th>
-                <th className="px-3 py-2">Club (cliquer pour ouvrir)</th>
-                <th className="px-2 py-2 text-center">J</th>
-                <th className="px-2 py-2 text-center">G</th>
-                <th className="px-2 py-2 text-center">N</th>
-                <th className="px-2 py-2 text-center">P</th>
-                <th className="px-2 py-2 text-center text-[#FFD600]" title="Bonus Offensifs">BO</th>
-                <th className="px-2 py-2 text-center text-[#00A8FF]" title="Bonus Défensifs">BD</th>
-                <th className="px-2 py-2 text-center">Diff</th>
-                <th className="px-3 py-2 text-right text-[#FFD600]">Pts</th>
-              </tr>
-            </thead>
-            <tbody className="divide-y divide-zinc-800/70">
-              {standings.map((row) => {
-                const matchedSlug = row.clubSlug || resolveClubSlugByName(row.clubName);
-                const clickable = Boolean(onSelectClub && matchedSlug);
-                return (
-                  <tr
-                    key={`${row.rank}-${row.clubName}`}
-                    onClick={() => {
-                      if (clickable && matchedSlug && onSelectClub) onSelectClub(matchedSlug);
-                    }}
-                    className={`${clickable ? 'cursor-pointer hover:bg-[#1E222D]' : 'hover:bg-[#1C1C22]'}`}
-                  >
-                    <td className="px-3 py-2 font-mono font-black text-zinc-400">{row.rank}</td>
-                    <td className="px-3 py-2 font-bold text-white">
-                      {clickable ? (
-                        <span className="text-white underline-offset-2 hover:text-[#FFD600] hover:underline">
-                          {sanitizeText(row.clubName)}
+            <table className="w-full min-w-[540px] border-collapse text-left text-xs">
+              <thead>
+                <tr className="border-b border-zinc-800 bg-[#0E0E10] text-[10px] font-black uppercase tracking-wider text-zinc-400">
+                  <th className="sticky left-0 z-10 w-8 bg-[#0E0E10] px-2 py-2 sm:px-3">#</th>
+                  <th className="sticky left-8 z-10 bg-[#0E0E10] px-2 py-2 shadow-[2px_0_6px_rgba(0,0,0,0.45)] sm:left-10 sm:px-3 sm:shadow-none">Club</th>
+                  <th className="px-2 py-2 text-center">J</th>
+                  <th className="px-2 py-2 text-center">G</th>
+                  <th className="px-2 py-2 text-center">N</th>
+                  <th className="px-2 py-2 text-center">P</th>
+                  <th className="px-2 py-2 text-center text-[#FFD600]" title="Bonus Offensifs">BO</th>
+                  <th className="px-2 py-2 text-center text-[#00A8FF]" title="Bonus Défensifs">BD</th>
+                  <th className="px-2 py-2 text-center">Diff</th>
+                  <th className="px-3 py-2 text-right text-[#FFD600]">Pts</th>
+                </tr>
+              </thead>
+              <tbody className="divide-y divide-zinc-800/70">
+                {rows.map((row) => {
+                  const matchedSlug = row.clubSlug || resolveClubSlugByName(row.clubName, feminineLabels);
+                  const clickable = Boolean(onSelectClub && matchedSlug);
+                  return (
+                    <tr
+                      key={`${poolName || 'g'}-${row.rank}-${row.clubName}`}
+                      data-speak={`${row.rank}e, ${row.clubName}, ${row.points} points, ${row.played} joués, ${row.won} gagnés, ${row.lost} perdus`}
+                      onClick={() => {
+                        if (clickable && matchedSlug && onSelectClub) onSelectClub(matchedSlug);
+                      }}
+                      className={`${clickable ? 'group cursor-pointer hover:bg-[#1E222D]' : 'hover:bg-[#1C1C22]'}`}
+                    >
+                      <td className="sticky left-0 z-10 w-8 bg-[#141418] px-2 py-2.5 font-mono font-black text-zinc-400 group-hover:bg-[#1E222D] sm:px-3 sm:py-2">{row.rank}</td>
+                      <td className="sticky left-8 z-10 max-w-[140px] truncate bg-[#141418] px-2 py-2.5 font-bold text-white shadow-[2px_0_6px_rgba(0,0,0,0.45)] group-hover:bg-[#1E222D] sm:left-10 sm:max-w-none sm:px-3 sm:py-2 sm:shadow-none">
+                        {clickable ? (
+                          <span className="text-white underline-offset-2 hover:text-[#FFD600] hover:underline">
+                            {sanitizeText(row.clubName)}
+                          </span>
+                        ) : (
+                          sanitizeText(row.clubName)
+                        )}
+                      </td>
+                      <td className="px-2 py-2 text-center font-mono text-zinc-300">{row.played}</td>
+                      <td className="px-2 py-2 text-center font-mono text-emerald-400">{row.won}</td>
+                      <td className="px-2 py-2 text-center font-mono text-zinc-400">{row.drawn}</td>
+                      <td className="px-2 py-2 text-center font-mono text-rose-400">{row.lost}</td>
+                      <td className="px-2 py-2 text-center">
+                        <span className="inline-block min-w-[24px] rounded bg-[#FFD600]/20 px-1.5 py-0.5 font-mono font-black text-[#FFD600]">
+                          {row.offensiveBonus}
                         </span>
-                      ) : (
-                        sanitizeText(row.clubName)
-                      )}
-                    </td>
-                    <td className="px-2 py-2 text-center font-mono text-zinc-300">{row.played}</td>
-                    <td className="px-2 py-2 text-center font-mono text-emerald-400">{row.won}</td>
-                    <td className="px-2 py-2 text-center font-mono text-zinc-400">{row.drawn}</td>
-                    <td className="px-2 py-2 text-center font-mono text-rose-400">{row.lost}</td>
-                    <td className="px-2 py-2 text-center">
-                      <span className="inline-block min-w-[24px] rounded bg-[#FFD600]/20 px-1.5 py-0.5 font-mono font-black text-[#FFD600]">
-                        {row.offensiveBonus}
-                      </span>
-                    </td>
-                    <td className="px-2 py-2 text-center">
-                      <span className="inline-block min-w-[24px] rounded bg-[#00A8FF]/20 px-1.5 py-0.5 font-mono font-black text-[#38BDF8]">
-                        {row.defensiveBonus}
-                      </span>
-                    </td>
-                    <td className="px-2 py-2 text-center font-mono text-zinc-300">
-                      {row.diff !== null && row.diff !== undefined
-                        ? `${row.diff > 0 ? '+' : ''}${row.diff}`
-                        : '—'}
-                    </td>
-                    <td className="px-3 py-2 text-right font-mono text-xs font-black text-[#FFD600]">
-                      {row.points}
-                    </td>
-                  </tr>
-                );
-              })}
-            </tbody>
-          </table>
+                      </td>
+                      <td className="px-2 py-2 text-center">
+                        <span className="inline-block min-w-[24px] rounded bg-[#00A8FF]/20 px-1.5 py-0.5 font-mono font-black text-[#38BDF8]">
+                          {row.defensiveBonus}
+                        </span>
+                      </td>
+                      <td className="px-2 py-2 text-center font-mono text-zinc-300">
+                        {row.diff !== null && row.diff !== undefined
+                          ? `${row.diff > 0 ? '+' : ''}${row.diff}`
+                          : '—'}
+                      </td>
+                      <td className="px-3 py-2 text-right font-mono text-xs font-black text-[#FFD600]">
+                        {row.points}
+                      </td>
+                    </tr>
+                  );
+                })}
+              </tbody>
+            </table>
           </div>
-        )}
-      </div>
+        ))
+      )}
 
       {showTop10 && (topTryScorers.length > 0 || topPointScorers.length > 0) && (
         <div className="grid grid-cols-1 gap-3 md:grid-cols-2">
@@ -305,10 +383,10 @@ export const UpcomingMatchesPanel: React.FC<UpcomingMatchesProps> = ({
                 </span>
               </div>
 
-              <div className="my-1.5 flex items-center justify-between gap-2 text-xs font-black text-white">
-                <span className="flex-1 text-right">{sanitizeText(m.homeTeam)}</span>
-                <span className="rounded bg-zinc-800 px-2 py-0.5 text-[10px] text-[#FFD600]">VS</span>
-                <span className="flex-1 text-left">{sanitizeText(m.awayTeam)}</span>
+              <div className="my-1.5 flex items-center justify-between gap-2 text-[11px] font-black leading-tight text-white sm:text-xs">
+                <span className="min-w-0 flex-1 break-words text-right">{sanitizeText(m.homeTeam)}</span>
+                <span className="shrink-0 rounded bg-zinc-800 px-2 py-0.5 text-[10px] text-[#FFD600]">VS</span>
+                <span className="min-w-0 flex-1 break-words text-left">{sanitizeText(m.awayTeam)}</span>
               </div>
 
               <div className="mt-2 flex items-center justify-between gap-2">
@@ -340,14 +418,14 @@ export const UpcomingMatchesPanel: React.FC<UpcomingMatchesProps> = ({
 
       {selectedMatchForCompos && (
         <div
-          className="fixed inset-0 z-50 flex items-center justify-center bg-black/85 p-4 backdrop-blur-sm"
+          className="fixed inset-0 z-50 flex items-center justify-center bg-black/85 p-2 backdrop-blur-sm sm:p-4"
           role="dialog"
           aria-modal="true"
           onClick={(e) => {
             if (e.target === e.currentTarget) setSelectedMatchForCompos(null);
           }}
         >
-          <div className="max-h-[88vh] w-full max-w-2xl overflow-y-auto rounded-2xl border border-[#00A8FF]/50 bg-[#18181B] p-5 shadow-2xl">
+          <div className="max-h-[92dvh] w-full max-w-2xl overflow-y-auto rounded-2xl border border-[#00A8FF]/50 bg-[#18181B] p-4 shadow-2xl sm:p-5">
             <div className="mb-4 flex items-center justify-between border-b border-zinc-800 pb-3">
               <div className="flex items-center gap-2">
                 <Shield className="h-5 w-5 text-[#FFD600]" />

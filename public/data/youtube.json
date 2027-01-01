@@ -1,6 +1,26 @@
 {
-  "updatedAt": "2026-12-31T15:48:56.050Z",
+  "updatedAt": "2026-12-31T17:48:49.089Z",
   "videos": [
+    {
+      "videoId": "bUs3IlX1qGI",
+      "title": "PRO D2 Best Of 2026 - La magnifique interception de Ben Botica 🚀",
+      "channelTitle": "PRO D2 - Officiel",
+      "publishedAt": "2026-12-31T16:21:41.000Z",
+      "thumbnailUrl": "https://i.ytimg.com/vi/bUs3IlX1qGI/hqdefault.jpg",
+      "watchUrl": "https://www.youtube.com/watch?v=bUs3IlX1qGI",
+      "category": "resume",
+      "tag": "prod2"
+    },
+    {
+      "videoId": "Bg2mbjfDkDk",
+      "title": "PRO D2 Best Of 2026 - Quand Nicolas Elissondo prend les choses en main 🔥",
+      "channelTitle": "PRO D2 - Officiel",
+      "publishedAt": "2026-12-31T16:19:59.000Z",
+      "thumbnailUrl": "https://i.ytimg.com/vi/Bg2mbjfDkDk/hqdefault.jpg",
+      "watchUrl": "https://www.youtube.com/watch?v=Bg2mbjfDkDk",
+      "category": "resume",
+      "tag": "prod2"
+    },
     {
       "videoId": "wgpSI6YpJMY",
       "title": "Conférence de presse | Aviron Bayonnais vs. Stade Toulousain | Top 14 - J14 🔴⚫️",
@@ -173,7 +193,7 @@
     },
     {
       "videoId": "sBYcyCfgkLc",
-      "title": "PRO D2 - Même en plein soin, ça continue d'arbitrer 😂",
+      "title": "PRO D2 Best Of 2026 - Même en plein soin, ça continue d'arbitrer 😂",
       "channelTitle": "PRO D2 - Officiel",
       "publishedAt": "2026-12-28T15:37:43.000Z",
       "thumbnailUrl": "https://i.ytimg.com/vi/sBYcyCfgkLc/hqdefault.jpg",
@@ -448,26 +468,6 @@
       "publishedAt": "2026-12-20T23:00:29.000Z",
       "thumbnailUrl": "https://i.ytimg.com/vi/5vDfDh_gYvo/hqdefault.jpg",
       "watchUrl": "https://www.youtube.com/watch?v=5vDfDh_gYvo",
-      "category": "resume",
-      "tag": "prod2"
-    },
-    {
-      "videoId": "o1JzxFL2KV0",
-      "title": "PRO D2 Saison 2026-2027 J15 - Résumé Stade Aurillacois - RC Narbonnais",
-      "channelTitle": "PRO D2 - Officiel",
-      "publishedAt": "2026-12-20T23:00:26.000Z",
-      "thumbnailUrl": "https://i.ytimg.com/vi/o1JzxFL2KV0/hqdefault.jpg",
-      "watchUrl": "https://www.youtube.com/watch?v=o1JzxFL2KV0",
-      "category": "resume",
-      "tag": "prod2"
-    },
-    {
-      "videoId": "NDzyTRhwKMU",
-      "title": "PRO D2 Saison 2026-2027 J15 - Résumé USON Nevers - Provence Rugby",
-      "channelTitle": "PRO D2 - Officiel",
-      "publishedAt": "2026-12-20T23:00:22.000Z",
-      "thumbnailUrl": "https://i.ytimg.com/vi/NDzyTRhwKMU/hqdefault.jpg",
-      "watchUrl": "https://www.youtube.com/watch?v=NDzyTRhwKMU",
       "category": "resume",
       "tag": "prod2"
     },

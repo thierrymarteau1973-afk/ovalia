@@ -101,7 +101,7 @@ export const ArticleReaderModal: React.FC<ArticleReaderModalProps> = ({
 
   return (
     <div
-      className="fixed inset-0 z-50 flex items-center justify-center bg-black/85 p-3 backdrop-blur-sm sm:p-6"
+      className="fixed inset-0 z-50 flex items-center justify-center bg-black/85 p-2 backdrop-blur-sm sm:p-6"
       role="dialog"
       aria-modal="true"
       aria-label={`Lecture sombre : ${safeTitle}`}
@@ -109,7 +109,7 @@ export const ArticleReaderModal: React.FC<ArticleReaderModalProps> = ({
         if (e.target === e.currentTarget) onClose();
       }}
     >
-      <div className="flex max-h-[88vh] w-full max-w-3xl flex-col overflow-hidden rounded-2xl border border-[#00A8FF]/50 bg-[#0E0E10] text-zinc-100 shadow-2xl">
+      <div className="flex max-h-[92dvh] w-full max-w-3xl flex-col overflow-hidden rounded-2xl border border-[#00A8FF]/50 bg-[#0E0E10] text-zinc-100 shadow-2xl">
         {/* Barre supérieure du lecteur sombre sans cookies ni popups d'abonnement */}
         <div className="flex items-center justify-between gap-3 border-b border-zinc-800 bg-[#141418] px-4 py-3">
           <div className="flex flex-wrap items-center gap-2 text-xs">

@@ -78,7 +78,7 @@ export const ClubDetailView: React.FC<ClubDetailViewProps> = ({
         heightCm: p.heightCm ?? extra.heightCm ?? null,
         weightKg: p.weightKg ?? extra.weightKg ?? null,
         caps: p.caps ?? extra.caps ?? null,
-        honours: extra.honours && extra.honours.length > 0 ? extra.honours : p.honours,
+        honours: p.honours && p.honours.length > 0 ? p.honours : extra.honours || [],
       };
     });
   }, [club, liveSquad]);
@@ -88,9 +88,9 @@ export const ClubDetailView: React.FC<ClubDetailViewProps> = ({
     return allClubPlayers.filter((p) => {
       if (positionGroup !== 'all') {
         const pos = p.position.toLowerCase();
-        if (positionGroup === 'avants' && !/pilier|talonneur|ligne|flanker/i.test(pos)) return false;
+        if (positionGroup === 'avants' && !/pilier|talonneur|ligne|flanker|avant/i.test(pos)) return false;
         if (positionGroup === 'charniere' && !/m[êe]l[ée]e|ouverture/i.test(pos)) return false;
-        if (positionGroup === 'arrieres' && !/centre|ailier|arri[èe]re/i.test(pos)) return false;
+        if (positionGroup === 'arrieres' && !/centre|ailier|arri[èe]re|trois[- ]quarts/i.test(pos)) return false;
       }
       if (!q) return true;
       return p.name.toLowerCase().includes(q) || p.position.toLowerCase().includes(q);
@@ -171,7 +171,7 @@ export const ClubDetailView: React.FC<ClubDetailViewProps> = ({
             onClick={onBack}
             data-speak="Bouton Retour"
             aria-label="Retour"
-            className="inline-flex items-center gap-1.5 rounded-xl border-2 border-[#FFD600] bg-[#FFD600] px-4 py-2 text-xs font-black uppercase tracking-wide text-[#0E0E10] shadow-yellow transition hover:bg-yellow-300"
+            className="hidden items-center gap-1.5 rounded-xl border-2 border-[#FFD600] bg-[#FFD600] px-4 py-2 text-xs font-black uppercase tracking-wide text-[#0E0E10] shadow-yellow transition hover:bg-yellow-300 lg:inline-flex"
           >
             <ArrowLeft className="h-4 w-4 stroke-[3]" />
             Retour
@@ -239,7 +239,7 @@ export const ClubDetailView: React.FC<ClubDetailViewProps> = ({
 
       {/* Onglets du club + filtre joueur */}
       <div className="flex shrink-0 flex-wrap items-center justify-between gap-2 rounded-xl border border-zinc-800 bg-[#141418] p-1">
-        <div className="flex flex-wrap gap-1" role="tablist">
+        <div className="no-scrollbar flex w-full flex-nowrap gap-1 overflow-x-auto lg:w-auto lg:flex-wrap" role="tablist">
           {(
             [
               ['pro', `Fiches Joueurs (${squadPlayers.length})`, Users],
@@ -257,7 +257,7 @@ export const ClubDetailView: React.FC<ClubDetailViewProps> = ({
               aria-selected={activeTab === id}
               onClick={() => setActiveTab(id)}
               data-speak={`${club.name}, ${label}`}
-              className={`inline-flex items-center gap-1.5 rounded-lg px-3 py-1.5 text-xs font-black transition ${
+              className={`inline-flex shrink-0 items-center gap-1.5 whitespace-nowrap rounded-lg px-3 py-2 text-xs font-black transition lg:py-1.5 ${
                 activeTab === id
                   ? 'bg-[#00A8FF] text-[#0E0E10] shadow-electric'
                   : 'text-zinc-300 hover:bg-zinc-800 hover:text-white'
@@ -270,37 +270,39 @@ export const ClubDetailView: React.FC<ClubDetailViewProps> = ({
         </div>
 
         {activeTab === 'pro' && (
-          <div className="flex flex-wrap items-center gap-1.5">
-            {(
-              [
-                ['all', `Tous (${allClubPlayers.length})`],
-                ['avants', 'Avants'],
-                ['charniere', 'Charnière'],
-                ['arrieres', 'Trois-quarts'],
-              ] as const
-            ).map(([gid, glabel]) => (
-              <button
-                key={gid}
-                type="button"
-                onClick={() => setPositionGroup(gid)}
-                data-speak={`Filtrer ${glabel}`}
-                className={`rounded-lg border px-2 py-1 text-[10px] font-black transition ${
-                  positionGroup === gid
-                    ? 'border-[#FFD600] bg-[#FFD600]/20 text-[#FFD600]'
-                    : 'border-zinc-700 bg-[#0E0E10] text-zinc-400 hover:text-white'
-                }`}
-              >
-                {glabel}
-              </button>
-            ))}
-            <div className="relative flex-1 sm:w-[190px]">
+          <div className="flex w-full flex-wrap items-center gap-1.5 lg:w-auto">
+            <div className="no-scrollbar flex w-full flex-nowrap items-center gap-1.5 overflow-x-auto sm:w-auto">
+              {(
+                [
+                  ['all', `Tous (${allClubPlayers.length})`],
+                  ['avants', 'Avants'],
+                  ['charniere', 'Charnière'],
+                  ['arrieres', 'Trois-quarts'],
+                ] as const
+              ).map(([gid, glabel]) => (
+                <button
+                  key={gid}
+                  type="button"
+                  onClick={() => setPositionGroup(gid)}
+                  data-speak={`Filtrer ${glabel}`}
+                  className={`shrink-0 whitespace-nowrap rounded-lg border px-2.5 py-1.5 text-[10px] font-black transition lg:px-2 lg:py-1 ${
+                    positionGroup === gid
+                      ? 'border-[#FFD600] bg-[#FFD600]/20 text-[#FFD600]'
+                      : 'border-zinc-700 bg-[#0E0E10] text-zinc-400 hover:text-white'
+                  }`}
+                >
+                  {glabel}
+                </button>
+              ))}
+            </div>
+            <div className="relative w-full sm:w-[190px]">
               <Search className="pointer-events-none absolute left-2.5 top-1/2 h-3.5 w-3.5 -translate-y-1/2 text-zinc-500" />
               <input
                 type="text"
                 value={playerQuery}
                 onChange={(e) => setPlayerQuery(e.target.value)}
                 placeholder="Nom ou poste…"
-                className="w-full rounded-lg border border-zinc-700 bg-[#0E0E10] py-1 pl-8 pr-2.5 text-xs text-zinc-100 placeholder-zinc-500 focus:border-[#00A8FF] focus:outline-none"
+                className="w-full rounded-lg border border-zinc-700 bg-[#0E0E10] py-1.5 pl-8 pr-2.5 text-xs text-zinc-100 placeholder-zinc-500 focus:border-[#00A8FF] focus:outline-none lg:py-1"
               />
             </div>
           </div>

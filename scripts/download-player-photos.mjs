@@ -1,3 +1,4 @@
+import crypto from 'node:crypto';
 import fs from 'node:fs/promises';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
@@ -9,6 +10,13 @@ const PHOTOS_JSON = path.join(ROOT_DIR, 'public', 'data', 'player-photos.json');
 const OUT_DIR = path.join(ROOT_DIR, 'public', 'images', 'players');
 
 const HEADERS = {
+  'User-Agent':
+    'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36',
+  Accept: 'image/avif,image/webp,image/png,image/jpeg,image/*,*/*;q=0.8',
+  'Accept-Language': 'fr-FR,fr;q=0.9,en;q=0.5',
+};
+
+const WIKI_HEADERS = {
   'User-Agent': 'OvaliaRugbyPWA/1.0 (https://github.com/ovalia-pwa; local-portrait-cache)',
   Accept: 'image/jpeg,image/png,image/webp,image/*,*/*;q=0.8',
 };
@@ -51,25 +59,27 @@ function detectImageExt(buf) {
 /**
  * Résout en lots les noms de fichiers Commons (Special:FilePath/...) vers leurs URLs directes
  * upload.wikimedia.org 320px via l'API MediaWiki (évite les 302 + 429 sur Special:FilePath).
+ * Laisse passer intactes les autres URLs HTTPS (LNR CDN, sites officiels des clubs).
  */
 async function resolveDirectThumbUrls(entries) {
-  const resolved = new Map(); // playerKey -> direct upload.wikimedia.org url
+  const resolved = new Map();
   const commonsItems = [];
 
   for (const [key, rawUrl] of entries) {
     if (typeof rawUrl !== 'string') continue;
-    if (rawUrl.startsWith('./images/players/')) {
-      resolved.set(key, rawUrl);
+    const trimmed = rawUrl.trim();
+    if (trimmed.startsWith('./images/players/')) {
+      resolved.set(key, trimmed);
       continue;
     }
-    if (rawUrl.startsWith('https://upload.wikimedia.org/')) {
-      resolved.set(key, rawUrl);
-      continue;
-    }
-    const m = rawUrl.match(/Special:FilePath\/([^?]+)/i);
+    const m = trimmed.match(/Special:FilePath\/([^?]+)/i);
     if (m) {
       const fileTitle = `File:${decodeURIComponent(m[1]).replace(/_/g, ' ')}`;
-      commonsItems.push({ key, fileTitle, fallbackUrl: rawUrl });
+      commonsItems.push({ key, fileTitle, fallbackUrl: trimmed });
+      continue;
+    }
+    if (trimmed.startsWith('https://')) {
+      resolved.set(key, trimmed);
     }
   }
 
@@ -82,7 +92,7 @@ async function resolveDirectThumbUrls(entries) {
       `&redirects=1&prop=imageinfo&iiprop=url&iiurlwidth=320&titles=${encodeURIComponent(titles)}`;
 
     try {
-      const res = await fetch(apiUrl, { headers: { ...HEADERS, Accept: 'application/json' } });
+      const res = await fetch(apiUrl, { headers: { ...WIKI_HEADERS, Accept: 'application/json' } });
       if (res.ok) {
         const json = await res.json();
         const normMap = new Map();
@@ -110,30 +120,35 @@ async function resolveDirectThumbUrls(entries) {
     } catch {
       for (const item of batch) resolved.set(item.key, item.fallbackUrl);
     }
-    await sleep(250);
+    await sleep(200);
   }
 
   return resolved;
 }
 
 async function downloadImageWithRetry(url) {
-  for (let attempt = 0; attempt < 4; attempt++) {
+  const isWiki = /wikimedia\.org|wikipedia\.org/i.test(url);
+  const reqHeaders = isWiki ? WIKI_HEADERS : HEADERS;
+  const maxAttempts = isWiki ? 4 : 2;
+
+  for (let attempt = 0; attempt < maxAttempts; attempt++) {
     const controller = new AbortController();
-    const timer = setTimeout(() => controller.abort(), 15000);
+    const timer = setTimeout(() => controller.abort(), 14000);
     try {
-      const res = await fetch(url, { signal: controller.signal, redirect: 'follow', headers: HEADERS });
+      const res = await fetch(url, { signal: controller.signal, redirect: 'follow', headers: reqHeaders });
       if (res.status === 429 || res.status === 503) {
-        const waitMs = 1500 * (attempt + 1);
-        await sleep(waitMs);
+        await sleep(1400 * (attempt + 1));
         continue;
       }
       if (!res.ok) return null;
+      const contentType = res.headers.get('content-type') || '';
+      if (contentType && /text\/html|svg|json/i.test(contentType)) return null;
       const buf = Buffer.from(await res.arrayBuffer());
       const ext = detectImageExt(buf);
-      if (!ext || buf.length < 1500) return null;
+      if (!ext || buf.length < 2000) return null;
       return { buf, ext };
     } catch {
-      await sleep(800 * (attempt + 1));
+      await sleep(500 * (attempt + 1));
     } finally {
       clearTimeout(timer);
     }
@@ -141,22 +156,24 @@ async function downloadImageWithRetry(url) {
   return null;
 }
 
-export async function downloadAllPlayerPhotosLocally() {
+export async function downloadAllPlayerPhotosLocally(options = {}) {
+  const { sourceLabel } = options;
   await fs.mkdir(OUT_DIR, { recursive: true });
   const raw = JSON.parse(await fs.readFile(PHOTOS_JSON, 'utf8'));
   const entries = Object.entries(raw.photos || {});
 
-  console.log(`[OVALIA PORTRAITS] Résolution des URLs directes pour ${entries.length} joueurs...`);
+  console.log(`[OVALIA PORTRAITS] Résolution & téléchargement pour ${entries.length} joueurs...`);
   const resolvedMap = await resolveDirectThumbUrls(entries);
 
   const localPhotos = {};
+  const newlyDownloadedHashes = new Map(); // sha256 -> Array<{ key, filePath }>
   let okCount = 0;
   let cachedCount = 0;
   let failCount = 0;
 
   const list = Array.from(resolvedMap.entries());
   let idx = 0;
-  const CONCURRENCY = 3;
+  const CONCURRENCY = 6;
 
   async function worker() {
     while (idx < list.length) {
@@ -170,7 +187,7 @@ export async function downloadAllPlayerPhotosLocally() {
         const candidate = path.join(OUT_DIR, `${slug}${ext}`);
         try {
           const st = await fs.stat(candidate);
-          if (st.size > 1500) {
+          if (st.size >= 1500) {
             existingRel = `./images/players/${slug}${ext}`;
             break;
           }
@@ -193,28 +210,62 @@ export async function downloadAllPlayerPhotosLocally() {
 
       const downloaded = await downloadImageWithRetry(url);
       if (downloaded) {
+        const hash = crypto.createHash('sha256').update(downloaded.buf).digest('hex');
         const fileName = `${slug}${downloaded.ext}`;
-        await fs.writeFile(path.join(OUT_DIR, fileName), downloaded.buf);
+        const filePath = path.join(OUT_DIR, fileName);
+        await fs.writeFile(filePath, downloaded.buf);
         localPhotos[playerKey] = `./images/players/${fileName}`;
+        if (!newlyDownloadedHashes.has(hash)) newlyDownloadedHashes.set(hash, []);
+        newlyDownloadedHashes.get(hash).push({ key: playerKey, filePath });
         okCount++;
       } else {
         failCount++;
       }
 
-      await sleep(120);
+      if (/wikimedia\.org|wikipedia\.org/i.test(url)) {
+        await sleep(120);
+      } else {
+        await sleep(30);
+      }
     }
   }
 
   await Promise.all(Array.from({ length: CONCURRENCY }, () => worker()));
+
+  // Protection anti-silhouette : toute nouvelle image identique (SHA-256) pour >= 3 joueurs est supprimée
+  let removedSilhouettes = 0;
+  for (const [, items] of newlyDownloadedHashes.entries()) {
+    if (items.length >= 3) {
+      for (const it of items) {
+        try {
+          await fs.unlink(it.filePath);
+        } catch {
+          // ignore
+        }
+        delete localPhotos[it.key];
+        okCount--;
+        removedSilhouettes++;
+      }
+    }
+  }
+
+  if (removedSilhouettes > 0) {
+    console.log(
+      `[OVALIA PORTRAITS] Protection anti-silhouette : ${removedSilhouettes} image(s) générique(s) dupliquée(s) écartée(s).`
+    );
+  }
 
   await fs.writeFile(
     PHOTOS_JSON,
     JSON.stringify(
       {
         updatedAt: new Date().toISOString(),
-        source: 'Portraits locaux vérifiés (Wikimedia Commons / Wikipedia CC — hébergés localement, zéro 429)',
+        source:
+          sourceLabel ||
+          raw.source ||
+          'Portraits locaux vérifiés (LNR officielle, sites officiels clubs, Wikimedia Commons / Wikipedia CC)',
         totalPlayers: raw.totalPlayers || entries.length,
-        matchedCount: okCount,
+        matchedCount: Object.keys(localPhotos).length,
         photos: localPhotos,
       },
       null,
@@ -224,8 +275,15 @@ export async function downloadAllPlayerPhotosLocally() {
   );
 
   console.log(
-    `[OVALIA PORTRAITS] Terminé : ${okCount} portraits locaux prêts (${cachedCount} déjà en cache, ${failCount} non récupérés).`
+    `[OVALIA PORTRAITS] Terminé : ${Object.keys(localPhotos).length} portraits locaux prêts (${cachedCount} déjà en cache, ${okCount - cachedCount} nouveaux, ${failCount} non récupérés).`
   );
+  return {
+    total: Object.keys(localPhotos).length,
+    cached: cachedCount,
+    newlyAdded: Math.max(0, okCount - cachedCount),
+    failed: failCount,
+    removedSilhouettes,
+  };
 }
 
 if (process.argv[1]?.endsWith('download-player-photos.mjs')) {

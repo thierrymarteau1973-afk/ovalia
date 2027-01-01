@@ -165,7 +165,7 @@ export const CommunityView: React.FC<CommunityViewProps> = ({ user, onBack, onOp
             type="button"
             onClick={onBack}
             data-speak="Retour à l'accueil OVALIA"
-            className="inline-flex items-center gap-1.5 rounded-xl border border-zinc-700 bg-[#18181B] px-3 py-2 text-xs font-bold text-zinc-200 hover:border-[#00A8FF] hover:text-[#00A8FF]"
+            className="hidden items-center gap-1.5 rounded-xl border border-zinc-700 bg-[#18181B] px-3 py-2 text-xs font-bold text-zinc-200 hover:border-[#00A8FF] hover:text-[#00A8FF] lg:inline-flex"
           >
             <ArrowLeft className="h-4 w-4" />
             Accueil
@@ -187,14 +187,14 @@ export const CommunityView: React.FC<CommunityViewProps> = ({ user, onBack, onOp
       </div>
 
       {/* Sélecteur de salons */}
-      <div className="flex flex-wrap gap-2">
+      <div className="no-scrollbar flex w-full flex-nowrap gap-2 overflow-x-auto lg:flex-wrap" role="tablist">
         {ROOMS.map((r) => (
           <button
             key={r.id}
             type="button"
             onClick={() => setRoom(r.id)}
             data-speak={`Salon communautaire ${r.label}`}
-            className={`rounded-xl border px-3.5 py-2 text-xs font-black transition ${
+            className={`shrink-0 whitespace-nowrap rounded-xl border px-3.5 py-2 text-xs font-black transition ${
               room === r.id
                 ? 'border-[#00A8FF] bg-[#00A8FF] text-[#0E0E10]'
                 : 'border-zinc-800 bg-[#18181B] text-zinc-300 hover:border-[#FFD600]/60'

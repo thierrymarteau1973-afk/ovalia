@@ -179,14 +179,14 @@ export const PlayerCard: React.FC<PlayerCardProps> = ({
 
       {modalMode && (
         <div
-          className="fixed inset-0 z-50 flex items-center justify-center bg-black/85 p-4 backdrop-blur-sm"
+          className="fixed inset-0 z-50 flex items-center justify-center bg-black/85 p-2 backdrop-blur-sm sm:p-4"
           role="dialog"
           aria-modal="true"
           onClick={(e) => {
             if (e.target === e.currentTarget) setModalMode(null);
           }}
         >
-          <div className="max-h-[88vh] w-full max-w-2xl overflow-y-auto rounded-2xl border border-[#00A8FF]/50 bg-[#141418] p-5 shadow-2xl">
+          <div className="max-h-[92dvh] w-full max-w-2xl overflow-y-auto rounded-2xl border border-[#00A8FF]/50 bg-[#141418] p-4 shadow-2xl sm:p-5">
             <div className="mb-4 flex items-center justify-between border-b border-zinc-800 pb-3">
               <div className="flex items-center gap-3">
                 <div className="flex h-16 w-16 shrink-0 items-center justify-center overflow-hidden rounded-xl border border-[#FFD600]/50 bg-[#0E0E10] text-sm font-black text-[#FFD600]">

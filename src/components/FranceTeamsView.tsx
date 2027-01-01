@@ -25,6 +25,7 @@ import { YouTubeCard } from './YouTubeCard';
 
 interface FranceTeamsViewProps {
   franceData: Partial<Record<FranceTeamId, FranceSportsData>>;
+  playerHonours?: Record<string, string[]>;
   rssArticles: (RssArticle & { tags?: string[] })[];
   youtubeVideos: YouTubeVideoItem[];
   voice: VoiceAccessibilityAPI;
@@ -70,6 +71,7 @@ const TEAM_CONFIG: Record<
 
 export const FranceTeamsView: React.FC<FranceTeamsViewProps> = ({
   franceData,
+  playerHonours = {},
   rssArticles,
   youtubeVideos,
   voice,
@@ -81,7 +83,14 @@ export const FranceTeamsView: React.FC<FranceTeamsViewProps> = ({
 
   const meta = TEAM_CONFIG[teamTab];
   const live = franceData[teamTab];
-  const squad = FRANCE_SQUADS[teamTab] || [];
+  const squad = useMemo(() => {
+    const raw = FRANCE_SQUADS[teamTab] || [];
+    return raw.map((p) => {
+      const key = p.name.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/\s+/g, ' ').trim();
+      const verified = playerHonours[key];
+      return verified && verified.length > 0 ? { ...p, honours: verified } : p;
+    });
+  }, [teamTab, playerHonours]);
 
   const franceRss = useMemo(() => {
     const matched = rssArticles.filter((a) => a.tags?.includes('france'));
@@ -103,7 +112,7 @@ export const FranceTeamsView: React.FC<FranceTeamsViewProps> = ({
             onClick={onBack}
             data-speak="Bouton Retour"
             aria-label="Retour"
-            className="inline-flex items-center gap-1.5 rounded-xl border-2 border-[#FFD600] bg-[#FFD600] px-4 py-2 text-xs font-black uppercase tracking-wide text-[#0E0E10] shadow-yellow transition hover:bg-yellow-300"
+            className="hidden items-center gap-1.5 rounded-xl border-2 border-[#FFD600] bg-[#FFD600] px-4 py-2 text-xs font-black uppercase tracking-wide text-[#0E0E10] shadow-yellow transition hover:bg-yellow-300 lg:inline-flex"
           >
             <ArrowLeft className="h-4 w-4 stroke-[3]" />
             Retour
@@ -152,7 +161,7 @@ export const FranceTeamsView: React.FC<FranceTeamsViewProps> = ({
       </div>
 
       {/* Sous-onglets rapides */}
-      <div className="flex shrink-0 flex-wrap gap-1.5 rounded-xl border border-zinc-800 bg-[#141418] p-1">
+      <div className="no-scrollbar flex w-full shrink-0 flex-nowrap gap-1.5 overflow-x-auto rounded-xl border border-zinc-800 bg-[#141418] p-1 lg:flex-wrap" role="tablist">
         {(
           [
             ['squad', `Effectif & Fiches (${squad.length})`, Users],
@@ -167,7 +176,7 @@ export const FranceTeamsView: React.FC<FranceTeamsViewProps> = ({
             key={id}
             type="button"
             onClick={() => setSportTab(id)}
-            className={`inline-flex items-center gap-1.5 rounded-lg px-3 py-1.5 text-xs font-black transition ${
+            className={`inline-flex shrink-0 items-center gap-1.5 whitespace-nowrap rounded-lg px-3 py-2 text-xs font-black transition lg:py-1.5 ${
               sportTab === id
                 ? 'bg-[#00A8FF] text-[#0E0E10]'
                 : 'text-zinc-300 hover:bg-zinc-800 hover:text-white'

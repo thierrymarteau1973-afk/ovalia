@@ -525,15 +525,40 @@ if (process.argv.includes('--launch')) {
     }
 
     // 4) Fichiers statiques PWA
-    let safeRel = path.normalize(decodeURIComponent(urlPath)).replace(/^(\.\.[/\\])+/, '');
-    if (safeRel === '/' || safeRel === '\\' || safeRel === '.') safeRel = 'index.html';
-    let filePath = path.join(DIST_DIR, safeRel);
+    let decodedPath;
+    try {
+      decodedPath = decodeURIComponent(urlPath);
+    } catch {
+      res.writeHead(400, { 'Content-Type': 'text/plain; charset=utf-8' });
+      res.end('Requête URI invalide');
+      return;
+    }
+
+    let safeRel = path.normalize(decodedPath).replace(/^[/\\]+/, '');
+    if (safeRel === '' || safeRel === '.') safeRel = 'index.html';
+    const distRoot = path.resolve(DIST_DIR);
+    let filePath = path.resolve(distRoot, safeRel);
+    if (!filePath.startsWith(distRoot + path.sep) && filePath !== distRoot) {
+      res.writeHead(403, { 'Content-Type': 'text/plain; charset=utf-8' });
+      res.end('Accès interdit');
+      return;
+    }
+
+    const reqExt = path.extname(filePath).toLowerCase();
+    const isStaticAsset = [
+      '.jpg', '.jpeg', '.png', '.webp', '.svg', '.json', '.js', '.css', '.mp3', '.ico', '.webmanifest', '.woff2',
+    ].includes(reqExt);
 
     try {
       const st = await fs.stat(filePath);
       if (st.isDirectory()) filePath = path.join(filePath, 'index.html');
     } catch {
-      filePath = path.join(DIST_DIR, 'index.html');
+      if (isStaticAsset) {
+        res.writeHead(404, { 'Content-Type': 'text/plain; charset=utf-8' });
+        res.end('Ressource introuvable');
+        return;
+      }
+      filePath = path.join(distRoot, 'index.html');
     }
 
     try {

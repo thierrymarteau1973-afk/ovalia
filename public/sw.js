@@ -1,5 +1,5 @@
-﻿const CACHE_NAME = 'ovalia-pwa-v14';
-const DATA_CACHE = 'ovalia-data-v14';
+﻿const CACHE_NAME = 'ovalia-pwa-v16';
+const DATA_CACHE = 'ovalia-data-v16';
 
 const CORE_ASSETS = [
   './',
@@ -40,7 +40,7 @@ self.addEventListener('fetch', (event) => {
   // Ne jamais mettre en cache les endpoints locaux /api/
   if (url.pathname.startsWith('/api/')) return;
 
-  // DonnÃ©es JSON dynamiques : Network First avec secours cache
+  // Données JSON dynamiques : Network First avec secours cache
   if (url.pathname.includes('/data/')) {
     event.respondWith(
       fetch(request)
@@ -56,7 +56,7 @@ self.addEventListener('fetch', (event) => {
     return;
   }
 
-  // Navigation HTML : Network First pour toujours obtenir la derniÃ¨re version
+  // Navigation HTML : Network First pour toujours obtenir la dernière version
   if (request.mode === 'navigate') {
     event.respondWith(
       fetch(request)
@@ -89,7 +89,7 @@ self.addEventListener('fetch', (event) => {
   );
 });
 
-// Notifications Push ciblÃ©es (opt-in)
+// Notifications Push ciblées (opt-in)
 self.addEventListener('push', (event) => {
   if (!event.data) return;
   let payload = { title: 'OVALIA', body: 'Nouvelle alerte rugby', url: './' };

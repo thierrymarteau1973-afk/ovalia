@@ -12,12 +12,15 @@ import { FranceTeamsView } from './components/FranceTeamsView';
 import { GlobalSearchModal } from './components/GlobalSearchModal';
 import { Header } from './components/Header';
 import { HomeView } from './components/HomeView';
+import { MobileBottomNav } from './components/MobileBottomNav';
 import { NotificationPreferencesModal } from './components/NotificationPreferencesModal';
+import { ShareModal } from './components/ShareModal';
 import { SplitFlapCounter } from './components/SplitFlapCounter';
 import { VestiaireView } from './components/VestiaireView';
 import { ArticleReaderProvider } from './contexts/ArticleReaderContext';
 import { VoiceProvider } from './contexts/VoiceContext';
 import { CLUBS_CATALOG, CURRENT_SEASON, getClubBySlug } from './data/clubsCatalog';
+import { usePwaInstall } from './hooks/usePwaInstall';
 import { useVoiceAccessibility } from './hooks/useVoiceAccessibility';
 import {
   AdminRealtimeMetrics,
@@ -53,6 +56,7 @@ const EMPTY_BUNDLE: OvaliaLiveBundle = {
   history: { generatedAt: null, model: 'Ollama llama3:latest', pages: [] },
   sports: { updatedAt: null, season: CURRENT_SEASON, competitions: {}, france: {} },
   clubSquads: {},
+  playerHonours: {},
   health: {},
 };
 
@@ -70,6 +74,24 @@ export default function App() {
   const [favoritesOpen, setFavoritesOpen] = useState(false);
   const [notificationsOpen, setNotificationsOpen] = useState(false);
   const [searchOpen, setSearchOpen] = useState(false);
+  const [shareOpen, setShareOpen] = useState(false);
+  const pwaInstall = usePwaInstall();
+
+  const handleMobileShare = useCallback(async () => {
+    if (typeof navigator !== 'undefined' && typeof navigator.share === 'function') {
+      try {
+        await navigator.share({
+          title: 'OVALIA — Rugby Français & Européen',
+          text: 'Suivez le rugby masculin et féminin (Top 14, Pro D2, Élite 1, Élite 2, Coupes d’Europe, Équipes de France) sur OVALIA.',
+          url: window.location.href,
+        });
+        return;
+      } catch (err) {
+        if (err instanceof DOMException && err.name === 'AbortError') return;
+      }
+    }
+    setShareOpen(true);
+  }, []);
 
   const navigateTo = useCallback((next: AppView) => {
     setView((curr) => {
@@ -285,6 +307,7 @@ export default function App() {
           {view.type === 'france' && (
             <FranceTeamsView
               franceData={bundle.sports.france}
+              playerHonours={bundle.playerHonours}
               rssArticles={bundle.rss.articles}
               youtubeVideos={bundle.youtube.videos}
               voice={voice}
@@ -337,7 +360,7 @@ export default function App() {
         </main>
 
         {/* PIED DE PAGE COMPACT */}
-        <footer className="shrink-0 border-t border-zinc-800/80 bg-[#09090B] px-3 py-1.5 text-[11px] text-zinc-500 lg:px-5">
+        <footer className="shrink-0 border-t border-zinc-800/80 bg-[#09090B] px-3 py-1.5 pb-[calc(64px+env(safe-area-inset-bottom,0px))] text-[11px] text-zinc-500 lg:px-5 lg:pb-1.5">
           <div className="mx-auto flex max-w-[1680px] flex-wrap items-center justify-between gap-2">
             <div className="flex items-center gap-1.5">
               <ShieldCheck className="h-3.5 w-3.5 text-[#00A8FF]" />
@@ -396,6 +419,25 @@ export default function App() {
             </div>
           </div>
         </footer>
+
+        <MobileBottomNav
+          currentView={view}
+          isAdmin={user?.role === 'admin'}
+          isInstalled={pwaInstall.isInstalled}
+          installFeedback={pwaInstall.installFeedback}
+          onClearInstallFeedback={pwaInstall.clearFeedback}
+          onNavigate={navigateTo}
+          onOpenSearch={() => setSearchOpen(true)}
+          onInstallPwa={() => {
+            void pwaInstall.promptInstall();
+          }}
+          onShare={() => {
+            void handleMobileShare();
+          }}
+          onOpenAdminDash={() => setAdminDashOpen(true)}
+        />
+
+        <ShareModal open={shareOpen} onClose={() => setShareOpen(false)} />
 
         <GlobalSearchModal
           open={searchOpen}

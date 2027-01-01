@@ -11,6 +11,7 @@
     "collect:rss": "node scripts/collect-feeds.mjs",
     "collect:breaking": "node scripts/collect-breaking.mjs",
     "collect:sports": "node scripts/collect-sports.mjs",
+    "collect:photos": "node scripts/collect-player-photos.mjs",
     "collect:books": "node scripts/collect-books.mjs",
     "collect:all": "node scripts/collect-all.mjs",
     "audit:security": "npm audit --omit=dev"

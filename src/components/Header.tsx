@@ -69,27 +69,42 @@ export const Header: React.FC<HeaderProps> = ({
 
   return (
     <>
-      <header className="sticky top-0 z-40 w-full shrink-0 border-b border-zinc-800 bg-[#0E0E10]/95 backdrop-blur-md">
-        <div className="mx-auto flex max-w-[1680px] flex-wrap items-center justify-between gap-2 px-3 py-1.5 lg:flex-nowrap lg:px-5">
+      <header className="pt-safe sticky top-0 z-40 w-full shrink-0 border-b border-zinc-800 bg-[#0E0E10]/95 backdrop-blur-md">
+        <div className="mx-auto flex h-[52px] max-w-[1680px] flex-nowrap items-center justify-between gap-1.5 px-2.5 py-1 lg:h-auto lg:gap-2 lg:px-5 lg:py-1.5">
           {/* GAUCHE : Logo futuriste OVALIA + Typographie basque + Actions rapides */}
-          <div className="flex flex-wrap items-center gap-2 lg:flex-nowrap">
+          <div className="flex min-w-0 flex-nowrap items-center gap-1.5 lg:gap-2">
+            {canGoBack && onBack && (
+              <button
+                type="button"
+                onClick={onBack}
+                data-speak="Bouton Retour à la page précédente"
+                aria-label="Retour à la page précédente"
+                className="inline-flex shrink-0 items-center gap-1.5 rounded-xl border-2 border-[#FFD600] bg-[#FFD600] px-2 py-1.5 text-xs font-black uppercase tracking-wide text-[#0E0E10] shadow-yellow transition hover:bg-yellow-300 focus:outline-none focus-visible:ring-2 focus-visible:ring-white lg:hidden"
+              >
+                <ArrowLeft className="h-4 w-4 stroke-[3]" />
+                <span className="hidden sm:inline">Retour</span>
+              </button>
+            )}
+
             <button
               type="button"
               onClick={onGoHome}
               data-speak="Accueil OVALIA"
               aria-label="Retour à l'accueil OVALIA"
-              className="group flex items-center gap-2.5 rounded-xl p-0.5 transition hover:bg-zinc-900 focus:outline-none focus-visible:ring-2 focus-visible:ring-[#00A8FF]"
+              className="group flex shrink-0 items-center gap-2 rounded-xl p-0.5 transition hover:bg-zinc-900 focus:outline-none focus-visible:ring-2 focus-visible:ring-[#00A8FF] lg:gap-2.5"
             >
-              <OvaliaLogoBadge size={38} className="transition group-hover:scale-105" />
+              <span className={canGoBack ? 'hidden sm:inline-flex' : 'inline-flex'}>
+                <OvaliaLogoBadge size={34} className="transition group-hover:scale-105 lg:h-[38px] lg:w-[38px]" />
+              </span>
               <div className="flex flex-col items-start">
-                <OvaliaBasqueWordmark className="h-7 w-auto" />
-                <span className="text-[9px] font-bold uppercase tracking-[0.2em] text-[#00A8FF]">
+                <OvaliaBasqueWordmark className="h-5 w-auto sm:h-6 lg:h-7" />
+                <span className="hidden text-[9px] font-bold uppercase tracking-[0.2em] text-[#00A8FF] lg:inline">
                   Rugby Français &amp; Européen • M &amp; F
                 </span>
               </div>
             </button>
 
-            <div className="ml-1 flex items-center gap-1.5">
+            <div className="ml-1 hidden items-center gap-1.5 lg:flex">
               {canGoBack && onBack && (
                 <button
                   type="button"
@@ -110,7 +125,7 @@ export const Header: React.FC<HeaderProps> = ({
                 className="inline-flex items-center gap-1.5 rounded-lg border border-[#00A8FF]/50 bg-[#00A8FF]/15 px-2.5 py-1.5 text-[11px] font-bold text-[#38BDF8] transition hover:bg-[#00A8FF] hover:text-[#0E0E10]"
               >
                 <Download className="h-3.5 w-3.5" />
-                <span className="hidden sm:inline">{isInstalled ? 'Installée' : 'Installer'}</span>
+                <span>{isInstalled ? 'Installée' : 'Installer'}</span>
               </button>
 
               <button
@@ -120,7 +135,7 @@ export const Header: React.FC<HeaderProps> = ({
                 className="inline-flex items-center gap-1.5 rounded-lg border border-zinc-700 bg-[#18181B] px-2.5 py-1.5 text-[11px] font-bold text-zinc-200 transition hover:border-[#FFD600]/70 hover:text-[#FFD600]"
               >
                 <Share2 className="h-3.5 w-3.5" />
-                <span className="hidden md:inline">Partager</span>
+                <span>Partager</span>
               </button>
 
               <button
@@ -130,7 +145,7 @@ export const Header: React.FC<HeaderProps> = ({
                 className="inline-flex items-center gap-1.5 rounded-lg border border-zinc-700 bg-[#18181B] px-2.5 py-1.5 text-[11px] font-bold text-zinc-200 transition hover:border-[#00A8FF] hover:text-[#00A8FF]"
               >
                 <Search className="h-3.5 w-3.5" />
-                <span className="hidden lg:inline">Rechercher</span>
+                <span>Rechercher</span>
               </button>
 
               <button
@@ -146,7 +161,7 @@ export const Header: React.FC<HeaderProps> = ({
           </div>
 
           {/* DROITE : Compteur aéroport (visible, cliquable uniquement Admin) + Connexion/Déconnexion + Voix */}
-          <div className="flex items-center gap-2">
+          <div className="flex shrink-0 items-center gap-1.5 lg:gap-2">
             {adminCounterSlot}
 
             {user ? (
@@ -165,8 +180,9 @@ export const Header: React.FC<HeaderProps> = ({
                 <button
                   type="button"
                   onClick={onLogout}
+                  aria-label={`Déconnexion du compte ${user.displayName}`}
                   data-speak={`Déconnexion du compte ${user.displayName}`}
-                  className="inline-flex items-center gap-1.5 rounded-lg border border-rose-500/50 bg-rose-500/15 px-2.5 py-1.5 text-[11px] font-bold text-rose-200 transition hover:bg-rose-500 hover:text-white"
+                  className="inline-flex items-center gap-1.5 rounded-lg border border-rose-500/50 bg-rose-500/15 px-2 py-1.5 text-[11px] font-bold text-rose-200 transition hover:bg-rose-500 hover:text-white sm:px-2.5"
                 >
                   <LogOut className="h-3.5 w-3.5" />
                   <span className="hidden sm:inline">Déconnexion</span>
@@ -176,11 +192,12 @@ export const Header: React.FC<HeaderProps> = ({
               <button
                 type="button"
                 onClick={onOpenAuth}
+                aria-label="Connexion ou inscription au compte OVALIA"
                 data-speak="Connexion ou inscription au compte OVALIA"
-                className="inline-flex items-center gap-1.5 rounded-lg border border-[#FFD600]/60 bg-[#FFD600] px-3 py-1.5 text-[11px] font-black uppercase tracking-wide text-[#0E0E10] shadow-yellow transition hover:bg-yellow-300"
+                className="inline-flex items-center gap-1.5 rounded-lg border border-[#FFD600]/60 bg-[#FFD600] px-2 py-1.5 text-[11px] font-black uppercase tracking-wide text-[#0E0E10] shadow-yellow transition hover:bg-yellow-300 sm:px-3"
               >
                 <LogIn className="h-3.5 w-3.5" />
-                <span>Connexion</span>
+                <span className="hidden sm:inline">Connexion</span>
               </button>
             )}
 

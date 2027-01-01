@@ -2,6 +2,7 @@ import React, { useMemo, useState } from 'react';
 import {
   ArrowLeft,
   BookOpen,
+  GraduationCap,
   History,
   MessageSquareQuote,
   Search,
@@ -17,6 +18,7 @@ import { sanitizeText, validateHttpsUrl } from '../security/sanitize';
 import { CompetitionSportsData, RugbyHistoryBundle } from '../services/dataService';
 import { RugbyBookItem, UserAccount } from '../types/ovalia';
 import { PronosticsPanel } from './PronosticsPanel';
+import { QuizPanel } from './QuizPanel';
 import { YouTubeCard } from './YouTubeCard';
 
 interface VestiaireViewProps {
@@ -42,7 +44,7 @@ export const VestiaireView: React.FC<VestiaireViewProps> = ({
   onBack,
   onOpenAuth,
 }) => {
-  const [activeTab, setActiveTab] = useState<'perles' | 'pronostics' | 'records' | 'histoire' | 'bibliotheque'>('perles');
+  const [activeTab, setActiveTab] = useState<'perles' | 'pronostics' | 'quiz' | 'records' | 'histoire' | 'bibliotheque'>('perles');
   const [quoteFilter, setQuoteFilter] = useState<'all' | 'humour' | 'celebres'>('all');
   const [recordCategory, setRecordCategory] = useState<'all' | RecordCategoryId>('all');
   const [recordEra, setRecordEra] = useState<'all' | RecordEraId>('all');
@@ -84,7 +86,7 @@ export const VestiaireView: React.FC<VestiaireViewProps> = ({
 
   return (
     <div className="flex flex-col gap-3 lg:h-full lg:overflow-hidden">
-      {/* En-tête + 5 SOUS-ONGLETS BIEN VISIBLES */}
+      {/* En-tête + 6 SOUS-ONGLETS BIEN VISIBLES */}
       <div className="flex shrink-0 flex-wrap items-center justify-between gap-2.5 border-b border-zinc-800 pb-2.5">
         <div className="flex items-center gap-3">
           <button
@@ -92,7 +94,7 @@ export const VestiaireView: React.FC<VestiaireViewProps> = ({
             onClick={onBack}
             data-speak="Bouton Retour"
             aria-label="Retour"
-            className="inline-flex items-center gap-1.5 rounded-xl border-2 border-[#FFD600] bg-[#FFD600] px-4 py-2 text-xs font-black uppercase tracking-wide text-[#0E0E10] shadow-yellow transition hover:bg-yellow-300"
+            className="hidden items-center gap-1.5 rounded-xl border-2 border-[#FFD600] bg-[#FFD600] px-4 py-2 text-xs font-black uppercase tracking-wide text-[#0E0E10] shadow-yellow transition hover:bg-yellow-300 lg:inline-flex"
           >
             <ArrowLeft className="h-4 w-4 stroke-[3]" />
             Retour
@@ -100,20 +102,20 @@ export const VestiaireView: React.FC<VestiaireViewProps> = ({
           <div>
             <h1 className="text-lg font-black text-[#FFD600] sm:text-xl">Troisième mi-temps</h1>
             <p className="text-[11px] text-zinc-400">
-              Perles &amp; Folklore des clochers, Pronostics, Records, Histoire &amp; Bibliothèque rugby.
+              Perles &amp; Folklore des clochers, Pronostics, Quiz (/20), Records, Histoire &amp; Bibliothèque rugby.
             </p>
           </div>
         </div>
 
-        {/* 5 SOUS-ONGLETS DE LA TROISIÈME MI-TEMPS */}
-        <div className="flex flex-wrap gap-1 rounded-xl border border-zinc-800 bg-[#141418] p-1" role="tablist">
+        {/* 6 SOUS-ONGLETS DE LA TROISIÈME MI-TEMPS */}
+        <div className="no-scrollbar flex w-full flex-nowrap gap-1 overflow-x-auto rounded-xl border border-zinc-800 bg-[#141418] p-1 lg:w-auto lg:flex-wrap" role="tablist">
           <button
             type="button"
             role="tab"
             aria-selected={activeTab === 'perles'}
             onClick={() => setActiveTab('perles')}
             data-speak="Sous-onglet Perles, Humour et Citations Rugby"
-            className={`inline-flex items-center gap-1.5 rounded-lg px-3 py-1.5 text-xs font-black transition ${
+            className={`inline-flex shrink-0 items-center gap-1.5 whitespace-nowrap rounded-lg px-3 py-2 text-xs font-black transition lg:py-1.5 ${
               activeTab === 'perles'
                 ? 'bg-[#00A8FF] text-[#0E0E10]'
                 : 'text-zinc-300 hover:bg-zinc-800 hover:text-white'
@@ -128,7 +130,7 @@ export const VestiaireView: React.FC<VestiaireViewProps> = ({
             aria-selected={activeTab === 'pronostics'}
             onClick={() => setActiveTab('pronostics')}
             data-speak="Sous-onglet Pronostics Top 14 et Pro D2"
-            className={`inline-flex items-center gap-1.5 rounded-lg px-3 py-1.5 text-xs font-black transition ${
+            className={`inline-flex shrink-0 items-center gap-1.5 whitespace-nowrap rounded-lg px-3 py-2 text-xs font-black transition lg:py-1.5 ${
               activeTab === 'pronostics'
                 ? 'bg-amber-400 text-[#0E0E10]'
                 : 'text-zinc-300 hover:bg-zinc-800 hover:text-white'
@@ -140,10 +142,25 @@ export const VestiaireView: React.FC<VestiaireViewProps> = ({
           <button
             type="button"
             role="tab"
+            aria-selected={activeTab === 'quiz'}
+            onClick={() => setActiveTab('quiz')}
+            data-speak="Sous-onglet Quiz Rugby noté sur 20"
+            className={`inline-flex shrink-0 items-center gap-1.5 whitespace-nowrap rounded-lg px-3 py-2 text-xs font-black transition lg:py-1.5 ${
+              activeTab === 'quiz'
+                ? 'bg-violet-400 text-[#0E0E10]'
+                : 'text-zinc-300 hover:bg-zinc-800 hover:text-white'
+            }`}
+          >
+            <GraduationCap className="h-3.5 w-3.5" />
+            Quiz (/20)
+          </button>
+          <button
+            type="button"
+            role="tab"
             aria-selected={activeTab === 'records'}
             onClick={() => setActiveTab('records')}
             data-speak="Sous-onglet Records du rugby"
-            className={`inline-flex items-center gap-1.5 rounded-lg px-3 py-1.5 text-xs font-black transition ${
+            className={`inline-flex shrink-0 items-center gap-1.5 whitespace-nowrap rounded-lg px-3 py-2 text-xs font-black transition lg:py-1.5 ${
               activeTab === 'records'
                 ? 'bg-emerald-400 text-[#0E0E10]'
                 : 'text-zinc-300 hover:bg-zinc-800 hover:text-white'
@@ -158,7 +175,7 @@ export const VestiaireView: React.FC<VestiaireViewProps> = ({
             aria-selected={activeTab === 'histoire'}
             onClick={() => setActiveTab('histoire')}
             data-speak="Sous-onglet Histoire du rugby en deux pages"
-            className={`inline-flex items-center gap-1.5 rounded-lg px-3 py-1.5 text-xs font-black transition ${
+            className={`inline-flex shrink-0 items-center gap-1.5 whitespace-nowrap rounded-lg px-3 py-2 text-xs font-black transition lg:py-1.5 ${
               activeTab === 'histoire'
                 ? 'bg-sky-400 text-[#0E0E10]'
                 : 'text-zinc-300 hover:bg-zinc-800 hover:text-white'
@@ -173,7 +190,7 @@ export const VestiaireView: React.FC<VestiaireViewProps> = ({
             aria-selected={activeTab === 'bibliotheque'}
             onClick={() => setActiveTab('bibliotheque')}
             data-speak="Sous-onglet Bibliothèque Rugby"
-            className={`inline-flex items-center gap-1.5 rounded-lg px-3 py-1.5 text-xs font-black transition ${
+            className={`inline-flex shrink-0 items-center gap-1.5 whitespace-nowrap rounded-lg px-3 py-2 text-xs font-black transition lg:py-1.5 ${
               activeTab === 'bibliotheque'
                 ? 'bg-[#FFD600] text-[#0E0E10]'
                 : 'text-zinc-300 hover:bg-zinc-800 hover:text-white'
@@ -299,7 +316,10 @@ export const VestiaireView: React.FC<VestiaireViewProps> = ({
           />
         )}
 
-        {/* SOUS-ONGLET 3 : RECORDS DU RUGBY */}
+        {/* SOUS-ONGLET 3 : QUIZ RUGBY (/20) */}
+        {activeTab === 'quiz' && <QuizPanel user={user} voice={voice} />}
+
+        {/* SOUS-ONGLET 4 : RECORDS DU RUGBY */}
         {activeTab === 'records' && (
           <div className="space-y-3">
             <div className="flex flex-wrap items-center justify-between gap-2 rounded-2xl border border-zinc-800 bg-[#141418] p-3">

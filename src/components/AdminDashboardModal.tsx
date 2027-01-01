@@ -57,18 +57,18 @@ export const AdminDashboardModal: React.FC<AdminDashboardModalProps> = ({
 
   return (
     <div
-      className="fixed inset-0 z-50 flex items-center justify-center bg-black/85 p-4 backdrop-blur-sm"
+      className="fixed inset-0 z-50 flex items-center justify-center bg-black/85 p-2 backdrop-blur-sm sm:p-4"
       role="dialog"
       aria-modal="true"
       aria-labelledby="admin-dashboard-title"
     >
-      <div className="max-h-[92vh] w-full max-w-5xl overflow-y-auto rounded-2xl border border-[#00A8FF]/50 bg-[#0E0E10] p-6 shadow-twitch">
-        <div className="mb-6 flex items-center justify-between border-b border-zinc-800 pb-4">
-          <div>
-            <h2 id="admin-dashboard-title" className="text-xl font-black text-[#FFD600]">
+      <div className="max-h-[94dvh] w-full max-w-5xl overflow-y-auto rounded-2xl border border-[#00A8FF]/50 bg-[#0E0E10] p-4 shadow-twitch sm:p-6">
+        <div className="sticky top-0 z-10 -mx-4 -mt-4 mb-4 flex items-center justify-between gap-2 border-b border-zinc-800 bg-[#0E0E10]/95 px-4 py-3 backdrop-blur sm:static sm:m-0 sm:mb-6 sm:bg-transparent sm:p-0 sm:pb-4">
+          <div className="min-w-0">
+            <h2 id="admin-dashboard-title" className="text-base font-black text-[#FFD600] sm:text-xl">
               Tableau de bord Administrateur — Suivi en direct
             </h2>
-            <p className="text-xs text-zinc-400">
+            <p className="text-[11px] text-zinc-400 sm:text-xs">
               Compteurs temps réel vérifiés sur les comptes enregistrés et sessions actives (aucune donnée simulée).
             </p>
           </div>
@@ -77,14 +77,14 @@ export const AdminDashboardModal: React.FC<AdminDashboardModalProps> = ({
             onClick={onClose}
             aria-label="Fermer le tableau de bord administrateur"
             data-speak="Fermer le tableau de bord administrateur"
-            className="rounded-xl border border-zinc-700 bg-[#18181B] p-2 text-zinc-300 transition hover:border-[#FFD600] hover:text-[#FFD600]"
+            className="flex h-10 w-10 shrink-0 items-center justify-center rounded-xl border border-zinc-700 bg-[#18181B] text-zinc-300 transition hover:border-[#FFD600] hover:text-[#FFD600]"
           >
             <X className="h-5 w-5" />
           </button>
         </div>
 
         {/* 1) Compteurs clés en direct */}
-        <div className="mb-6 grid grid-cols-2 gap-3 lg:grid-cols-5">
+        <div className="mb-5 grid grid-cols-2 gap-2.5 sm:mb-6 sm:grid-cols-3 sm:gap-3 lg:grid-cols-5">
           {[
             { label: 'Total inscrits', val: metrics.totalUsers, icon: Users, accent: 'text-[#FFD600]' },
             { label: 'Connectés en direct', val: metrics.onlineNow, icon: Activity, accent: 'text-emerald-400' },
@@ -94,14 +94,14 @@ export const AdminDashboardModal: React.FC<AdminDashboardModalProps> = ({
           ].map(({ label, val, icon: Icon, accent }) => (
             <div
               key={label}
-              className="rounded-xl border border-zinc-800 bg-[#18181B] p-4"
+              className="rounded-xl border border-zinc-800 bg-[#18181B] p-3 last:col-span-2 sm:p-4 sm:last:col-span-1"
               data-speak={`${label} : ${val}`}
             >
-              <div className="mb-2 flex items-center justify-between text-xs font-semibold text-zinc-400">
-                <span>{label}</span>
-                <Icon className={`h-4 w-4 ${accent}`} />
+              <div className="mb-1.5 flex items-center justify-between gap-1 text-[11px] font-semibold text-zinc-400 sm:mb-2 sm:text-xs">
+                <span className="truncate">{label}</span>
+                <Icon className={`h-4 w-4 shrink-0 ${accent}`} />
               </div>
-              <div className={`font-mono text-3xl font-black ${accent}`}>{val}</div>
+              <div className={`font-mono text-2xl font-black sm:text-3xl ${accent}`}>{val}</div>
             </div>
           ))}
         </div>
@@ -175,7 +175,7 @@ export const AdminDashboardModal: React.FC<AdminDashboardModalProps> = ({
 
           {/* Histogramme des nouvelles inscriptions (Jour / Semaine / Mois) */}
           <div className="rounded-2xl border border-zinc-800 bg-[#18181B] p-5">
-            <div className="mb-3 flex items-center justify-between">
+            <div className="mb-3 flex flex-wrap items-center justify-between gap-2">
               <h3 className="text-sm font-bold text-[#FFD600]">Nouvelles inscriptions</h3>
               <div className="flex rounded-lg border border-zinc-700 bg-[#0E0E10] p-0.5 text-xs">
                 {(
@@ -239,7 +239,7 @@ export const AdminDashboardModal: React.FC<AdminDashboardModalProps> = ({
                   const widthPct = Math.max(8, Math.round((entry.count / maxFav) * 100));
                   return (
                     <div key={entry.clubSlug} className="flex items-center gap-3">
-                      <span className="w-44 truncate text-xs font-semibold text-zinc-200">
+                      <span className="w-28 truncate text-xs font-semibold text-zinc-200 sm:w-44">
                         {clubLabel}
                       </span>
                       <div className="h-4 flex-1 overflow-hidden rounded-full bg-[#0E0E10]">

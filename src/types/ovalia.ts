@@ -96,6 +96,7 @@ export interface MatchItem {
 
 export interface StandingRow {
   rank: number;
+  pool?: string;
   clubName: string;
   clubSlug?: string;
   played: number;

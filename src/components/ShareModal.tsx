@@ -57,12 +57,12 @@ export const ShareModal: React.FC<ShareModalProps> = ({ open, onClose }) => {
 
   return (
     <div
-      className="fixed inset-0 z-50 flex items-center justify-center bg-black/80 p-4 backdrop-blur-sm"
+      className="fixed inset-0 z-50 flex items-center justify-center bg-black/80 p-2 backdrop-blur-sm sm:p-4"
       role="dialog"
       aria-modal="true"
       aria-labelledby="share-modal-title"
     >
-      <div className="w-full max-w-md rounded-2xl border border-[#00A8FF]/40 bg-[#18181B] p-6 shadow-twitch">
+      <div className="max-h-[92dvh] w-full max-w-md overflow-y-auto rounded-2xl border border-[#00A8FF]/40 bg-[#18181B] p-4 shadow-twitch sm:p-6">
         <div className="mb-4 flex items-center justify-between">
           <h2 id="share-modal-title" className="text-lg font-bold text-[#FFD600]">
             Partager OVALIA
