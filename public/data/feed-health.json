@@ -7,7 +7,7 @@
     "lastSuccessAt": "2026-12-31T17:48:39.083Z",
     "lastAttemptAt": "2026-12-31T17:48:39.083Z",
     "retryCountToday": 0,
-    "retryDateKey": "2026-12-31",
+    "retryDateKey": "2027-01-01",
     "nextRetryAt": null,
     "lastError": null
   },
@@ -19,7 +19,7 @@
     "lastSuccessAt": "2026-12-31T17:48:39.175Z",
     "lastAttemptAt": "2026-12-31T17:48:39.175Z",
     "retryCountToday": 0,
-    "retryDateKey": "2026-12-31",
+    "retryDateKey": "2027-01-01",
     "nextRetryAt": null,
     "lastError": null
   },
@@ -31,7 +31,7 @@
     "lastSuccessAt": "2026-12-31T17:48:39.284Z",
     "lastAttemptAt": "2026-12-31T17:48:39.284Z",
     "retryCountToday": 0,
-    "retryDateKey": "2026-12-31",
+    "retryDateKey": "2027-01-01",
     "nextRetryAt": null,
     "lastError": null
   },
@@ -39,25 +39,25 @@
     "feedId": "sudouest-rugby",
     "name": "Sud Ouest Rugby",
     "url": "https://www.sudouest.fr/sport/rugby/rss.xml",
-    "status": "retrying",
-    "lastSuccessAt": null,
-    "lastAttemptAt": "2026-12-31T15:48:43.498Z",
-    "retryCountToday": 2,
-    "retryDateKey": "2026-12-31",
-    "nextRetryAt": "2026-12-31T19:48:43.498Z",
-    "lastError": "fetch failed"
+    "status": "ok",
+    "lastSuccessAt": "2027-01-01T10:39:06.872Z",
+    "lastAttemptAt": "2027-01-01T10:39:06.872Z",
+    "retryCountToday": 0,
+    "retryDateKey": "2027-01-01",
+    "nextRetryAt": null,
+    "lastError": null
   },
   "sudouest-landes": {
     "feedId": "sudouest-landes",
     "name": "Sud Ouest Landes",
     "url": "https://www.sudouest.fr/landes/rss.xml",
-    "status": "retrying",
-    "lastSuccessAt": null,
-    "lastAttemptAt": "2026-12-31T15:48:46.807Z",
-    "retryCountToday": 2,
-    "retryDateKey": "2026-12-31",
-    "nextRetryAt": "2026-12-31T19:48:46.807Z",
-    "lastError": "fetch failed"
+    "status": "ok",
+    "lastSuccessAt": "2027-01-01T10:39:06.984Z",
+    "lastAttemptAt": "2027-01-01T10:39:06.984Z",
+    "retryCountToday": 0,
+    "retryDateKey": "2027-01-01",
+    "nextRetryAt": null,
+    "lastError": null
   },
   "ladepeche-rugby": {
     "feedId": "ladepeche-rugby",
@@ -67,7 +67,7 @@
     "lastSuccessAt": "2026-12-31T17:48:39.420Z",
     "lastAttemptAt": "2026-12-31T17:48:39.420Z",
     "retryCountToday": 0,
-    "retryDateKey": "2026-12-31",
+    "retryDateKey": "2027-01-01",
     "nextRetryAt": null,
     "lastError": null
   },
@@ -103,7 +103,7 @@
     "lastSuccessAt": "2026-12-31T17:48:39.775Z",
     "lastAttemptAt": "2026-12-31T17:48:39.775Z",
     "retryCountToday": 0,
-    "retryDateKey": "2026-12-31",
+    "retryDateKey": "2027-01-01",
     "nextRetryAt": null,
     "lastError": null
   },
@@ -163,7 +163,7 @@
     "lastSuccessAt": "2026-12-31T17:48:44.459Z",
     "lastAttemptAt": "2026-12-31T17:48:44.459Z",
     "retryCountToday": 0,
-    "retryDateKey": "2026-12-31",
+    "retryDateKey": "2027-01-01",
     "nextRetryAt": null,
     "lastError": null
   },
@@ -175,7 +175,7 @@
     "lastSuccessAt": "2026-12-31T17:48:44.925Z",
     "lastAttemptAt": "2026-12-31T17:48:44.925Z",
     "retryCountToday": 0,
-    "retryDateKey": "2026-12-31",
+    "retryDateKey": "2027-01-01",
     "nextRetryAt": null,
     "lastError": null
   },
@@ -187,7 +187,7 @@
     "lastSuccessAt": "2026-12-31T17:48:45.613Z",
     "lastAttemptAt": "2026-12-31T17:48:45.613Z",
     "retryCountToday": 0,
-    "retryDateKey": "2026-12-31",
+    "retryDateKey": "2027-01-01",
     "nextRetryAt": null,
     "lastError": null
   },
@@ -199,7 +199,7 @@
     "lastSuccessAt": "2026-12-31T17:48:46.034Z",
     "lastAttemptAt": "2026-12-31T17:48:46.034Z",
     "retryCountToday": 0,
-    "retryDateKey": "2026-12-31",
+    "retryDateKey": "2027-01-01",
     "nextRetryAt": null,
     "lastError": null
   },
@@ -211,7 +211,7 @@
     "lastSuccessAt": "2026-12-31T17:48:46.589Z",
     "lastAttemptAt": "2026-12-31T17:48:46.589Z",
     "retryCountToday": 0,
-    "retryDateKey": "2026-12-31",
+    "retryDateKey": "2027-01-01",
     "nextRetryAt": null,
     "lastError": null
   },
@@ -223,7 +223,7 @@
     "lastSuccessAt": "2026-12-31T17:48:47.338Z",
     "lastAttemptAt": "2026-12-31T17:48:47.338Z",
     "retryCountToday": 0,
-    "retryDateKey": "2026-12-31",
+    "retryDateKey": "2027-01-01",
     "nextRetryAt": null,
     "lastError": null
   },
@@ -235,7 +235,7 @@
     "lastSuccessAt": "2026-12-31T17:48:47.975Z",
     "lastAttemptAt": "2026-12-31T17:48:47.975Z",
     "retryCountToday": 0,
-    "retryDateKey": "2026-12-31",
+    "retryDateKey": "2027-01-01",
     "nextRetryAt": null,
     "lastError": null
   },
@@ -247,7 +247,7 @@
     "lastSuccessAt": "2026-12-31T17:48:49.085Z",
     "lastAttemptAt": "2026-12-31T17:48:49.085Z",
     "retryCountToday": 0,
-    "retryDateKey": "2026-12-31",
+    "retryDateKey": "2027-01-01",
     "nextRetryAt": null,
     "lastError": null
   },
@@ -255,7 +255,7 @@
     "feedId": "quinzemondial",
     "name": "Quinze Mondial",
     "url": "https://www.quinzemondial.com/rss/all",
-    "status": "retrying",
+    "status": "paused_until_tomorrow",
     "lastSuccessAt": null,
     "lastAttemptAt": "2026-12-31T17:48:40.125Z",
     "retryCountToday": 2,
@@ -271,7 +271,7 @@
     "lastSuccessAt": "2026-12-31T17:48:40.463Z",
     "lastAttemptAt": "2026-12-31T17:48:40.463Z",
     "retryCountToday": 0,
-    "retryDateKey": "2026-12-31",
+    "retryDateKey": "2027-01-01",
     "nextRetryAt": null,
     "lastError": null
   },
@@ -283,7 +283,7 @@
     "lastSuccessAt": "2026-12-31T17:48:40.645Z",
     "lastAttemptAt": "2026-12-31T17:48:40.645Z",
     "retryCountToday": 0,
-    "retryDateKey": "2026-12-31",
+    "retryDateKey": "2027-01-01",
     "nextRetryAt": null,
     "lastError": null
   },
@@ -295,7 +295,7 @@
     "lastSuccessAt": "2026-12-31T17:48:40.853Z",
     "lastAttemptAt": "2026-12-31T17:48:40.853Z",
     "retryCountToday": 0,
-    "retryDateKey": "2026-12-31",
+    "retryDateKey": "2027-01-01",
     "nextRetryAt": null,
     "lastError": null
   },
@@ -307,7 +307,7 @@
     "lastSuccessAt": "2026-12-31T17:48:41.205Z",
     "lastAttemptAt": "2026-12-31T17:48:41.205Z",
     "retryCountToday": 0,
-    "retryDateKey": "2026-12-31",
+    "retryDateKey": "2027-01-01",
     "nextRetryAt": null,
     "lastError": null
   },
@@ -319,7 +319,7 @@
     "lastSuccessAt": "2026-12-31T17:48:42.472Z",
     "lastAttemptAt": "2026-12-31T17:48:42.472Z",
     "retryCountToday": 0,
-    "retryDateKey": "2026-12-31",
+    "retryDateKey": "2027-01-01",
     "nextRetryAt": null,
     "lastError": null
   },
@@ -331,7 +331,7 @@
     "lastSuccessAt": "2026-12-31T17:48:42.851Z",
     "lastAttemptAt": "2026-12-31T17:48:42.851Z",
     "retryCountToday": 0,
-    "retryDateKey": "2026-12-31",
+    "retryDateKey": "2027-01-01",
     "nextRetryAt": null,
     "lastError": null
   },
@@ -343,7 +343,7 @@
     "lastSuccessAt": "2026-12-31T17:48:42.997Z",
     "lastAttemptAt": "2026-12-31T17:48:42.997Z",
     "retryCountToday": 0,
-    "retryDateKey": "2026-12-31",
+    "retryDateKey": "2027-01-01",
     "nextRetryAt": null,
     "lastError": null
   },
@@ -355,7 +355,7 @@
     "lastSuccessAt": "2026-12-31T17:48:43.063Z",
     "lastAttemptAt": "2026-12-31T17:48:43.063Z",
     "retryCountToday": 0,
-    "retryDateKey": "2026-12-31",
+    "retryDateKey": "2027-01-01",
     "nextRetryAt": null,
     "lastError": null
   },
@@ -367,7 +367,7 @@
     "lastSuccessAt": "2026-12-31T17:48:43.135Z",
     "lastAttemptAt": "2026-12-31T17:48:43.135Z",
     "retryCountToday": 0,
-    "retryDateKey": "2026-12-31",
+    "retryDateKey": "2027-01-01",
     "nextRetryAt": null,
     "lastError": null
   },
@@ -379,7 +379,7 @@
     "lastSuccessAt": "2026-12-31T17:48:43.283Z",
     "lastAttemptAt": "2026-12-31T17:48:43.283Z",
     "retryCountToday": 0,
-    "retryDateKey": "2026-12-31",
+    "retryDateKey": "2027-01-01",
     "nextRetryAt": null,
     "lastError": null
   },
@@ -391,7 +391,7 @@
     "lastSuccessAt": "2026-12-31T17:48:43.338Z",
     "lastAttemptAt": "2026-12-31T17:48:43.338Z",
     "retryCountToday": 0,
-    "retryDateKey": "2026-12-31",
+    "retryDateKey": "2027-01-01",
     "nextRetryAt": null,
     "lastError": null
   },
@@ -403,7 +403,7 @@
     "lastSuccessAt": "2026-12-31T17:48:43.681Z",
     "lastAttemptAt": "2026-12-31T17:48:43.681Z",
     "retryCountToday": 0,
-    "retryDateKey": "2026-12-31",
+    "retryDateKey": "2027-01-01",
     "nextRetryAt": null,
     "lastError": null
   },
@@ -415,7 +415,7 @@
     "lastSuccessAt": "2026-12-31T18:33:39.288Z",
     "lastAttemptAt": "2026-12-31T18:33:39.288Z",
     "retryCountToday": 0,
-    "retryDateKey": "2026-12-31",
+    "retryDateKey": "2027-01-01",
     "nextRetryAt": null,
     "lastError": null
   },
@@ -427,7 +427,7 @@
     "lastSuccessAt": "2026-12-31T18:33:39.429Z",
     "lastAttemptAt": "2026-12-31T18:33:39.429Z",
     "retryCountToday": 0,
-    "retryDateKey": "2026-12-31",
+    "retryDateKey": "2027-01-01",
     "nextRetryAt": null,
     "lastError": null
   },
@@ -439,7 +439,7 @@
     "lastSuccessAt": "2026-12-31T18:33:39.575Z",
     "lastAttemptAt": "2026-12-31T18:33:39.575Z",
     "retryCountToday": 0,
-    "retryDateKey": "2026-12-31",
+    "retryDateKey": "2027-01-01",
     "nextRetryAt": null,
     "lastError": null
   },
@@ -451,7 +451,7 @@
     "lastSuccessAt": "2026-12-31T18:33:39.694Z",
     "lastAttemptAt": "2026-12-31T18:33:39.694Z",
     "retryCountToday": 0,
-    "retryDateKey": "2026-12-31",
+    "retryDateKey": "2027-01-01",
     "nextRetryAt": null,
     "lastError": null
   },
@@ -463,7 +463,19 @@
     "lastSuccessAt": "2026-12-31T18:33:39.935Z",
     "lastAttemptAt": "2026-12-31T18:33:39.935Z",
     "retryCountToday": 0,
-    "retryDateKey": "2026-12-31",
+    "retryDateKey": "2027-01-01",
+    "nextRetryAt": null,
+    "lastError": null
+  },
+  "podcast-itunes-1656976205": {
+    "feedId": "podcast-itunes-1656976205",
+    "name": "Le Salon Tactique",
+    "url": "https://feeds.azerion.tech/le-salon-tactique/azerion",
+    "status": "ok",
+    "lastSuccessAt": "2027-01-01T10:39:09.391Z",
+    "lastAttemptAt": "2027-01-01T10:39:09.391Z",
+    "retryCountToday": 0,
+    "retryDateKey": "2027-01-01",
     "nextRetryAt": null,
     "lastError": null
   }
