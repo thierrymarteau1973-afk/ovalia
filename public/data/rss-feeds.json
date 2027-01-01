@@ -1,6 +1,143 @@
 {
-  "updatedAt": "2027-01-01T02:43:12.706Z",
+  "updatedAt": "2027-01-01T04:49:16.536Z",
   "articles": [
+    {
+      "id": "sudouest-landes-ckQWigr7OA1iJ4",
+      "title": "Météo du 1er janvier 2027 à Mont-de-Marsan : bruine puis pluie modérée, rafales jusqu’à 68,7 km/h",
+      "summary": "À Mont-de-Marsan, les précipitations ne laisseront aucun répit le 1er janvier 2027, de minuit jusqu’à 23 heures",
+      "source": "Sud Ouest Landes",
+      "url": "https://www.sudouest.fr/landes/mont-de-marsan/meteo-du-1er-janvier-2027-a-mont-de-marsan-bruine-puis-pluie-moderee-rafales-jusqu-a-68-7-km-h-32076468.php",
+      "publishedAt": "2027-01-01T04:37:29.000Z",
+      "category": "presse-locale",
+      "competition": "general",
+      "clubSlug": "stade-montois",
+      "tags": [
+        "stade-montois"
+      ]
+    },
+    {
+      "id": "ladepeche-rugby--UsOfAbX_MQkY9",
+      "title": "Saint-Jory. L’École de rugby Nord toulousain au cœur de l’ambiance du Stadium",
+      "summary": "Quoi de mieux pour clôturer l’année que de se retrouver au Stadium de Toulouse pour encourager ses idoles ? Les jeunes U10 de l’École de rugby (EDR) Nord toulousain ont vécu dimanche dernier une soirée mémorable à...",
+      "source": "La Dépêche Rugby XV",
+      "url": "https://www.ladepeche.fr/2027/01/01/lecole-de-rugby-nord-toulousain-au-coeur-de-lambiance-du-stadium-13727072.php",
+      "publishedAt": "2027-01-01T04:29:07.000Z",
+      "category": "presse-regionale",
+      "competition": "general",
+      "audioUrl": "https://images.ladepeche.fr/api/v1/images/view/6b3728b1ddac586f7a044b4c/standard/image.png?v=1",
+      "tags": []
+    },
+    {
+      "id": "ladepeche-rugby-Mv4XUxgW8PRQdW",
+      "title": "Séron. Les filles de L’USEP gâtées pour Noël",
+      "summary": "À l’occasion du repas de Noël organisé par les dirigeants de l’USEP, les joueuses de l’équipe féminine de rugby ont eu une belle surprise dans la commune de Sedze-Maubecq (64), où le club dispose d’installations...",
+      "source": "La Dépêche Rugby XV",
+      "url": "https://www.ladepeche.fr/2027/01/01/les-filles-de-lusep-gatees-pour-noel-13727064.php",
+      "publishedAt": "2027-01-01T04:29:06.000Z",
+      "category": "presse-regionale",
+      "competition": "general",
+      "audioUrl": "https://images.ladepeche.fr/api/v1/images/view/6b372884e6cf78025b0b3932/standard/image.jpg?v=1",
+      "tags": [
+        "elite1"
+      ]
+    },
+    {
+      "id": "ladepeche-rugby-PVOyqpX62vTo99",
+      "title": "Valence-d'Agen. Trophées du rugby amateur : l’Avenir valencien récompensé",
+      "summary": "Retour sur la grande soirée annuelle du rugby amateur qui a vu le club \"ciel et blanc\" recevoir trois récompenses.",
+      "source": "La Dépêche Rugby XV",
+      "url": "https://www.ladepeche.fr/2027/01/01/trophees-du-rugby-amateur-lavenir-valencien-recompense-13727037.php",
+      "publishedAt": "2027-01-01T04:27:08.000Z",
+      "category": "presse-regionale",
+      "competition": "general",
+      "audioUrl": "https://images.ladepeche.fr/api/v1/images/view/6b37282712bca5d84f03ebee/standard/image.jpg?v=1",
+      "tags": []
+    },
+    {
+      "id": "lequipe-rugby-C51DKppckHh9x-",
+      "title": "Franchissements, offloads, discipline... Les podiums des bons élèves de la phase aller du Top 14",
+      "summary": "Que disent les statistiques à mi-Championnat ? Que la Section Paloise sait faire feu de tout bois, que Lyon possède deux redoutables grenades offensives, que la famille Willis est vraiment unique et bien d'autres choses encore.",
+      "source": "L'Équipe Rugby",
+      "url": "https://www.lequipe.fr/Rugby/Article/Franchissements-offloads-discipline-les-podiums-des-bons-eleves-de-la-phase-aller-du-top-14/1753926#at_medium=RSS_feeds",
+      "publishedAt": "2027-01-01T04:25:00.000Z",
+      "category": "presse",
+      "competition": "general",
+      "audioUrl": "https://medias.lequipe.fr/img-photo-jpg/le-clermontois-killian-tixeront-et-le-bordelais-tom-willis-m-blondeau-aoppress-presse-sports-et-a-mounic-l-equipe/1500000002693272/0:0,1500:1000-828-552-75/c87b2.jpg",
+      "tags": [
+        "top14"
+      ]
+    },
+    {
+      "id": "ladepeche-rugby-ZoOtr3PUDxeCBG",
+      "title": "Bilan mitigé à la trêve pour un Confluent aux deux visages",
+      "summary": "Le Confluent, actuellement 5e de sa poule avec 22 points, traverse une période difficile après un début de saison prometteur. À 16 points du leader Sainte-Livrade, le club doit impérativement redresser la barre en...",
+      "source": "La Dépêche Rugby XV",
+      "url": "https://www.ladepeche.fr/2027/01/01/bilan-mitige-a-la-treve-pour-un-confluent-aux-deux-visages-13726995.php",
+      "publishedAt": "2027-01-01T04:23:09.000Z",
+      "category": "presse-regionale",
+      "competition": "general",
+      "audioUrl": "https://images.ladepeche.fr/api/v1/images/view/6b37277a5f577263fe012d30/standard/image.jpg?v=1",
+      "tags": []
+    },
+    {
+      "id": "ladepeche-rugby-MkMvSwmILmvsg9",
+      "title": "Nogaro. Les Tangos de la B, des dauphins pleins d’ambition",
+      "summary": "Leur belle première partie du championnat augure encore des victoires pour la suite de la saison. Retour sur le pré le 10 janvier.",
+      "source": "La Dépêche Rugby XV",
+      "url": "https://www.ladepeche.fr/2027/01/01/les-tangos-de-la-b-des-dauphins-pleins-dambition-13726956.php",
+      "publishedAt": "2027-01-01T04:18:11.000Z",
+      "category": "presse-regionale",
+      "competition": "general",
+      "audioUrl": "https://images.ladepeche.fr/api/v1/images/view/6b3726ed255b019e72013cd1/standard/image.jpg?v=1",
+      "tags": []
+    },
+    {
+      "id": "ladepeche-rugby-ib9NRRqD2wghRF",
+      "title": "Gruissanais et Leucatois iront loin en phase finale, montée en prime",
+      "summary": "Qui aurait cru à l’intersaison que l’Aviron Gruissanais et le Sporting Club Leucate seraient dos à dos à l’issue de la 12e journée de championnat ? Pas grand monde, mais les deux formations auraient assurément signé...",
+      "source": "La Dépêche Rugby XV",
+      "url": "https://www.ladepeche.fr/2027/01/01/gruissanais-et-leucatois-iront-loin-en-phase-finale-montee-en-prime-13726924.php",
+      "publishedAt": "2027-01-01T04:18:09.000Z",
+      "category": "presse-regionale",
+      "competition": "general",
+      "tags": []
+    },
+    {
+      "id": "ladepeche-rugby-ExGMInZ131Y2k7",
+      "title": "Une finale audoise reste une possibilité pour Carcassonne, Limoux et Lézignan",
+      "summary": "Carcassonne le favoriRien n’est jamais sûr et beaucoup de choses peuvent se passer d’ici la fin de saison. Mais il y a des choses qui ne trompent pas. Les Carcassonnais en se montrant d’une grande régularité ont...",
+      "source": "La Dépêche Rugby XV",
+      "url": "https://www.ladepeche.fr/2027/01/01/une-finale-audoise-reste-une-possibilite-pour-carcassonne-limoux-et-lezignan-13726926.php",
+      "publishedAt": "2027-01-01T04:18:09.000Z",
+      "category": "presse-regionale",
+      "competition": "general",
+      "tags": []
+    },
+    {
+      "id": "ladepeche-rugby-1i6hImXbdfEN3_",
+      "title": "Le Racing en barrage pour le maintien",
+      "summary": "Le suspense est le carburant même de la Pro D2. Et cette saison encore, la course au maintien est folle. À mi-parcours, il faut être devin pour prétendre savoir ce qu’il se passera à l’issue des 30 journées de...",
+      "source": "La Dépêche Rugby XV",
+      "url": "https://www.ladepeche.fr/2027/01/01/le-racing-en-barrage-pour-le-maintien-13726925.php",
+      "publishedAt": "2027-01-01T04:18:09.000Z",
+      "category": "presse-regionale",
+      "competition": "general",
+      "tags": [
+        "prod2"
+      ]
+    },
+    {
+      "id": "sudouest-landes-S8TR1PcYHgCkDk",
+      "title": "Météo du 1er janvier 2027 à Dax : une journée pluvieuse, des rafales jusqu’à 63,5 km/h et de 7,8 à 10,8°C",
+      "summary": "À Dax, la pluie tombera sans interruption de minuit à 23 heures le vendredi 1er janvier 2027",
+      "source": "Sud Ouest Landes",
+      "url": "https://www.sudouest.fr/landes/dax/meteo-du-1er-janvier-2027-a-dax-une-journee-pluvieuse-des-rafales-jusqu-a-63-5-km-h-et-de-7-8-a-10-80c-32076429.php",
+      "publishedAt": "2027-01-01T04:13:54.000Z",
+      "category": "presse-locale",
+      "competition": "general",
+      "clubSlug": "stade-montois",
+      "tags": []
+    },
     {
       "id": "rugbyrama-xllI7uo7tgSWhs",
       "title": "Top 14 - 66 % de victoires, une charnière qui retrouve des couleurs : cinq raisons d'espérer pour La Rochelle avant de recevoir le leader du championnat",
@@ -611,30 +748,6 @@
       ]
     },
     {
-      "id": "sudouest-landes-kbUYATMCN68Bqo",
-      "title": "Dax et Sud Landes : notre quiz pour savoir si vous avez bien suivi l’actualité en 2026",
-      "summary": "Retour sur l’info des douze derniers mois, en autant de questions",
-      "source": "Sud Ouest Landes",
-      "url": "https://www.sudouest.fr/landes/dax/dax-et-sud-landes-notre-quiz-pour-savoir-si-vous-avez-bien-suivi-l-actualite-en-2026-32050598.php",
-      "publishedAt": "2026-12-31T07:30:00.000Z",
-      "category": "presse-locale",
-      "competition": "general",
-      "clubSlug": "stade-montois",
-      "tags": []
-    },
-    {
-      "id": "sudouest-landes-HXScYif00RmoEN",
-      "title": "Saint-Perdon : la salle polyvalente interdite au public, la soirée du Nouvel An délocalisée à Haut-Mauco",
-      "summary": "Un problème de poteau et de charpente, découvert il y a trois semaines, a conduit le maire de Saint-Perdon à interdire au public l’accès à la salle polyvalente",
-      "source": "Sud Ouest Landes",
-      "url": "https://www.sudouest.fr/landes/saint-perdon/saint-perdon-la-salle-polyvalente-interdite-au-public-la-soiree-du-nouvel-an-delocalisee-a-haut-mauco-32066579.php",
-      "publishedAt": "2026-12-31T07:10:00.000Z",
-      "category": "presse-locale",
-      "competition": "general",
-      "clubSlug": "stade-montois",
-      "tags": []
-    },
-    {
       "id": "rugbyrama-4MdkIfW30rNCqp",
       "title": "Un arbitre au téléphone, Ma’a Nonu face aux Blacks, Rémi Bourdeau aux côtés de Nicole Kidman… Le top des insolites de l’année",
       "summary": "2026 touche à sa fin et il y a eu, au cours des douze derniers mois, bon nombre de moments insolites. Retour sur les passages marquants et décalés de cette année civile.",
@@ -644,18 +757,6 @@
       "category": "presse",
       "competition": "general",
       "audioUrl": "https://images.rugbyrama.fr/api/v1/images/view/6b329246d53219110108479e/standard/image.jpg?v=1",
-      "tags": []
-    },
-    {
-      "id": "ladepeche-rugby-XR_rHDSjTwBEsQ",
-      "title": "Une mi-saison prometteuse pour Lacapelle-Biron",
-      "summary": "Adrien Bonnifon, capitaine de l’AS Capelaine, se réjouit de la mi-saison réussie du club, avec une 3e place pour l’équipe première et une 2e pour la réserve. Avec 7 victoires et 3 défaites, le club vise les phases...",
-      "source": "La Dépêche Rugby XV",
-      "url": "https://www.ladepeche.fr/2026/12/30/une-mi-saison-prometteuse-pour-lacapelle-biron-13724675.php",
-      "publishedAt": "2026-12-31T05:10:34.000Z",
-      "category": "presse-regionale",
-      "competition": "general",
-      "audioUrl": "https://images.ladepeche.fr/api/v1/images/view/6b3486c2dc18e5c131026c5b/standard/image.jpg?v=1",
       "tags": []
     },
     {
@@ -694,18 +795,6 @@
       "category": "presse-regionale",
       "competition": "general",
       "audioUrl": "https://images.ladepeche.fr/api/v1/images/view/6b35d8b4a3e285de81063dda/standard/image.jpg?v=1",
-      "tags": []
-    },
-    {
-      "id": "ladepeche-rugby-3rI2-VOw6EOTBo",
-      "title": "Rugby : un bilan hivernal prometteur pour les équipes seniors de Mauvezin en régionale 1",
-      "summary": "A l’heure de la trêve hivernale, la Renaissance Sportive mauvezinoise (RSM) peut dresser un premier bilan positif de sa saison. Après 11 journées de championnat, les deux équipes seniors occupent des positions...",
-      "source": "La Dépêche Rugby XV",
-      "url": "https://www.ladepeche.fr/2026/12/31/rugby-un-bilan-hivernal-prometteur-pour-les-equipes-seniors-de-mauvezin-en-regionale-1-13725892.php",
-      "publishedAt": "2026-12-31T04:26:32.000Z",
-      "category": "presse-regionale",
-      "competition": "general",
-      "audioUrl": "https://images.ladepeche.fr/api/v1/images/view/6b35d6e179959ce52e0d9d6d/standard/image.jpg?v=1",
       "tags": []
     },
     {
@@ -1088,18 +1177,6 @@
       "tags": []
     },
     {
-      "id": "ladepeche-rugby-Iv0iNjdU0hAXFs",
-      "title": "Rugby à XV : L’Avenir assure l’essentiel avant la trêve",
-      "summary": "Le dimanche 20 décembre, pour l’ouverture de la phase retour chez RSCB Ségala-Blaye, les Villefranchois devaient décrocher une victoire bonifiée afin de rester dans la course à la qualification. Cueillis à froid dès...",
-      "source": "La Dépêche Rugby XV",
-      "url": "https://www.ladepeche.fr/2026/12/30/rugby-a-xv-lavenir-assure-lessentiel-avant-la-treve-13725099.php",
-      "publishedAt": "2026-12-30T10:30:17.000Z",
-      "category": "presse-regionale",
-      "competition": "general",
-      "audioUrl": "https://images.ladepeche.fr/api/v1/images/view/6b34db643c111acf50044fb3/standard/image.jpg?v=1",
-      "tags": []
-    },
-    {
       "id": "rugbyrama-WKfnyjuEXXTW-V",
       "title": "Top 14 - La publicité virtuelle intégrée aux diffusions des rencontres de Top 14 et Pro D2 dès janvier 2027",
       "summary": "À partir du 1er janvier 2027, les diffusions des rencontres de Top 14 et de Pro D2 intégreront de la publicité virtuelle, une technologie permettant de diffuser des bandeaux publicitaires sans altérer l'action du jeu.",
@@ -1275,30 +1352,6 @@
       ]
     },
     {
-      "id": "ladepeche-rugby-7Fkha59KtCkHQu",
-      "title": "Quint-Fonsegrives. L’école de rugby a fêté Noël",
-      "summary": "C’est une tradition bien établie depuis de nombreuses années, à l’approche des fêtes de Noël, les responsables de l’école de rugby de Quint-Fonsegrives, Michel Garrigues et Gérard Abadie, organisent une fête pour les...",
-      "source": "La Dépêche Rugby XV",
-      "url": "https://www.ladepeche.fr/2026/12/30/lecole-de-rugby-a-fete-noel-13724664.php",
-      "publishedAt": "2026-12-30T04:36:07.000Z",
-      "category": "presse-regionale",
-      "competition": "general",
-      "audioUrl": "https://images.ladepeche.fr/api/v1/images/view/6b348691080c327e1d06c211/standard/image.jpg?v=1",
-      "tags": []
-    },
-    {
-      "id": "ladepeche-rugby-HH2h0jm3OJNLBh",
-      "title": "Aussillon. L’USAM XV entre convivialité, hommage et rugby",
-      "summary": "Comme chaque année, l’USAM XV a réuni récemment ses partenaires, amis et anciens joueurs à la salle Costis, Plus de 350 personnes ont répondu présentes à l’invitation des dirigeants aussillonnais, qui avaient mis les...",
-      "source": "La Dépêche Rugby XV",
-      "url": "https://www.ladepeche.fr/2026/12/30/lusam-xv-entre-convivialite-hommage-et-rugby-13724563.php",
-      "publishedAt": "2026-12-30T04:28:06.000Z",
-      "category": "presse-regionale",
-      "competition": "general",
-      "audioUrl": "https://images.ladepeche.fr/api/v1/images/view/6b34855312dc1954cf0f45ec/standard/image.jpg?v=1",
-      "tags": []
-    },
-    {
       "id": "rugbyrama-Jn-PrVt-xKNf9y",
       "title": "Carnet noir - Après la mort du réalisateur Clint Eastwood, retour sur l'arrivée du rugby à Hollywood avec Invictus",
       "summary": "Clint Eastwood nous a quittés à 96 ans. En 2009, ce géant du cinéma américain avait tourné un film consacré au rugby et à la victoire des Springboks lors de la Coupe du Monde 1995.",
@@ -1388,18 +1441,6 @@
       "category": "presse",
       "competition": "general",
       "audioUrl": "https://medias.lequipe.fr/img-photo-jpg/serge-blanco-a-la-mairie-de-biarritz-le-27-novembre-l-hahn-l-equipe/1500000002692393/0:0,2000:1333-828-552-75/b7ad7.jpg",
-      "tags": []
-    },
-    {
-      "id": "ladepeche-rugby-Y2pdnHcEmtI-o_",
-      "title": "Le stade de l'US Canton Saint-Lys renommé en hommage à Christian Lapeyre, ancien président du club de rugby",
-      "summary": "À l’occasion de la dernière rencontre de l’année du championnat de Régionale 1, l’US Canton Saint-Lys a rendu hommage à Christian Lapeyre, ancien président du club disparu en août 2025. Un moment chargé d’émotion qui...",
-      "source": "La Dépêche Rugby XV",
-      "url": "https://www.ladepeche.fr/2026/12/29/le-stade-de-lus-canton-saint-lys-renomme-en-hommage-a-christian-lapeyre-ancien-president-du-club-de-rugby-13724219.php",
-      "publishedAt": "2026-12-29T17:00:31.000Z",
-      "category": "presse-regionale",
-      "competition": "general",
-      "audioUrl": "https://images.ladepeche.fr/api/v1/images/view/6b33e531ef68781d8b0c5760/standard/image.jpg?v=1",
       "tags": []
     },
     {
@@ -1513,18 +1554,6 @@
       "tags": [
         "top14"
       ]
-    },
-    {
-      "id": "ladepeche-rugby-tD1wZJaw8uc_XP",
-      "title": "Stade Toulousain : Jack Willis \"meilleur qu'Antoine Dupont chaque semaine !\" Quand les consultants de la BBC comparent les deux stars toulousaines",
-      "summary": "Le podcast Rugby Union Weekly, diffusé par la BBC, a donné lieu à un vif débat sur le cas de Jack Willis, étincelant avec le Stade Toulousain depuis plusieurs saisons maintenant mais non sélectionnable avec la...",
-      "source": "La Dépêche Rugby XV",
-      "url": "https://www.ladepeche.fr/2026/12/29/stade-toulousain-jack-willis-meilleur-quantoine-dupont-chaque-semaine-quand-les-consultants-de-la-bbc-comparent-les-deux-stars-toulousaines-13723896.php",
-      "publishedAt": "2026-12-29T14:15:03.000Z",
-      "category": "presse-regionale",
-      "competition": "general",
-      "audioUrl": "https://images.ladepeche.fr/api/v1/images/view/6b33b9ef5e1a3114e50e83fc/standard/image.jpg?v=1",
-      "tags": []
     },
     {
       "id": "rugbyrama-X32jTu3JLu-niJ",
@@ -1650,18 +1679,6 @@
       "tags": [
         "france"
       ]
-    },
-    {
-      "id": "ladepeche-rugby-Hh0oBu33vjiDSG",
-      "title": "Toulousain de l'année 2026 : avec Violette Mirgue au Stade Toulousain, Marie-Constance Mallard signe le meilleur lancement de sa saga de livres jeunesse à Toulouse",
-      "summary": "À 33 ans, après un burn-out et une sortie de route qui ont mis fin à sa carrière d’ingénieure, Marie-Constance Mallard a changé de cap pour imaginer Violette Mirgue. Dix ans plus tard, la petite souris toulousaine...",
-      "source": "La Dépêche Rugby XV",
-      "url": "https://www.ladepeche.fr/2026/12/29/toulousain-de-lannee-2026-avec-violette-mirgue-au-stade-toulousain-marie-constance-mallard-signe-le-meilleur-lancement-de-sa-saga-de-livres-jeunesse-a-13721765.php",
-      "publishedAt": "2026-12-29T05:29:02.000Z",
-      "category": "presse-regionale",
-      "competition": "general",
-      "audioUrl": "https://images.ladepeche.fr/api/v1/images/view/6b3236d1962baa9e0b0571d0/standard/image.jpg?v=1",
-      "tags": []
     },
     {
       "id": "rugbyrama-qE5xn5FiMAp5ap",
@@ -2937,21 +2954,6 @@
       "audioUrl": "https://medias.lequipe.fr/img-photo-png/-/1500000000833469/0-828-552-75/0cb67.png",
       "tags": [
         "top14"
-      ]
-    },
-    {
-      "id": "rmc-rugby-o3GaSkcZYZl5XR",
-      "title": "Top 14: le Stade Toulousain avec ses cadres pour \"se rattraper\" contre Toulon",
-      "summary": "A l'image d'Antoine Dupont, sur le banc face au Stade Français, Toulouse misera sur ses meilleurs atouts pour affronter Toulon, dimanche au Stadium lors du Boxing Day (21h05).",
-      "source": "RMC Sport Rugby",
-      "url": "https://rmcsport.bfmtv.com/rugby/top-14/top-14-le-stade-toulousain-avec-ses-cadres-pour-se-rattraper-contre-toulon_AD-202612260230.html",
-      "publishedAt": "2026-12-26T20:31:43.000Z",
-      "category": "presse",
-      "competition": "general",
-      "audioUrl": "https://io-fsly-bfmtv.cdn.nextradiotv.com/fstPp8uPODoYBqEBYEDlE0efdjo=/0x184:2048x1336/800x0/images/Antoine-Dupont-avec-le-Stade-Toulousain-en-Top-14-face-au-Stade-Francais-le-19-decembre-2026-2406559.jpg",
-      "tags": [
-        "top14",
-        "france"
       ]
     }
   ]
