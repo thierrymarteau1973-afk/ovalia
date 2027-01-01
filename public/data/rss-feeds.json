@@ -1,6 +1,72 @@
 {
-  "updatedAt": "2027-01-01T08:41:51.983Z",
+  "updatedAt": "2027-01-01T10:39:12.228Z",
   "articles": [
+    {
+      "id": "sudouest-landes-IA3ddCErd0-KuL",
+      "title": "Barcelonne-du-Gers : le chœur d’hommes Vaya con Dios propose un concert de Noël",
+      "summary": "L’ensemble vocal se produira le samedi 9 janvier en l’église Notre-Dame-du-Mont-Carmel, pour un rendez-vous entre tradition et chants sacrés",
+      "source": "Sud Ouest Landes",
+      "url": "https://www.sudouest.fr/landes/barcelonne-du-gers-le-choeur-d-hommes-vaya-con-dios-propose-un-concert-de-noel-32059177.php",
+      "publishedAt": "2027-01-01T10:01:18.000Z",
+      "category": "presse-locale",
+      "competition": "general",
+      "clubSlug": "stade-montois",
+      "tags": []
+    },
+    {
+      "id": "lequipe-rugby-C51DKppckHh9x-",
+      "title": "Franchissements, offloads, discipline... Les podiums des bons élèves de la phase aller du Top 14",
+      "summary": "Que disent les statistiques à mi-Championnat ? Que la Section Paloise sait faire feu de tout bois, que Lyon possède deux redoutables grenades offensives, que la famille Willis est vraiment unique et bien d'autres choses encore.",
+      "source": "L'Équipe Rugby",
+      "url": "https://www.lequipe.fr/Rugby/Article/Franchissements-offloads-discipline-les-podiums-des-bons-eleves-de-la-phase-aller-du-top-14/1753926#at_medium=RSS_feeds",
+      "publishedAt": "2027-01-01T09:25:00.000Z",
+      "category": "presse",
+      "competition": "general",
+      "audioUrl": "https://medias.lequipe.fr/img-photo-jpg/le-clermontois-killian-tixeront-et-le-bordelais-tom-willis-m-blondeau-aoppress-presse-sports-et-a-mounic-l-equipe/1500000002693272/0:0,1500:1000-828-552-75/c87b2.jpg",
+      "tags": [
+        "top14"
+      ]
+    },
+    {
+      "id": "rmc-rugby-mDyD2QioYyfLEW",
+      "title": "Top 14 : Le programme de la J14 avec Stade Rochelais - Section Paloise",
+      "summary": "Quatorzième journée de Top 14, à suivre les 2 et 3 janvier. Le leader Pau se déplace à La Rochelle. Son dauphin Toulouse est en déplacement à Bayonne. Le RC Toulon accueille Montpellier.",
+      "source": "RMC Sport Rugby",
+      "url": "https://rmcsport.bfmtv.com/rugby/top-14/video-top-14-le-programme-de-la-j14-avec-stade-rochelais-section-paloise_VN-202701010171.html",
+      "publishedAt": "2027-01-01T09:14:42.000Z",
+      "category": "presse",
+      "competition": "general",
+      "audioUrl": "https://io-fsly-bfmtv.cdn.nextradiotv.com/Bna-94BWAC6J6KXJqU1v82Mm7sE=/0x0:1280x720/800x0/images/Top-14-Le-programme-de-la-J14-avec-Stade-Rochelais-Section-Paloise-2409418.jpg",
+      "tags": [
+        "top14"
+      ]
+    },
+    {
+      "id": "ladepeche-rugby-r_3OJcPLLLmgpK",
+      "title": "ENTRETIEN. \"Les deux dernières défaites nous ont fait mal\"... Après plusieurs revers consécutifs, le SCA mise sur les vacances pour repartir sur de bonnes bases",
+      "summary": "À la trêve des confiseurs, le SCA pointe à une inhabituelle 8e place. Les Albigeois viennent d'encaisser trois défaites consécutives, dont deux lourdes face à Carcassonne à domicile et Orléans à l'extérieur....",
+      "source": "La Dépêche Rugby XV",
+      "url": "https://www.ladepeche.fr/2026/12/31/entretien-les-deux-dernieres-defaites-nous-ont-fait-mal-apres-plusieurs-revers-consecutifs-le-sca-mise-sur-les-vacances-pour-repartir-sur-de-bonnes-13722860.php",
+      "publishedAt": "2027-01-01T09:04:04.000Z",
+      "category": "presse-regionale",
+      "competition": "general",
+      "audioUrl": "https://images.ladepeche.fr/api/v1/images/view/6b328ed65412463bdd06ddae/standard/image.jpg?v=1",
+      "tags": []
+    },
+    {
+      "id": "lequipe-rugby-bdmIcT_FeTwLmo",
+      "title": "Les 10 événements marquants de 2027 : les Bleus du rugby espèrent enfin conquérir leur première couronne mondiale en Australie",
+      "summary": "De janvier à décembre, le calendrier sportif de 2027 ne va pas manquer d'événements marquants. La Coupe du monde de rugby, organisée en Australie du 1er octobre au 13 novembre, en fait évidemment partie.",
+      "source": "L'Équipe Rugby",
+      "url": "https://www.lequipe.fr/Rugby/Actualites/Les-10-evenements-marquants-de-2027-les-bleus-du-rugby-esperent-enfin-conquerir-leur-premiere-couronne-mondiale-en-australie/1754055#at_medium=RSS_feeds",
+      "publishedAt": "2027-01-01T08:40:00.000Z",
+      "category": "presse",
+      "competition": "general",
+      "audioUrl": "https://medias.lequipe.fr/img-photo-jpg/antoine-dupont-et-les-bleus-ne-viseront-rien-d-autre-que-le-titre-mondial-en-fin-d-annee-a-mounic-l-equipe/1500000002693617/0:0,1999:1333-828-552-75/ebefa.jpg",
+      "tags": [
+        "france"
+      ]
+    },
     {
       "id": "rugbyrama-URRKpqtSoFe5CX",
       "title": "Top 14 - \"J’ai découvert des facettes de chez moi qui étaient enfouies\" : Emerick Setiano se confie sur son nouveau départ à Bayonne",
@@ -41,7 +107,7 @@
     },
     {
       "id": "sudouest-landes-tCJhyrYqmT56mC",
-      "title": "DIRECT. Tempête Eric : premières rafales à plus de 110km/h sur la pointe bretonne, 64 départements en vigilance orange, “bombe météorologique”... Suivez l’évolution ce vendredi 1er janvier",
+      "title": "DIRECT. Tempête Eric : 68 départements en vigilance orange, vigilance “crues” dans le Sud-Ouest, premières rafales à 130km/h sur la pointe bretonne... Suivez l’évolution",
       "summary": "La tempête Eric balaie une grande partie de la France ce vendredi 1er janvier. Qualifiée de “bombe météorologique” par Météo-France, elle arrive par la pointe bretonne, où le vent souffle en rafales de",
       "source": "Sud Ouest Landes",
       "url": "https://www.sudouest.fr/environnement/meteo/intemperies/tempetes/direct-tempete-eric-premieres-rafales-a-plus-de-100km-h-sur-la-pointe-bretonne-64-departements-en-vigilance-orange-bombe-meteorologique-suivez-l-evolution-ce-vendredi-1er-janvier-32076680.php",
@@ -182,20 +248,6 @@
       "competition": "general",
       "audioUrl": "https://images.ladepeche.fr/api/v1/images/view/6b37282712bca5d84f03ebee/standard/image.jpg?v=1",
       "tags": []
-    },
-    {
-      "id": "lequipe-rugby-C51DKppckHh9x-",
-      "title": "Franchissements, offloads, discipline... Les podiums des bons élèves de la phase aller du Top 14",
-      "summary": "Que disent les statistiques à mi-Championnat ? Que la Section Paloise sait faire feu de tout bois, que Lyon possède deux redoutables grenades offensives, que la famille Willis est vraiment unique et bien d'autres choses encore.",
-      "source": "L'Équipe Rugby",
-      "url": "https://www.lequipe.fr/Rugby/Article/Franchissements-offloads-discipline-les-podiums-des-bons-eleves-de-la-phase-aller-du-top-14/1753926#at_medium=RSS_feeds",
-      "publishedAt": "2027-01-01T04:25:00.000Z",
-      "category": "presse",
-      "competition": "general",
-      "audioUrl": "https://medias.lequipe.fr/img-photo-jpg/le-clermontois-killian-tixeront-et-le-bordelais-tom-willis-m-blondeau-aoppress-presse-sports-et-a-mounic-l-equipe/1500000002693272/0:0,1500:1000-828-552-75/c87b2.jpg",
-      "tags": [
-        "top14"
-      ]
     },
     {
       "id": "ladepeche-rugby-ZoOtr3PUDxeCBG",
@@ -600,18 +652,6 @@
       ]
     },
     {
-      "id": "ladepeche-rugby-r_3OJcPLLLmgpK",
-      "title": "ENTRETIEN. \"Les deux dernières défaites nous ont fait mal\"... Après plusieurs revers consécutifs, le SCA mise sur les vacances pour repartir sur de bonnes bases",
-      "summary": "À la trêve des confiseurs, le SCA pointe à une inhabituelle 8e place. Les Albigeois viennent d'encaisser trois défaites consécutives, dont deux lourdes face à Carcassonne à domicile et Orléans à l'extérieur....",
-      "source": "La Dépêche Rugby XV",
-      "url": "https://www.ladepeche.fr/2026/12/31/entretien-les-deux-dernieres-defaites-nous-ont-fait-mal-apres-plusieurs-revers-consecutifs-le-sca-mise-sur-les-vacances-pour-repartir-sur-de-bonnes-13722860.php",
-      "publishedAt": "2026-12-31T12:01:04.000Z",
-      "category": "presse-regionale",
-      "competition": "general",
-      "audioUrl": "https://images.ladepeche.fr/api/v1/images/view/6b328ed65412463bdd06ddae/standard/image.jpg?v=1",
-      "tags": []
-    },
-    {
       "id": "rugbyrama-U0epv2kg9II26N",
       "title": "Nationale. \"On ne veut pas être des victimes\" : Vienne, un promu au pays des pros",
       "summary": "Vitesse de jeu, concentration dès l’entame, robustesse du 8 de devant, le CS Vienne semble plus que jamais avoir de nombreux chantiers à mener, mais a également montré que son cœur pouvait combler cartaines brèches....",
@@ -621,18 +661,6 @@
       "category": "presse",
       "competition": "general",
       "audioUrl": "https://images.rugbyrama.fr/api/v1/images/view/6b34c3ab5785349a13012eea/standard/image.jpg?v=1",
-      "tags": []
-    },
-    {
-      "id": "sudouest-landes-JQ1DdAi4Idztkx",
-      "title": "EN IMAGES. L’année 2026 vue par nos photographes, l’album de Matthieu Sartre dans les Landes",
-      "summary": "Voici les clichés sélectionnés par notre photojournaliste qui retracent les temps forts de l’actualité de l’année",
-      "source": "Sud Ouest Landes",
-      "url": "https://www.sudouest.fr/landes/en-images-l-annee-2026-vue-par-nos-photographes-l-album-de-matthieu-sartre-dans-les-landes-32062621.php",
-      "publishedAt": "2026-12-31T11:37:00.000Z",
-      "category": "presse-locale",
-      "competition": "general",
-      "clubSlug": "stade-montois",
       "tags": []
     },
     {
@@ -2924,34 +2952,6 @@
       "category": "presse",
       "competition": "general",
       "audioUrl": "https://medias.lequipe.fr/img-photo-jpg/peato-mauvaka-et-toulouse-s-etaient-largement-imposes-51-27-lors-de-leur-dernier-match-contre-toulon-le-9-mai-a-mounic-l-equipe/1500000002690588/0:0,1999:1332-828-552-75/7fd14.jpg",
-      "tags": [
-        "top14"
-      ]
-    },
-    {
-      "id": "lequipe-rugby-CWGYGgbxMFehB2",
-      "title": "À quelle heure et sur quelle chaîne voir Section Paloise-Clermont en Top 14 ?",
-      "summary": "Pour le compte de la treizième journée de Top 14, la Section Paloise reçoit l'ASM Clermont ce dimanche. Retrouvez ici toutes les informations concernant la rencontre.",
-      "source": "L'Équipe Rugby",
-      "url": "https://www.lequipe.fr/Rugby/Actualites/A-quelle-heure-et-sur-quelle-chaine-voir-section-paloise-clermont-en-top-14/1752860#at_medium=RSS_feeds",
-      "publishedAt": "2026-12-27T07:15:00.000Z",
-      "category": "presse",
-      "competition": "general",
-      "audioUrl": "https://medias.lequipe.fr/img-photo-png/-/1500000000833469/0-828-552-75/0cb67.png",
-      "tags": [
-        "top14"
-      ]
-    },
-    {
-      "id": "franceinfo-rugby-zeR7nSudRpoo1I",
-      "title": "Le Racing 92 va dire au revoir à \"une enceinte fabuleuse\" pour son dernier match de Top 14 à la Plénitude Arena",
-      "summary": "Après neuf ans de rencontres dans la salle couverte de Nanterre, le Racing 92 dispute dimanche son ultime match à la Plénitude Arena, contre le Stade Français.",
-      "source": "Franceinfo Rugby",
-      "url": "https://www.franceinfo.fr/sports/rugby/racing-92/le-racing-92-va-dire-au-revoir-a-une-enceinte-fabuleuse-pour-son-dernier-match-de-top-14-a-la-plenitude-arena_8345438.html#xtor=RSS-3-%5Bsports%2Frugby%5D",
-      "publishedAt": "2026-12-27T07:02:38.000Z",
-      "category": "presse",
-      "competition": "general",
-      "audioUrl": "https://www.franceinfo.fr/pictures/p1PHe8uKl_pQIBU4ZT-mV6NQfNo/0x369:3543x2362/432x243/filters:format(jpg)/2026/12/26/6b3006d7ed148159266142.jpg",
       "tags": [
         "top14"
       ]
