@@ -1,13 +1,21 @@
 {
-  "updatedAt": "2027-01-01T15:17:48.904Z",
+  "updatedAt": "2027-01-01T16:09:06.346Z",
   "items": [
+    {
+      "id": "breaking-lequipe-bdmIcT_FeTwLmo",
+      "title": "Les 10 événements marquants de 2027 : les Bleus du rugby espèrent enfin conquérir leur première couronne mondiale en Australie",
+      "summary": "De janvier à décembre, le calendrier sportif de 2027 ne va pas manquer d'événements marquants. La Coupe du monde de rugby, organisée en Australie du 1er octobre au 13 novembre, en fait évidemment partie.",
+      "source": "L'Équipe Rugby",
+      "url": "https://www.lequipe.fr/Rugby/Actualites/Les-10-evenements-marquants-de-2027-les-bleus-du-rugby-esperent-enfin-conquerir-leur-premiere-couronne-mondiale-en-australie/1754055#at_medium=RSS_feeds",
+      "publishedAt": "2027-01-01T15:59:00.000Z"
+    },
     {
       "id": "breaking-rugbyrama-IgrSREbdD93_Lh",
       "title": "XV de France. À dix mois du Mondial en Australie, quel programme pour les Bleus du XV de France en 2027",
       "summary": "En 2027, les Bleus auront pour objectif de ramener le titre suprême, celui de champion du monde. D'ici là, se déroulera un Tournoi des 6 Nations toujours important et une préparation millimétrée dont nous vous...",
       "source": "Rugbyrama",
       "url": "https://www.rugbyrama.fr/2027/01/01/xv-de-france-a-dix-mois-du-mondial-en-australie-quel-programme-pour-les-bleus-du-xv-de-france-en-2027-13727224.php",
-      "publishedAt": "2027-01-01T15:01:03.000Z"
+      "publishedAt": "2027-01-01T15:26:28.000Z"
     },
     {
       "id": "breaking-lequipe-o25Lj5MAKfkyc2",
@@ -98,14 +106,6 @@
       "publishedAt": "2027-01-01T09:14:42.000Z"
     },
     {
-      "id": "breaking-lequipe-bdmIcT_FeTwLmo",
-      "title": "Les 10 événements marquants de 2027 : les Bleus du rugby espèrent enfin conquérir leur première couronne mondiale en Australie",
-      "summary": "De janvier à décembre, le calendrier sportif de 2027 ne va pas manquer d'événements marquants. La Coupe du monde de rugby, organisée en Australie du 1er octobre au 13 novembre, en fait évidemment partie.",
-      "source": "L'Équipe Rugby",
-      "url": "https://www.lequipe.fr/Rugby/Actualites/Les-10-evenements-marquants-de-2027-les-bleus-du-rugby-esperent-enfin-conquerir-leur-premiere-couronne-mondiale-en-australie/1754055#at_medium=RSS_feeds",
-      "publishedAt": "2027-01-01T08:40:00.000Z"
-    },
-    {
       "id": "breaking-ladepeche-j77qMauVvpbrVs",
       "title": "Stade Toulousain : \"Si j'avais la recette, on l'aurait déjà appliquée\" Pourquoi les \"rouge et noir\" ne se sont plus imposés à Bayonne depuis 2020",
       "summary": "Le Stade Toulousain démarrera l'année 2027 par un déplacement du côté de Jean-Dauger pour y défier l'Aviron Bayonnais, ce samedi 2 janvier à l'occasion de la 14e journée du Top 14 (21 heures). Une rencontre qui n'a...",
@@ -120,14 +120,6 @@
       "source": "Rugbyrama",
       "url": "https://www.rugbyrama.fr/2027/01/01/top-14-il-rebondissait-sur-tous-les-mecs-de-son-arrivee-en-france-compliquee-a-son-explosion-a-vannes-ioane-iashagashvili-toutes-voiles-dehors-13714745.php",
       "publishedAt": "2027-01-01T05:01:02.000Z"
-    },
-    {
-      "id": "breaking-rugbyrama-xllI7uo7tgSWhs",
-      "title": "Top 14 - 66 % de victoires, une charnière qui retrouve des couleurs : cinq raisons d'espérer pour La Rochelle avant de recevoir le leader du championnat",
-      "summary": "Longtemps, Pau aurait abordé ce déplacement à Marcel-Deflandre en outsider. Cette fois, la Section se présentera en leader, tandis que La Rochelle cherche à se relancer. Les Maritimes ont pourtant quelques raisons...",
-      "source": "Rugbyrama",
-      "url": "https://www.rugbyrama.fr/2026/12/31/top-14-66-de-victoires-une-charniere-qui-retrouve-des-couleurs-cinq-raisons-desperer-pour-la-rochelle-avant-de-recevoir-le-leader-du-championnat-13726327.php",
-      "publishedAt": "2026-12-31T20:22:49.000Z"
     },
     {
       "id": "breaking-ladepeche-81Es77aBINfo6p",
@@ -160,6 +152,14 @@
       "source": "L'Équipe Rugby",
       "url": "https://www.lequipe.fr/Rugby/Actualites/Le-troisieme-ligne-argentin-facundo-isa-prolonge-a-pau-jusqu-en-2029/1753991#at_medium=RSS_feeds",
       "publishedAt": "2026-12-31T11:12:03.000Z"
+    },
+    {
+      "id": "breaking-lequipe-BQkRaniYRo_etQ",
+      "title": "L'équipe type monde de l'année 2026 choisie par les internautes diffère de celle de la rédaction de « L'Équipe »",
+      "summary": "Les internautes ont voté pour un XV monde qui diffère quelque peu de celui qui a été retenu par les membres de la rubrique rugby de « L'Équipe ». Kalvin Gourgues a par exemple été préféré à Fabien Brau-Boirie et, si Florian Verhaeghe n'a pas été retenu en deuxième ligne, François Cros est là en troisième ligne.",
+      "source": "L'Équipe Rugby",
+      "url": "https://www.lequipe.fr/Rugby/Actualites/L-equipe-type-monde-de-l-annee-2026-choisie-par-les-internautes-differe-de-celle-de-la-redaction-de-l-equipe/1753980#at_medium=RSS_feeds",
+      "publishedAt": "2026-12-31T10:05:13.000Z"
     }
   ]
 }
