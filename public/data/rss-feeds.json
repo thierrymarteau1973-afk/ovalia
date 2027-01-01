@@ -1,6 +1,206 @@
 {
-  "updatedAt": "2027-01-01T12:38:58.707Z",
+  "updatedAt": "2027-01-01T14:40:42.753Z",
   "articles": [
+    {
+      "id": "sudouest-landes-eqAeOgnpoSk6ZB",
+      "title": "Tempête Éric : les recommandations de la préfecture des Landes pour le passage en vigilance rouge",
+      "summary": "Face à la tempête Éric qui balaie la façade ouest de la France, ce vendredi 1er janvier 2027, la préfecture des Landes décide de passer en vigilance rouge à partir de 18 heures. Voici les comportements",
+      "source": "Sud Ouest Landes",
+      "url": "https://www.sudouest.fr/environnement/meteo/intemperies/tempetes/tempete-eric-les-recommandations-de-la-prefecture-des-landes-pour-le-passage-en-vigilance-rouge-32080132.php",
+      "publishedAt": "2027-01-01T14:35:49.000Z",
+      "category": "presse-locale",
+      "competition": "general",
+      "clubSlug": "stade-montois",
+      "tags": []
+    },
+    {
+      "id": "sudouest-rugby-XtZKiDRGgbb6k-",
+      "title": "« J’étais plus proche de raccrocher les crampons que de retourner sur le terrain » : après des mois de galère, le Rochelais Thomas Berjon apprécie de pouvoir rejouer",
+      "summary": "Le demi de mêlée, opéré d’un tendon du genou pendant l’été, renoue enfin avec la compétition. Dans un rôle nouveau puisqu’à 28 ans, il sera le plus vieux trois-quarts de La Rochelle, ce samedi face à Pau",
+      "source": "Sud Ouest Rugby",
+      "url": "https://www.sudouest.fr/sport/rugby/stade-rochelais/j-etais-plus-proche-de-raccrocher-les-crampons-que-de-retourner-sur-le-terrain-apres-des-mois-de-galere-le-rochelais-thomas-berjon-apprecie-de-pouvoir-rejouer-32079866.php",
+      "publishedAt": "2027-01-01T14:15:55.000Z",
+      "category": "presse-regionale",
+      "competition": "general",
+      "tags": []
+    },
+    {
+      "id": "ladepeche-rugby-M3Ro12jyVa-Vid",
+      "title": "Top 14 : \"Pas à pas...\" Après son grave accident de scooter, l'ancien joueur du Stade Toulousain Paul Costes publie des photos de lui sur le terrain d'entraînement du Racing 92",
+      "summary": "Hospitalisé trois semaines au mois d'octobre après un accident de la circulation, l'ancien centre du Stade Toulousain, parti au Racing 92, poursuit sa convalescence et retrouve progressivement le chemin de...",
+      "source": "La Dépêche Rugby XV",
+      "url": "https://www.ladepeche.fr/2027/01/01/top-14-pas-a-pas-apres-son-grave-accident-de-scooter-lancien-joueur-du-stade-toulousain-paul-costes-publie-des-photos-de-lui-sur-le-terrain-13727323.php",
+      "publishedAt": "2027-01-01T14:14:52.000Z",
+      "category": "presse-regionale",
+      "competition": "general",
+      "audioUrl": "https://images.ladepeche.fr/api/v1/images/view/6b37b391c73a2c05dd02d851/standard/image.jpg?v=1",
+      "tags": [
+        "top14"
+      ]
+    },
+    {
+      "id": "rugbyrama-zyHfvdoJ4O_Nsz",
+      "title": "Top 14 - \"Surfer sur la vague le plus longtemps possible\" : le Stade français Paris veut capitaliser sur son regain de forme",
+      "summary": "Reboosté par deux sorties convaincantes dont un premier succès à l’extérieur, le Stade Français veut confirmer son embellie à Jean-Bouin face à Castres, lanterne rouge du Top 14.",
+      "source": "Rugbyrama",
+      "url": "https://www.rugbyrama.fr/2027/01/01/top-14-surfer-sur-la-vague-le-plus-longtemps-possible-le-stade-francais-paris-veut-capitaliser-sur-son-regain-de-forme-13725155.php",
+      "publishedAt": "2027-01-01T14:12:07.000Z",
+      "category": "presse",
+      "competition": "general",
+      "audioUrl": "https://images.rugbyrama.fr/api/v1/images/view/6b37b374af8bba29e40c9512/standard/image.jpg?v=1",
+      "tags": [
+        "top14"
+      ]
+    },
+    {
+      "id": "rugbyrama-iAY-fLOqG6bGZK",
+      "title": "Top 14 - \"Je me sens bien dans ma tête\" : après quatre expériences partout en France, Thomas Jolmès a trouvé son équilibre dans le Béarn",
+      "summary": "Thomas Jolmès Deuxième ligne de Pau Le numéro 4 devrait être titulaire pour ce déplacement à La Rochelle, lui qui enchaîne les feuilles de match cette saison.",
+      "source": "Rugbyrama",
+      "url": "https://www.rugbyrama.fr/2027/01/01/top-14-je-me-sens-bien-dans-ma-tete-apres-quatre-experiences-partout-en-france-thomas-jolmes-a-trouve-son-equilibre-dans-le-bearn-13724940.php",
+      "publishedAt": "2027-01-01T14:01:02.000Z",
+      "category": "presse",
+      "competition": "general",
+      "audioUrl": "https://images.rugbyrama.fr/api/v1/images/view/6b363d04634320ed9508f932/standard/image.jpg?v=12",
+      "tags": [
+        "top14"
+      ]
+    },
+    {
+      "id": "rugbyrama-AK7A1z9YA50YY8",
+      "title": "Coupe du monde 2027 - La Géorgie face à des équipes de Top 14 avant de partir en Australie ?",
+      "summary": "La Géorgie s'avance comme un potentiel trouble-fête de la Coupe du monde 2027. Sauf que les Lelos, comme souvent, n'ont pas trouvé de nation majeure à affronter lors de la préparation. Pour y remédier, ses entraîneurs...",
+      "source": "Rugbyrama",
+      "url": "https://www.rugbyrama.fr/2027/01/01/coupe-du-monde-la-georgie-face-a-des-equipes-de-top-14-avant-de-partir-en-australie-13727225.php",
+      "publishedAt": "2027-01-01T14:00:58.000Z",
+      "category": "presse",
+      "competition": "general",
+      "audioUrl": "https://images.rugbyrama.fr/api/v1/images/view/6b37862ff14935113e0ec08a/standard/image.jpg?v=1",
+      "tags": [
+        "top14",
+        "france"
+      ]
+    },
+    {
+      "id": "lequipe-rugby-C51DKppckHh9x-",
+      "title": "Franchissements, offloads, discipline... Les podiums des bons élèves de la phase aller du Top 14",
+      "summary": "Que disent les statistiques à mi-Championnat ? Que la Section Paloise sait faire feu de tout bois, que Lyon possède deux redoutables grenades offensives, que la famille Willis est vraiment unique et bien d'autres choses encore.",
+      "source": "L'Équipe Rugby",
+      "url": "https://www.lequipe.fr/Rugby/Article/Franchissements-offloads-discipline-les-podiums-des-bons-eleves-de-la-phase-aller-du-top-14/1753926#at_medium=RSS_feeds",
+      "publishedAt": "2027-01-01T13:53:00.000Z",
+      "category": "presse",
+      "competition": "general",
+      "audioUrl": "https://medias.lequipe.fr/img-photo-jpg/le-clermontois-killian-tixeront-et-le-bordelais-tom-willis-m-blondeau-aoppress-presse-sports-et-a-mounic-l-equipe/1500000002693272/0:0,1500:1000-828-552-75/c87b2.jpg",
+      "tags": [
+        "top14"
+      ]
+    },
+    {
+      "id": "rmc-rugby-OJ41jky7kPPptA",
+      "title": "Très serrée la course au maintien? \"C’est une très bonne nouvelle pour le Top 14\"",
+      "summary": "Trois clubs en un point. Cette année, la course au maintien dans le TOP 14 tient tous les spectateurs en haleine. La bagarre entre Castres, Vannes et Perpignan promet une belle deuxième partie de saison.",
+      "source": "RMC Sport Rugby",
+      "url": "https://rmcsport.bfmtv.com/rugby/top-14/tres-serree-la-course-au-maintien-c-est-une-tres-bonne-nouvelle-pour-le-top-14_AV-202701010240.html",
+      "publishedAt": "2027-01-01T13:48:56.000Z",
+      "category": "presse",
+      "competition": "general",
+      "audioUrl": "https://io-fsly-bfmtv.cdn.nextradiotv.com/Q5n61m2yZQEe9Y9laiaJ16LtlvU=/0x106:2048x1258/800x0/images/Florent-Vanverberghe-et-les-Castrais-le-27-decembre-2026-en-Top-14-2409474.jpg",
+      "tags": [
+        "top14"
+      ]
+    },
+    {
+      "id": "lequipe-rugby-9HVGhoEQEHcfJB",
+      "title": "Clément Fontaine, l'ancien joueur de Nationale qui cherche un club... sur LinkedIn : « Ça ne vous tombe pas dessus tout seul, il faut mettre son ego de côté »",
+      "summary": "Clément Fontaine, 33 ans, ancien deuxième-ligne à l'US Carcassonne et rugbyman professionnel depuis onze ans, cherche un club. Il a notamment recours au réseau professionnel LinkedIn pour trouver.",
+      "source": "L'Équipe Rugby",
+      "url": "https://www.lequipe.fr/Rugby/Actualites/Clement-fontaine-l-ancien-joueur-de-nationale-qui-cherche-un-club-sur-linkedin-ca-ne-vous-tombe-pas-dessus-tout-seul-il-faut-mettre-son-ego-de-cote/1754090#at_medium=RSS_feeds",
+      "publishedAt": "2027-01-01T13:45:00.000Z",
+      "category": "presse",
+      "competition": "general",
+      "audioUrl": "https://medias.lequipe.fr/img-photo-jpg/clement-fontaine-avec-le-maillot-de-carcassonne-dr/1500000002693664/81:54,1438:959-828-552-75/7ba7c.jpg",
+      "tags": []
+    },
+    {
+      "id": "sudouest-rugby-yHHY90K-gjAIWX",
+      "title": "Aviron Bayonnais - Stade Toulousain : sur quelle chaîne TV et à quelle heure suivre le choc de la 14e journée de Top 14 ?",
+      "summary": "L’Aviron Bayonnais accueille le quadruple champion de France en titre sur sa pelouse de Jean-Dauger. Voici comment suivre la rencontre",
+      "source": "Sud Ouest Rugby",
+      "url": "https://www.sudouest.fr/sport/rugby/aviron-bayonnais-stade-toulousain-sur-quelle-chaine-tv-et-a-quelle-heure-suivre-le-choc-de-la-14e-journee-de-top-14-32079399.php",
+      "publishedAt": "2027-01-01T13:36:40.000Z",
+      "category": "presse-regionale",
+      "competition": "general",
+      "tags": [
+        "top14"
+      ]
+    },
+    {
+      "id": "sudouest-rugby-9yJaa9yDRFujCf",
+      "title": "Union Bordeaux-Bègles - Perpignan : sur quelle chaîne TV et à quelle heure suivre le match de la 14e journée de Top 14",
+      "summary": "L’UBB accueille Perpignan ce samedi au Stade Chaban-Delmas. Voici comment suivre la rencontre",
+      "source": "Sud Ouest Rugby",
+      "url": "https://www.sudouest.fr/sport/rugby/bordeaux-begles/union-bordeaux-begles-perpignan-sur-quelle-chaine-tv-et-a-quelle-heure-suivre-le-match-de-la-14e-journee-de-top-14-32079389.php",
+      "publishedAt": "2027-01-01T13:30:50.000Z",
+      "category": "presse-regionale",
+      "competition": "general",
+      "tags": [
+        "top14"
+      ]
+    },
+    {
+      "id": "ladepeche-rugby-tEovcjYmIVUBJX",
+      "title": "L'AS Passage va voir le retour \"ponctuel\" de Titou Tarozzi dès janvier en Régionale 2",
+      "summary": "Damien Laurent, entraîneur des lignes arrières de l'AS Passage, se retire pour raisons de santé après le dernier match de 2026. Titou Tarozzi, ancien coach de l'US Nérac, revient ponctuellement pour le remplacer...",
+      "source": "La Dépêche Rugby XV",
+      "url": "https://www.ladepeche.fr/2027/01/01/las-passage-va-voir-le-retour-ponctuel-de-titou-tarozzi-des-janvier-en-regionale-1-13727281.php",
+      "publishedAt": "2027-01-01T13:24:25.000Z",
+      "category": "presse-regionale",
+      "competition": "general",
+      "audioUrl": "https://images.ladepeche.fr/api/v1/images/view/6b37a43b119f07ea80032862/standard/image.jpg?v=1",
+      "tags": []
+    },
+    {
+      "id": "rugbyrama-tB_SBvPUXZzM5W",
+      "title": "Top 14 - \"50 heures spéciales, comme un véritable déclic\" : pour O’Gara, Noël n’était finalement pas \"détruit\"",
+      "summary": "Dans sa dernière chronique pour le Irish Examiner, le manager rochelais s’est épanché sur la période des fêtes. Alors qu’il était peu enclin à quitter La Rochelle pour les célébrations, il est finalement rentré en...",
+      "source": "Rugbyrama",
+      "url": "https://www.rugbyrama.fr/2027/01/01/top-14-50-heures-speciales-comme-un-veritable-declic-pour-ogara-noel-netait-finalement-pas-detruit-13727201.php",
+      "publishedAt": "2027-01-01T13:22:38.000Z",
+      "category": "presse",
+      "competition": "general",
+      "audioUrl": "https://images.rugbyrama.fr/api/v1/images/view/6b377cc756eb567998073f92/standard/image.jpg?v=1",
+      "tags": [
+        "top14",
+        "transferts"
+      ]
+    },
+    {
+      "id": "sudouest-rugby-Si6vATNxfbtnz9",
+      "title": "Stade Rochelais - Section Paloise : sur quelle chaîne et à quelle heure suivre le match de la 14e journée de Top 14",
+      "summary": "La Rochelle reçoit le leader palois à Marcel Deflandre ce samedi. Voici comment suivre la rencontre",
+      "source": "Sud Ouest Rugby",
+      "url": "https://www.sudouest.fr/sport/rugby/stade-rochelais-section-paloise-sur-quelle-chaine-et-a-quelle-heure-suivre-le-match-de-la-14e-journee-de-top-14-32079293.php",
+      "publishedAt": "2027-01-01T13:20:46.000Z",
+      "category": "presse-regionale",
+      "competition": "general",
+      "tags": [
+        "top14"
+      ]
+    },
+    {
+      "id": "rugbyrama-hwUwGQ68I6jOo5",
+      "title": "Top 14 - \"Les petits choix qui ne tournent pas en notre faveur nous coupent les pattes\" : contre Pau, La Rochelle face à son antithèse et ses démons",
+      "summary": "La venue du leader est un grand défi mais aussi une belle occasion pour les Maritimes de se faire du bien. Et de se remettre en marche avant.",
+      "source": "Rugbyrama",
+      "url": "https://www.rugbyrama.fr/2027/01/01/top-14-les-petits-choix-qui-ne-tournent-pas-en-notre-faveur-nous-coupent-les-pattes-contre-pau-la-rochelle-face-a-son-antithese-et-ses-demons-13724939.php",
+      "publishedAt": "2027-01-01T13:01:02.000Z",
+      "category": "presse",
+      "competition": "general",
+      "audioUrl": "https://images.rugbyrama.fr/api/v1/images/view/6b363b70d35fc4e499099ff8/standard/image.jpg?v=13",
+      "tags": [
+        "top14"
+      ]
+    },
     {
       "id": "rugbyrama-xIekYDx2uC7aZQ",
       "title": "Top 14 - \"Certains jeunes ont pris des claques, cela fait du bien à tout le monde !\" affirme Baptiste Jauneau avant Clermont - Vannes",
@@ -56,21 +256,6 @@
       ]
     },
     {
-      "id": "rugbyrama-tB_SBvPUXZzM5W",
-      "title": "Top 14 - \"50 heures spéciales, comme un véritable déclic\" : pour O’Gara, Noël n’était finalement pas \"détruit\"",
-      "summary": "Dans sa dernière chronique pour le Irish Examiner, le manager rochelais s’est épanché sur la période des fêtes. Alors qu’il était peu enclin à quitter La Rochelle pour les célébrations, il est finalement rentré en...",
-      "source": "Rugbyrama",
-      "url": "https://www.rugbyrama.fr/2027/01/01/top-14-50-heures-speciales-comme-un-veritable-declic-pour-ogara-noel-netait-finalement-pas-detruit-13727201.php",
-      "publishedAt": "2027-01-01T10:40:46.000Z",
-      "category": "presse",
-      "competition": "general",
-      "audioUrl": "https://images.rugbyrama.fr/api/v1/images/view/6b377cc756eb567998073f92/standard/image.jpg?v=1",
-      "tags": [
-        "top14",
-        "transferts"
-      ]
-    },
-    {
       "id": "sudouest-landes-IA3ddCErd0-KuL",
       "title": "Barcelonne-du-Gers : le chœur d’hommes Vaya con Dios propose un concert de Noël",
       "summary": "L’ensemble vocal se produira le samedi 9 janvier en l’église Notre-Dame-du-Mont-Carmel, pour un rendez-vous entre tradition et chants sacrés",
@@ -81,20 +266,6 @@
       "competition": "general",
       "clubSlug": "stade-montois",
       "tags": []
-    },
-    {
-      "id": "lequipe-rugby-C51DKppckHh9x-",
-      "title": "Franchissements, offloads, discipline... Les podiums des bons élèves de la phase aller du Top 14",
-      "summary": "Que disent les statistiques à mi-Championnat ? Que la Section Paloise sait faire feu de tout bois, que Lyon possède deux redoutables grenades offensives, que la famille Willis est vraiment unique et bien d'autres choses encore.",
-      "source": "L'Équipe Rugby",
-      "url": "https://www.lequipe.fr/Rugby/Article/Franchissements-offloads-discipline-les-podiums-des-bons-eleves-de-la-phase-aller-du-top-14/1753926#at_medium=RSS_feeds",
-      "publishedAt": "2027-01-01T09:25:00.000Z",
-      "category": "presse",
-      "competition": "general",
-      "audioUrl": "https://medias.lequipe.fr/img-photo-jpg/le-clermontois-killian-tixeront-et-le-bordelais-tom-willis-m-blondeau-aoppress-presse-sports-et-a-mounic-l-equipe/1500000002693272/0:0,1500:1000-828-552-75/c87b2.jpg",
-      "tags": [
-        "top14"
-      ]
     },
     {
       "id": "rmc-rugby-mDyD2QioYyfLEW",
@@ -176,7 +347,7 @@
     },
     {
       "id": "sudouest-landes-tCJhyrYqmT56mC",
-      "title": "DIRECT. Tempête Eric : la Gironde et les Landes passent en vigilance rouge, rafale à 140 km/h en Bretagne... Suivez l’évolution de la situation",
+      "title": "DIRECT. Tempête Eric : la Gironde et les Landes passent en vigilance rouge, cinq records mensuels de vent battus... Suivez l’évolution de la situation",
       "summary": "La tempête Eric balaie une grande partie de la France ce vendredi 1er janvier. Qualifiée de “bombe météorologique” par Météo-France, elle arrive par la pointe bretonne, où le vent souffle en rafales de",
       "source": "Sud Ouest Landes",
       "url": "https://www.sudouest.fr/environnement/meteo/intemperies/tempetes/direct-tempete-eric-premieres-rafales-a-plus-de-100km-h-sur-la-pointe-bretonne-64-departements-en-vigilance-orange-bombe-meteorologique-suivez-l-evolution-ce-vendredi-1er-janvier-32076680.php",
@@ -253,18 +424,6 @@
       "tags": [
         "france"
       ]
-    },
-    {
-      "id": "lequipe-rugby-9HVGhoEQEHcfJB",
-      "title": "Clément Fontaine, l'ancien joueur de Nationale qui cherche un club... sur LinkedIn : « Ça ne vous tombe pas dessus tout seul, il faut mettre son ego de côté »",
-      "summary": "Clément Fontaine, 33 ans, ancien deuxième-ligne à l'US Carcassonne et rugbyman professionnel depuis onze ans, cherche un club. Il a notamment recours au réseau professionnel LinkedIn pour trouver.",
-      "source": "L'Équipe Rugby",
-      "url": "https://www.lequipe.fr/Rugby/Actualites/Clement-fontaine-l-ancien-joueur-de-nationale-qui-cherche-un-club-sur-linkedin-ca-ne-vous-tombe-pas-dessus-tout-seul-il-faut-mettre-son-ego-de-cote/1754090#at_medium=RSS_feeds",
-      "publishedAt": "2027-01-01T04:40:00.000Z",
-      "category": "presse",
-      "competition": "general",
-      "audioUrl": "https://medias.lequipe.fr/img-photo-jpg/clement-fontaine-avec-le-maillot-de-carcassonne-dr/1500000002693664/81:54,1438:959-828-552-75/7ba7c.jpg",
-      "tags": []
     },
     {
       "id": "sudouest-landes-ckQWigr7OA1iJ4",
@@ -602,20 +761,6 @@
       "competition": "general",
       "audioUrl": "https://images.rugbyrama.fr/api/v1/images/view/6b3625eb917acdbac402614e/standard/image.jpg?v=10",
       "tags": []
-    },
-    {
-      "id": "sudouest-landes-9_vbhRVprb51Qv",
-      "title": "Bégaar : le club de lecture fonctionne bien",
-      "summary": "Tous les deux mois, une vingtaine de personnes se réunissent à la médiathèque pour échanger autour d’ouvrages choisis, offrant une autre manière d’aborder la lecture",
-      "source": "Sud Ouest Landes",
-      "url": "https://www.sudouest.fr/landes/begaar/begaar-le-club-de-lecture-fonctionne-bien-32032876.php",
-      "publishedAt": "2026-12-31T13:57:57.000Z",
-      "category": "presse-locale",
-      "competition": "general",
-      "clubSlug": "stade-montois",
-      "tags": [
-        "france"
-      ]
     },
     {
       "id": "rugbyrama-tokWf8wevTz1hc",
@@ -1387,18 +1532,6 @@
       ]
     },
     {
-      "id": "ladepeche-rugby-bcT7u9FMNn0fsv",
-      "title": "« Pendant le rugby, il n’y a pas de papa ni de fils, la relation est entraîneur et joueur », à Maubourguet, une histoire de transmission entre père et fils",
-      "summary": "Entre titres d’Occitanie et sacre national, Philippe et Simon Couzier racontent leur fidélité au SOMR, désormais réunis sur le banc et sur le terrain.",
-      "source": "La Dépêche Rugby XV",
-      "url": "https://www.ladepeche.fr/2026/12/30/pendant-le-rugby-il-ny-a-pas-de-papa-ni-de-fils-la-relation-est-entraineur-et-joueur-a-maubourguet-une-histoire-de-transmission-entre-pere-et-fils-13724118.php",
-      "publishedAt": "2026-12-30T07:01:04.000Z",
-      "category": "presse-regionale",
-      "competition": "general",
-      "audioUrl": "https://images.ladepeche.fr/api/v1/images/view/6b33d40fed3061deaa07f3b2/standard/image.jpg?v=1",
-      "tags": []
-    },
-    {
       "id": "sudouest-rugby-yBIpOLB3nxh-HE",
       "title": "« Ce n’était pas du tout prévu » : après sa carrière de rugbyman, Jonathan Laporte s’est lancé dans le monde de l’entreprise",
       "summary": "Après avoir raccroché les crampons, l’ancien rugbyman de Trélissac ou Sarlat a repris un commerce, en avril 2025. Et a attrapé le virus de l’entreprise",
@@ -1594,21 +1727,6 @@
       "competition": "general",
       "audioUrl": "https://medias.lequipe.fr/img-photo-jpg/esteban-capilla-face-a-l-ubb-f-lancelot-l-equipe/1500000002692781/566:347,1849:1202-828-552-75/69ecb.jpg",
       "tags": []
-    },
-    {
-      "id": "ladepeche-rugby-Qxw58k95e03VEf",
-      "title": "Stade Toulousain : Antoine Dupont et Thomas Ramos en vacances, Paul Graou de retour... Le point sur l'effectif de Toulouse avant le match à Bayonne",
-      "summary": "Le Stade Toulousain, après sa victoire bonifiée contre Toulon, se prépare à affronter Bayonne ce samedi 2 janvier au stade Jean-Dauger pour la 14e journée de Top 14. Les Toulousains n'ont pas gagné au Pays basque...",
-      "source": "La Dépêche Rugby XV",
-      "url": "https://www.ladepeche.fr/2026/12/29/stade-toulousain-antoine-dupont-et-thomas-ramos-menages-paul-graou-de-retour-le-point-sur-leffectif-de-toulouse-avant-le-match-a-bayonne-13723860.php",
-      "publishedAt": "2026-12-29T16:48:38.000Z",
-      "category": "presse-regionale",
-      "competition": "general",
-      "audioUrl": "https://images.ladepeche.fr/api/v1/images/view/6b33d0523d13225a550d1eac/standard/image.jpg?v=1",
-      "tags": [
-        "top14",
-        "france"
-      ]
     },
     {
       "id": "rmc-rugby-JAqZt2RPuCOCyf",
@@ -2041,19 +2159,6 @@
       ]
     },
     {
-      "id": "sudouest-rugby-jWrM_HIpHte04X",
-      "title": "« Quand il anime comme ça, on devient tous les meilleurs entraîneurs » : retour attendu, retour réussi pour Matthieu Jalibert avec l’UBB",
-      "summary": "Pour son retour en Top 14 après près de trois mois d’absence, l’ouvreur girondin (28 ans) a retrouvé toute son influence dans la victoire bonifiée de l’UBB à Castres (17-45)",
-      "source": "Sud Ouest Rugby",
-      "url": "https://www.sudouest.fr/sport/rugby/bordeaux-begles/quand-matthieu-anime-comme-ca-on-devient-tous-les-meilleurs-entraineurs-retour-attendu-retour-reussi-pour-matthieu-jalibert-avec-l-ubb-32048319.php",
-      "publishedAt": "2026-12-28T13:46:00.000Z",
-      "category": "presse-regionale",
-      "competition": "general",
-      "tags": [
-        "top14"
-      ]
-    },
-    {
       "id": "rugbyrama-ubXh_A0UgOyqfu",
       "title": "Top 14 - \"Notre niveau de jeu aujourd'hui était moyen\" : une Section paloise en demi-teinte mais bien implantée",
       "summary": "Pau a fini l'année 2026 par une victoire plus laborieuse qu'on ne l'aurait imaginé. Mais Sébastien Piqueronies préférait relativiser, la période des fêtes se prête à ça.",
@@ -2185,19 +2290,6 @@
       ]
     },
     {
-      "id": "sudouest-rugby-aWC5o1cMRUZmV3",
-      "title": "« Au moins, il y a de l’engagement » : au Stade Rochelais, les motifs d’espoirs sont minces avant de recevoir Pau, mais ils existent",
-      "summary": "Deux défaites consécutives face aux derniers du Top 14 ne sont pas encourageantes avant la réception de la Section, ce samedi (14 h 30). La Rochelle peut malgré tout construire sur le mieux entrevu à Vannes",
-      "source": "Sud Ouest Rugby",
-      "url": "https://www.sudouest.fr/sport/rugby/stade-rochelais/au-moins-il-y-a-de-l-engagement-au-stade-rochelais-les-motifs-d-espoirs-sont-minces-avant-de-recevoir-pau-mais-ils-existent-32047035.php",
-      "publishedAt": "2026-12-28T11:33:12.000Z",
-      "category": "presse-regionale",
-      "competition": "general",
-      "tags": [
-        "top14"
-      ]
-    },
-    {
       "id": "rugbyrama-EPszX0XGyV0cFz",
       "title": "Top 14 - \"Ces dernières semaines, nous avons tous mis nos ego de côté\" : des Parisiens enfin d'attaque ?",
       "summary": "Vainqueurs sur le fil d’un derby à neuf essais (37-39), les Parisiens ont relancé la course à la qualification. À quatre points du sixième, ils auront l’occasion de se rapprocher encore du peloton de tête dès le week...",
@@ -2279,20 +2371,6 @@
       "category": "presse",
       "competition": "general",
       "audioUrl": "https://images.rugbyrama.fr/api/v1/images/view/6b323ad82542285f25058895/standard/image.jpg?v=5",
-      "tags": [
-        "top14"
-      ]
-    },
-    {
-      "id": "rugbyrama-fJtIkF4leU-8rx",
-      "title": "Top 14 - Après un chassé-croisé dingue, le Stade français s'impose et gâche la dernière du Racing 92 à la Plénitude Arena !",
-      "summary": "Le Stade français gâche la fête ! Pour la dernière du Racing à la Plenitude Arena, le Stade français s’adjuge le derby au terme d’une rencontre folle (37-39), avec pas moins de quatorze changements de leader. Les...",
-      "source": "Rugbyrama",
-      "url": "https://www.rugbyrama.fr/2026/12/27/top-14-apres-un-chasse-croise-dingue-le-stade-francais-simpose-et-gache-la-derniere-du-racing-92-a-la-plenitude-arena-13721866.php",
-      "publishedAt": "2026-12-28T10:32:24.000Z",
-      "category": "presse",
-      "competition": "general",
-      "audioUrl": "https://images.rugbyrama.fr/api/v1/images/view/6b31602277a4bcc43c05ab1e/standard/image.jpg?v=9",
       "tags": [
         "top14"
       ]
@@ -2586,20 +2664,6 @@
       ]
     },
     {
-      "id": "rugbyrama--nzb15sK2-PGN6",
-      "title": "Top 14 - Toulouse - Toulon : Revivez la victoire bonifiée du Stade toulousain face au RC Toulon !",
-      "summary": "Bienvenue sur Rugbyrama pour revivre le direct commenté de la rencontre qui opposait Toulouse à Toulon pour le compte de la 13e journée de Top 14.",
-      "source": "Rugbyrama",
-      "url": "https://www.rugbyrama.fr/2026/12/27/direct-top-14-toulouse-toulon-les-toulousains-veulent-finir-2026-dans-le-top-2-suivez-la-rencontre-de-la-13e-journee-de-top-14-13720813.php",
-      "publishedAt": "2026-12-27T21:50:36.000Z",
-      "category": "presse",
-      "competition": "general",
-      "audioUrl": "https://images.rugbyrama.fr/api/v1/images/view/6b317cfe85ac87cf9f0ebb93/standard/image.jpg?v=9",
-      "tags": [
-        "top14"
-      ]
-    },
-    {
       "id": "rmc-rugby-rS-xoe6vo5MdiB",
       "title": "Toulouse-Toulon: impitoyable, le Stade Toulousain remporte le choc et recolle à Pau",
       "summary": "Dans ce choc de la 13e journée du Top 14, Toulouse a fini par prendre le meilleur sur son rival historique après une première mi-temps très disputée. Le Stade recolle à Pau en tête du championnat grâce à ce succès bonifié. Toulon est 6e.",
@@ -2636,32 +2700,6 @@
       "competition": "general",
       "audioUrl": "https://medias.lequipe.fr/img-photo-jpg/l-ouvreur-du-stade-francais-ihaia-west-dimanche-face-au-racing-j-b-autissier-l-equipe/1500000002691958/259:238,1747:1230-828-552-75/23f68.jpg",
       "tags": []
-    },
-    {
-      "id": "sudouest-rugby-9X49AtZqUaKp3M",
-      "title": "Top 14 : malgré le spectacle, la fête du Racing à l’Arena gâchée par le Stade Français",
-      "summary": "Dans une rencontre spectaculaire, le Stade Français a empêché le Racing (37-39) de soigner ses adieux à la Plénitude Arena",
-      "source": "Sud Ouest Rugby",
-      "url": "https://www.sudouest.fr/sport/rugby/top14/top-14-du-spectacle-mais-une-fete-gachee-par-le-stade-francais-a-l-arena-32044426.php",
-      "publishedAt": "2026-12-27T20:43:20.000Z",
-      "category": "presse-regionale",
-      "competition": "general",
-      "tags": [
-        "top14"
-      ]
-    },
-    {
-      "id": "sudouest-rugby-v6WrzwLeMEPGFK",
-      "title": "Top 14. Union Bordeaux-Bègles (UBB) : « En janvier, il ne va pas falloir se louper », Marko Gazzotti reste concentré malgré la victoire à Castres",
-      "summary": "Le troisième ligne international encore très précieux lors de la victoire bonifiée des siens dans le Tarn (17-45), ce dimanche, se satisfaisait de la réponse collective mais sait ce qui attend l’UBB début",
-      "source": "Sud Ouest Rugby",
-      "url": "https://www.sudouest.fr/sport/rugby/bordeaux-begles/top-14-union-bordeaux-begles-ubb-en-janvier-il-ne-va-pas-falloir-se-louper-marko-gazzotti-reste-concentre-malgre-la-victoire-a-castres-32044122.php",
-      "publishedAt": "2026-12-27T20:13:05.000Z",
-      "category": "presse-regionale",
-      "competition": "general",
-      "tags": [
-        "top14"
-      ]
     },
     {
       "id": "lequipe-rugby-bALPTKobApc6GM",
@@ -2727,34 +2765,6 @@
       "category": "presse",
       "competition": "general",
       "audioUrl": "https://images.rugbyrama.fr/api/v1/images/view/6b315aee95477e26e009c0fd/standard/image.jpg?v=1",
-      "tags": [
-        "top14"
-      ]
-    },
-    {
-      "id": "rugbyrama-K8Qo3Buychlgvh",
-      "title": "Top 14 - \"On a le droit de se tromper une fois, l'essentiel est de se relever\" : après la débâcle contre Pau, l'UBB a répondu en cador en récitant son rugby à Castres",
-      "summary": "Giflés par Pau la semaine dernière, les Bordelo-Béglais ont humilié le CO à Pierre-Fabre. Une réponse de prétendant au Brennus.",
-      "source": "Rugbyrama",
-      "url": "https://www.rugbyrama.fr/2026/12/27/top-14-on-a-le-droit-de-se-tromper-une-fois-lessentiel-est-de-se-relever-apres-la-debacle-contre-pau-lubb-a-repondu-en-cador-en-recitant-son-rugby-a-13721868.php",
-      "publishedAt": "2026-12-27T19:23:31.000Z",
-      "category": "presse",
-      "competition": "general",
-      "audioUrl": "https://images.rugbyrama.fr/api/v1/images/view/6b316528ca4a487b890316f0/standard/image.jpg?v=2",
-      "tags": [
-        "top14"
-      ]
-    },
-    {
-      "id": "rugbyrama-0QjUvSPkCU34gZ",
-      "title": "Top 14 - Les notes de Racing 92 - Stade français : Giacomo Nicotera et Fabrice Metz assurent, Gerónimo Prisciantelli déçoit",
-      "summary": "À Nanterre, Giacomo Nicotera a une nouvelle fois prouvé qu'il était un des meilleurs talonneurs du Top 14 lors du succès du Stade français sur la pelouse du Racing 92... Chez les Ciel et Blanc, Gerónimo Prisciantelli...",
-      "source": "Rugbyrama",
-      "url": "https://www.rugbyrama.fr/2026/12/27/top-14-les-notes-de-racing-92-stade-francais-giacomo-nicotera-et-fabrice-metz-assurent-geronimo-prisciantelli-decoit-13721736.php",
-      "publishedAt": "2026-12-27T19:19:03.000Z",
-      "category": "presse",
-      "competition": "general",
-      "audioUrl": "https://images.rugbyrama.fr/api/v1/images/view/6b3160ebebfb53540d0e0f3a/standard/image.jpg?v=2",
       "tags": [
         "top14"
       ]
@@ -2941,20 +2951,6 @@
       "category": "presse",
       "competition": "general",
       "audioUrl": "https://medias.lequipe.fr/img-photo-jpg/christophe-laussucq-le-19-decembre-a-la-rochelle-ou-castres-s-est-impose-25-12-quittant-ainsi-la-derniere-place-du-classement-de-top-14-l-cousin-icon-sport/1500000002691724/0:688,2000:2021-828-552-75/30d44.jpg",
-      "tags": [
-        "top14"
-      ]
-    },
-    {
-      "id": "lequipe-rugby-fT-SNx4k9LjcoC",
-      "title": "À quelle heure et sur quelle chaîne voir Stade Toulousain - Toulon en Top 14 ?",
-      "summary": "Pour le compte de la treizième journée de Top 14, le Stade Toulousain reçoit le RC Toulon dimanche. Retrouvez ici toutes les informations concernant la rencontre.",
-      "source": "L'Équipe Rugby",
-      "url": "https://www.lequipe.fr/Rugby/Actualites/A-quelle-heure-et-sur-quelle-chaine-voir-stade-toulousain-toulon-en-top-14/1752867#at_medium=RSS_feeds",
-      "publishedAt": "2026-12-27T07:20:00.000Z",
-      "category": "presse",
-      "competition": "general",
-      "audioUrl": "https://medias.lequipe.fr/img-photo-jpg/peato-mauvaka-et-toulouse-s-etaient-largement-imposes-51-27-lors-de-leur-dernier-match-contre-toulon-le-9-mai-a-mounic-l-equipe/1500000002690588/0:0,1999:1332-828-552-75/7fd14.jpg",
       "tags": [
         "top14"
       ]
