@@ -1,6 +1,14 @@
 {
-  "updatedAt": "2027-01-01T11:49:43.285Z",
+  "updatedAt": "2027-01-01T12:34:59.214Z",
   "items": [
+    {
+      "id": "breaking-rugbyrama-xIekYDx2uC7aZQ",
+      "title": "Top 14 - \"Certains jeunes ont pris des claques, cela fait du bien à tout le monde !\" affirme Baptiste Jauneau avant Clermont - Vannes",
+      "summary": "Baptiste Jauneau et les Clermontois veulent démarrer l'année en trombe face à Vannes (samedi, 16h35). Le capitaine des Jaunards n'a pas manqué de souligner l'excellent travail de ses plus jeunes partenaires, qui ont...",
+      "source": "Rugbyrama",
+      "url": "https://www.rugbyrama.fr/2027/01/01/top-14-certains-jeunes-ont-pris-des-claques-cela-fait-du-bien-a-tout-le-monde-affirme-baptiste-jauneau-avant-clermont-vannes-13727229.php",
+      "publishedAt": "2027-01-01T12:31:02.000Z"
+    },
     {
       "id": "breaking-rugbyrama--UNlfB_pbl1w2s",
       "title": "Top 14 - Toulouse trébuche, La Rochelle s'embourbe... Nos pronostics pour la quatorzième journée de championnat",
@@ -152,14 +160,6 @@
       "source": "La Dépêche Rugby XV",
       "url": "https://www.ladepeche.fr/2026/12/31/stade-toulousain-mais-ugo-ils-vont-etre-fumes-lanecdote-dugo-mola-sur-deux-joueurs-et-deux-membres-de-son-staff-jouant-2-h-30-au-badminton-a-la-veille-13726162.php",
       "publishedAt": "2026-12-31T09:47:07.000Z"
-    },
-    {
-      "id": "breaking-ladepeche-jlaEFgXJR8p8Ph",
-      "title": "\"On ne s’entraîne plus, on fait passer la fête avant le sport\" : du terrain de rugby aux cours de prison, le combat discret de cette figure emblématique du Lot",
-      "summary": "Série : Ces bénévoles hors pair. Jean-Claude Tardieu (67 ans), à la tête du comité départemental de rugby du Lot depuis plus de vingt ans, s'engage depuis mars 2022 dans la réinsertion des jeunes sortant de prison. À...",
-      "source": "La Dépêche Rugby XV",
-      "url": "https://www.ladepeche.fr/2026/12/31/on-ne-sentraine-plus-on-fait-passer-la-fete-avant-le-sport-du-terrain-de-rugby-aux-cours-de-prison-le-combat-discret-de-cette-figure-emblematique-du-13724955.php",
-      "publishedAt": "2026-12-31T05:06:02.000Z"
     }
   ]
 }
