@@ -1,6 +1,98 @@
 {
-  "updatedAt": "2027-01-01T04:49:16.536Z",
+  "updatedAt": "2027-01-01T06:52:00.309Z",
   "articles": [
+    {
+      "id": "sudouest-landes-tCJhyrYqmT56mC",
+      "title": "DIRECT. Tempête Eric : premières rafales à plus de 110km/h sur la pointe bretonne, 64 départements en vigilance orange, “bombe météorologique”... Suivez l’évolution ce vendredi 1er janvier",
+      "summary": "La tempête Eric balaie une grande partie de la France ce vendredi 1er janvier. Qualifiée de “bombe météorologique” par Météo-France, elle arrive par la pointe bretonne, où le vent souffle en rafales de",
+      "source": "Sud Ouest Landes",
+      "url": "https://www.sudouest.fr/environnement/meteo/intemperies/tempetes/direct-tempete-eric-premieres-rafales-a-plus-de-100km-h-sur-la-pointe-bretonne-64-departements-en-vigilance-orange-bombe-meteorologique-suivez-l-evolution-ce-vendredi-1er-janvier-32076680.php",
+      "publishedAt": "2027-01-01T06:24:39.000Z",
+      "category": "presse-locale",
+      "competition": "general",
+      "clubSlug": "stade-montois",
+      "tags": []
+    },
+    {
+      "id": "sudouest-rugby-Zxsu53-4QmP7eM",
+      "title": "ENTRETIEN. « Je suis très fier d’être un Gersois qui habite à La Rochelle » : Grégory Alldritt vit sa 10e saison au Stade Rochelais et raconte le lien qui l’unit à sa ville d’adoption",
+      "summary": "Quand Grégory Alldritt rallie le Stade Rochelais, en 2017, personne ne devine qu’il deviendra son capitaine emblématique. Le 3e ligne centre de 29 ans a rembobiné pour « Sud Ouest » le fil qu’il a tissé",
+      "source": "Sud Ouest Rugby",
+      "url": "https://www.sudouest.fr/sport/rugby/stade-rochelais/entretien-je-suis-tres-fier-d-etre-un-gersois-qui-habite-a-la-rochelle-gregory-alldritt-vit-sa-10e-saison-au-stade-rochelais-et-raconte-le-lien-qui-l-unit-a-sa-ville-d-adoption-32047992.php",
+      "publishedAt": "2027-01-01T06:00:00.000Z",
+      "category": "presse-regionale",
+      "competition": "general",
+      "tags": []
+    },
+    {
+      "id": "ladepeche-rugby-j77qMauVvpbrVs",
+      "title": "Stade Toulousain : \"Si j'avais la recette, on l'aurait déjà appliquée\" Pourquoi les \"rouge et noir\" ne se sont plus imposés à Bayonne depuis 2020",
+      "summary": "Le Stade Toulousain démarrera l'année 2027 par un déplacement du côté de Jean-Dauger pour y défier l'Aviron Bayonnais, ce samedi 2 janvier à l'occasion de la 14e journée du Top 14 (21 heures). Une rencontre qui n'a...",
+      "source": "La Dépêche Rugby XV",
+      "url": "https://www.ladepeche.fr/2027/01/01/stade-toulousain-si-javais-la-recette-on-laurait-deja-appliquee-pourquoi-les-rouge-et-noir-ne-se-sont-plus-imposes-a-bayonne-depuis-2020-13726466.php",
+      "publishedAt": "2027-01-01T05:31:05.000Z",
+      "category": "presse-regionale",
+      "competition": "general",
+      "audioUrl": "https://images.ladepeche.fr/api/v1/images/view/6b3673d8ec3db1c4f102c862/standard/image.jpg?v=1",
+      "tags": [
+        "top14"
+      ]
+    },
+    {
+      "id": "rugbyrama-dbOrUtfUSkCnLv",
+      "title": "Top 14 - Le point sur les effectifs avant la 14e journée de championnat : une infirmerie bien remplie à La Rochelle, des retours de poids pour Toulouse",
+      "summary": "Retour, absences de marque et joueurs incertains : le point sur les effectifs avant la 14e journée.",
+      "source": "Rugbyrama",
+      "url": "https://www.rugbyrama.fr/2027/01/01/top-14-le-point-sur-les-effectifs-avant-la-14e-journee-de-championnat-une-infirmerie-bien-remplie-a-la-rochelle-des-retours-de-poids-pour-toulouse-13726423.php",
+      "publishedAt": "2027-01-01T05:01:05.000Z",
+      "category": "presse",
+      "competition": "general",
+      "audioUrl": "https://images.rugbyrama.fr/api/v1/images/view/6b366cfe3e6a5a428306630f/standard/image.jpg?v=4",
+      "tags": [
+        "top14",
+        "infirmerie-discipline"
+      ]
+    },
+    {
+      "id": "rugbyrama-nx7ELSg-Mr_YWy",
+      "title": "Top 14 - \"Il rebondissait sur tous les mecs\" : de son arrivée en France compliquée à son explosion à Vannes, Ioane Iashagashvili toutes voiles dehors",
+      "summary": "Alors qu’il découvre le Top 14 avec Vannes, Ioane Iashagashvili ne cesse d'impressionner à chacune de ses apparitions. Le garçon qui a failli tout arrêter après une première expérience ratée n’a depuis jamais cessé de...",
+      "source": "Rugbyrama",
+      "url": "https://www.rugbyrama.fr/2027/01/01/top-14-il-rebondissait-sur-tous-les-mecs-de-son-arrivee-en-france-compliquee-a-son-explosion-a-vannes-ioane-iashagashvili-toutes-voiles-dehors-13714745.php",
+      "publishedAt": "2027-01-01T05:01:02.000Z",
+      "category": "presse",
+      "competition": "general",
+      "audioUrl": "https://images.rugbyrama.fr/api/v1/images/view/6b361df8ac25989acf02fd4e/standard/image.jpg?v=5",
+      "tags": [
+        "top14"
+      ]
+    },
+    {
+      "id": "sudouest-landes-vKYRmcZwXQO0Nu",
+      "title": "« C’est indispensable quand on n’a pas envie de finir aux urgences pour une gastro » : dans les Landes, un centre médical pour des soins sans rendez-vous",
+      "summary": "Le centre médical de soins immédiats sans rendez-vous est une initiative citoyenne portée notamment par un médecin retraité militaire, pour compléter l’offre d’accès aux soins dans les Landes. Un succès",
+      "source": "Sud Ouest Landes",
+      "url": "https://www.sudouest.fr/sante/c-est-indispensable-quand-on-n-a-pas-envie-de-finir-aux-urgences-pour-une-gastro-dans-les-landes-un-centre-medical-pour-des-soins-sans-rendez-vous-32016521.php",
+      "publishedAt": "2027-01-01T05:00:00.000Z",
+      "category": "presse-locale",
+      "competition": "general",
+      "clubSlug": "stade-montois",
+      "tags": [
+        "france"
+      ]
+    },
+    {
+      "id": "lequipe-rugby-9HVGhoEQEHcfJB",
+      "title": "Clément Fontaine, l'ancien joueur de Nationale qui cherche un club... sur LinkedIn : « Ça ne vous tombe pas dessus tout seul, il faut mettre son ego de côté »",
+      "summary": "Clément Fontaine, 33 ans, ancien deuxième-ligne à l'US Carcassonne et rugbyman professionnel depuis onze ans, cherche un club. Il a notamment recours au réseau professionnel LinkedIn pour trouver.",
+      "source": "L'Équipe Rugby",
+      "url": "https://www.lequipe.fr/Rugby/Actualites/Clement-fontaine-l-ancien-joueur-de-nationale-qui-cherche-un-club-sur-linkedin-ca-ne-vous-tombe-pas-dessus-tout-seul-il-faut-mettre-son-ego-de-cote/1754090#at_medium=RSS_feeds",
+      "publishedAt": "2027-01-01T04:40:00.000Z",
+      "category": "presse",
+      "competition": "general",
+      "audioUrl": "https://medias.lequipe.fr/img-photo-jpg/clement-fontaine-avec-le-maillot-de-carcassonne-dr/1500000002693664/81:54,1438:959-828-552-75/7ba7c.jpg",
+      "tags": []
+    },
     {
       "id": "sudouest-landes-ckQWigr7OA1iJ4",
       "title": "Météo du 1er janvier 2027 à Mont-de-Marsan : bruine puis pluie modérée, rafales jusqu’à 68,7 km/h",
@@ -656,18 +748,6 @@
       ]
     },
     {
-      "id": "sudouest-landes-jY50wINS2lFUoP",
-      "title": "Biscarrosse : l’Association philatélique du Pays de Born continue de partager sa passion",
-      "summary": "L’Association philatélique du Pays de Born (APPB) a tenu son assemblée générale. L’occasion d’évoquer l’agenda 2027",
-      "source": "Sud Ouest Landes",
-      "url": "https://www.sudouest.fr/landes/biscarrosse/biscarrosse-l-association-philatelique-du-pays-de-born-continue-de-partager-sa-passion-32062903.php",
-      "publishedAt": "2026-12-31T09:11:49.000Z",
-      "category": "presse-locale",
-      "competition": "general",
-      "clubSlug": "stade-montois",
-      "tags": []
-    },
-    {
       "id": "rugbyrama-g1xkwUjqW06Q-F",
       "title": "Top 14 - Près de cinq essais par match, entames canon... comment Pau est devenue la plus fine gâchette du Top 14 ?",
       "summary": "Avec 46 points obtenus lors de la phase aller, la Section paloise a remporté le titre honorifique de champion d’automne grâce notamment à son efficacité redoutable pour concrétiser ses temps forts.",
@@ -694,18 +774,6 @@
       "tags": [
         "top14"
       ]
-    },
-    {
-      "id": "sudouest-landes-aM5TlyUBYWSN5b",
-      "title": "Habas : la parade de Noël est venue illuminer le quartier de Belote",
-      "summary": "Un grand nombre d’habitants se sont réunis pour un défilé féerique et intergénérationnel, avant la distribution des colis de Noël à des aînés",
-      "source": "Sud Ouest Landes",
-      "url": "https://www.sudouest.fr/landes/habas/habas-la-parade-de-noel-est-venue-illuminer-le-quartier-de-belote-32039830.php",
-      "publishedAt": "2026-12-31T08:46:29.000Z",
-      "category": "presse-locale",
-      "competition": "general",
-      "clubSlug": "stade-montois",
-      "tags": []
     },
     {
       "id": "rugbyrama-W3zMpHMx12vCUy",
@@ -889,21 +957,6 @@
       "audioUrl": "https://images.ladepeche.fr/api/v1/images/view/6b35474f960ff8c09a0bf020/standard/image.jpg?v=1",
       "tags": [
         "top14"
-      ]
-    },
-    {
-      "id": "ladepeche-rugby-NHV8claJV_TMaI",
-      "title": "DÉCRYPTAGE. Essais inscrits, indiscipline, meilleurs marqueurs... Les 10 statistiques de l'US Montauban à la moitié de saison de Pro D2",
-      "summary": "À mi-chemin de la saison de Pro D2, l'US Montauban a déjà affiché certaines tendances. Entre chiffres marquants et performances individuelles, retour sur les dix statistiques qui racontent le début de parcours des...",
-      "source": "La Dépêche Rugby XV",
-      "url": "https://www.ladepeche.fr/2026/12/30/decryptage-essais-inscrits-indiscipline-meilleurs-marqueurs-les-10-statistiques-de-lus-montauban-a-la-moitie-de-saison-de-pro-d2-13725502.php",
-      "publishedAt": "2026-12-30T18:01:09.000Z",
-      "category": "presse-regionale",
-      "competition": "general",
-      "audioUrl": "https://images.ladepeche.fr/api/v1/images/view/6b35308aa9fe459c3403153a/standard/image.jpg?v=1",
-      "tags": [
-        "prod2",
-        "france"
       ]
     },
     {
@@ -2524,17 +2577,6 @@
       ]
     },
     {
-      "id": "sudouest-rugby-f13uqjBYA9zXPL",
-      "title": "« Tous les petits choix qui ne tournent pas en notre faveur nous coupent les pattes » : les Rochelais ont payé cher leur essai refusé à la 56e minute",
-      "summary": "Un écran sifflé contre Jack Nowell a privé La Rochelle d’une avance de 12 points, ce dimanche, avant l’heure de jeu. De quoi nourrir l’amertume des Jaune et Noir",
-      "source": "Sud Ouest Rugby",
-      "url": "https://www.sudouest.fr/sport/rugby/stade-rochelais/tous-les-petits-choix-qui-ne-tournent-pas-en-notre-faveur-nous-coupent-les-pattes-les-rochelais-ont-paye-cher-leur-essai-refuse-a-la-56e-minute-32044045.php",
-      "publishedAt": "2026-12-27T20:03:23.000Z",
-      "category": "presse-regionale",
-      "competition": "general",
-      "tags": []
-    },
-    {
       "id": "lequipe-rugby-bALPTKobApc6GM",
       "title": "De retour avec l'UBB, Matthieu Jalibert a déjà montré pourquoi Bordeaux avait tant besoin de lui",
       "summary": "Pour son premier match de Top 14 depuis trois mois, l'ouvreur bordelais, Matthieu Jalibert, a guidé dimanche l'UBB vers un bonus offensif précieux face à Castres (17-45).",
@@ -2683,20 +2725,6 @@
       ]
     },
     {
-      "id": "rugbyrama-yqjKbGn8ZcQWAG",
-      "title": "Top 14 - Les notes de Castres - Bordeaux-Bègles : Salesi Rayasi et Pierre Bochaton royaux, Mathieu Babillot pas dans le coup",
-      "summary": "Ce dimanche après-midi, l'UBB s'est largement imposée sur la pelouse de Castres (17-45). Salesi Rayasi et Pierre Bochaton ont été excellents chez les Girondins. En face, à l'image de plusieurs cadres, Mathieu Babillot...",
-      "source": "Rugbyrama",
-      "url": "https://www.rugbyrama.fr/2026/12/27/top-14-les-notes-de-castres-bordeaux-begles-salesi-rayasi-et-pierre-bochaton-royaux-mathieu-babillot-pas-dans-le-coup-13721602.php",
-      "publishedAt": "2026-12-27T18:24:56.000Z",
-      "category": "presse",
-      "competition": "general",
-      "audioUrl": "https://images.rugbyrama.fr/api/v1/images/view/6b314057537d952cad04f041/standard/image.jpg?v=5",
-      "tags": [
-        "top14"
-      ]
-    },
-    {
       "id": "lequipe-rugby-qKKMn0JTCeRcME",
       "title": "« Le plus important, c'est qu'il joue les matches couperets » : les supporters abonnés au Stade Toulousain ne voient Antoine Dupont que par intermittence, mais ils s'en accommodent",
       "summary": "Titulaire au Stadium ce dimanche (21h05) face à Toulon, Antoine Dupont, le prodige du Stade Toulousain, n'a pourtant disputé que 42 % des matches de son club en Top 14 depuis son arrivée sur les bords de la Garonne, en 2017. Une intermittence que les supporters rouge et noir accueillent avec un certain fatalisme.",
@@ -2734,20 +2762,6 @@
       "category": "presse",
       "competition": "general",
       "audioUrl": "https://images.rugbyrama.fr/api/v1/images/view/6b31455ce42fc64bb802bb40/standard/image.jpg?v=1",
-      "tags": [
-        "top14"
-      ]
-    },
-    {
-      "id": "rugbyrama-SDKV1k_b9yJSzK",
-      "title": "Top 14 - Les notes de Montpellier - Bayonne : Tom Banks en détonateur, Lenni Nouchi impactant, Giovanni Habel-Küffner décevant",
-      "summary": "Pour venir à bout de l'Aviron bayonnais (27-13), le MHR a pu compter sur les qualités de son arrière, Tom Banks, ou celles de son numéro neuf Alexis Bernadet. En revanche, à Bayonne, le futur héraultais Giovanni Habel...",
-      "source": "Rugbyrama",
-      "url": "https://www.rugbyrama.fr/2026/12/27/top-14-les-notes-de-montpellier-bayonne-tom-banks-en-detonateur-lenni-nouchi-impactant-giovanni-habel-kuffner-decevant-13720933.php",
-      "publishedAt": "2026-12-27T17:40:35.000Z",
-      "category": "presse",
-      "competition": "general",
-      "audioUrl": "https://images.rugbyrama.fr/api/v1/images/view/6b31457b08e40aa9df0493c6/standard/image.jpg?v=1",
       "tags": [
         "top14"
       ]
@@ -2938,20 +2952,6 @@
       "category": "presse",
       "competition": "general",
       "audioUrl": "https://www.franceinfo.fr/pictures/p1PHe8uKl_pQIBU4ZT-mV6NQfNo/0x369:3543x2362/432x243/filters:format(jpg)/2026/12/26/6b3006d7ed148159266142.jpg",
-      "tags": [
-        "top14"
-      ]
-    },
-    {
-      "id": "lequipe-rugby-jygVtQTpQfRLEy",
-      "title": "Un long dimanche de batailles et de spectacle : entre Noël et le jour de l'An, pas de trêve pour le Top 14",
-      "summary": "Avec sept matches ce dimanche, le Top 14 va boucler une première partie de saison déjà haletante.",
-      "source": "L'Équipe Rugby",
-      "url": "https://www.lequipe.fr/Rugby/Actualites/Un-long-dimanche-de-batailles-et-de-spectacle-entre-noel-et-le-jour-de-l-an-pas-de-treve-pour-le-top-14/1753297#at_medium=RSS_feeds",
-      "publishedAt": "2026-12-27T05:30:00.000Z",
-      "category": "presse",
-      "competition": "general",
-      "audioUrl": "https://medias.lequipe.fr/img-photo-png/-/1500000000833469/0-828-552-75/0cb67.png",
       "tags": [
         "top14"
       ]
