@@ -1,6 +1,16 @@
 {
-  "updatedAt": "2027-01-01T16:37:25.951Z",
+  "updatedAt": "2027-01-01T18:28:12.326Z",
   "videos": [
+    {
+      "videoId": "NC3_c0TB-wQ",
+      "title": "\"Le ton, le rythme et l'énergie sont propices à la réussite\"",
+      "channelTitle": "Rugby Confidential",
+      "publishedAt": "2027-01-01T17:00:14.000Z",
+      "thumbnailUrl": "https://i.ytimg.com/vi/NC3_c0TB-wQ/hqdefault.jpg",
+      "watchUrl": "https://www.youtube.com/watch?v=NC3_c0TB-wQ",
+      "category": "podcast-video",
+      "tag": "podcast"
+    },
     {
       "videoId": "8SdkgRb9fxY",
       "title": "A. Dupont, LBB... des joueurs qui révolutionnent le rugby ?",
@@ -400,16 +410,6 @@
       "watchUrl": "https://www.youtube.com/watch?v=s8sHEEw8ZXA",
       "category": "france",
       "tag": "france"
-    },
-    {
-      "videoId": "ZINOR6_QRm4",
-      "title": "Un \"parking\" l'ancien terrain de Jean-Bouin ? 😂",
-      "channelTitle": "Rugby Confidential",
-      "publishedAt": "2026-12-21T17:00:22.000Z",
-      "thumbnailUrl": "https://i.ytimg.com/vi/ZINOR6_QRm4/hqdefault.jpg",
-      "watchUrl": "https://www.youtube.com/watch?v=ZINOR6_QRm4",
-      "category": "podcast-video",
-      "tag": "podcast"
     },
     {
       "videoId": "HnO-Wn2Jf5Q",

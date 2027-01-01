@@ -1,6 +1,272 @@
 {
-  "updatedAt": "2027-01-01T16:37:25.951Z",
+  "updatedAt": "2027-01-01T18:28:12.326Z",
   "articles": [
+    {
+      "id": "rugbyrama-KiyNuuqWIzbuHo",
+      "title": "Top 14 - Les compositions d'UBB - Perpignan : Matthieu Jalibert capitaine, Posolo Tuilagi remplaçant",
+      "summary": "Matthieu Jalibert sera le capitaine de l'UBB ce samedi face à Perpignan. Les Catalans vont, eux, s'appuyer en fin de match sur Posolo Tuilagi, remplaçant.",
+      "source": "Rugbyrama",
+      "url": "https://www.rugbyrama.fr/2027/01/01/top-14-les-compositions-dubb-perpignan-matthieu-jalibert-capitaine-posolo-tuilagi-remplacant-13726422.php",
+      "publishedAt": "2027-01-01T18:20:58.000Z",
+      "category": "presse",
+      "competition": "general",
+      "audioUrl": "https://images.rugbyrama.fr/api/v1/images/view/6b365acaf198bd9a7e0b2243/standard/image.jpg?v=5",
+      "tags": [
+        "top14"
+      ]
+    },
+    {
+      "id": "sudouest-rugby-GOWeAzd5PqJBHp",
+      "title": "« Si tu as ça dans ton tiroir, montre-le plus ! » : dans un Stade Rochelais privé d’Antoine Hastoy et de stabilité à l’ouverture, c’est à Ben Healy de fixer la voie à suivre",
+      "summary": "Après des débuts complexes, l’international écossais (10 sélections) est monté en puissance à Vannes. Un point important, en l’absence de l’ancien Palois Hastoy, face au leader béarnais, ce samedi (14 h 30)",
+      "source": "Sud Ouest Rugby",
+      "url": "https://www.sudouest.fr/sport/rugby/stade-rochelais/si-tu-as-ca-dans-ton-tiroir-montre-le-plus-dans-un-stade-rochelais-prive-d-antoine-hastoy-et-de-stabilite-a-l-ouverture-c-est-a-ben-healy-de-fixer-la-voie-a-suivre-32081297.php",
+      "publishedAt": "2027-01-01T18:16:00.000Z",
+      "category": "presse-regionale",
+      "competition": "general",
+      "tags": []
+    },
+    {
+      "id": "sudouest-rugby-dxWl0oyt3dYHwN",
+      "title": "TOP 14. Découvrez la compo paloise face à La Rochelle",
+      "summary": "Pas mal de joueurs seront reconduits ce samedi par rapport à l’équipe qui a battu Clermont la semaine passée",
+      "source": "Sud Ouest Rugby",
+      "url": "https://www.sudouest.fr/sport/rugby/section-paloise/top-14-decouvrez-la-compo-paloise-face-a-la-rochelle-32082151.php",
+      "publishedAt": "2027-01-01T17:56:47.000Z",
+      "category": "presse-regionale",
+      "competition": "general",
+      "tags": [
+        "top14"
+      ]
+    },
+    {
+      "id": "lequipe-rugby-EpKB-G68k5zLET",
+      "title": "Castres, Vannes, Perpignan et le Racing 92 : les quatre retardataires du Top 14 dans une course au maintien très incertaine",
+      "summary": "À l'arrière du classement, Castres, Vannes, Perpignan et le Racing 92 ont le même objectif : terminer au pire douzième pour s'assurer du maintien sans passer par un barrage. Tous les quatre attaquent la phase retour par un déplacement.",
+      "source": "L'Équipe Rugby",
+      "url": "https://www.lequipe.fr/Rugby/Article/Castres-vannes-perpignan-et-le-racing-92-les-quatre-retardataires-du-top-14-dans-une-course-au-maintien-tres-incertaine/1754169#at_medium=RSS_feeds",
+      "publishedAt": "2027-01-01T17:55:00.000Z",
+      "category": "presse",
+      "competition": "general",
+      "audioUrl": "https://medias.lequipe.fr/img-photo-jpg/louis-le-brun-sione-kalamafoni-lucas-velarte-et-maxime-baudonne-a-dimou-icon-sport-v-joly-presse-sports-a-mounic-et-f-faugere-l-equipe/1500000002693890/0:0,1500:1000-828-552-75/07e20.jpg",
+      "tags": [
+        "top14"
+      ]
+    },
+    {
+      "id": "lequipe-rugby-Dyk546PRNkFAtE",
+      "title": "Alldritt : « On va essayer d’agir »",
+      "summary": "",
+      "source": "L'Équipe Rugby",
+      "url": "https://www.lequipe.fr/Rugby/Video/Top-14-la-rochelle-alldritt-on-va-essayer-d-agir/20248520#at_medium=RSS_feeds",
+      "publishedAt": "2027-01-01T17:47:00.000Z",
+      "category": "presse",
+      "competition": "general",
+      "audioUrl": "https://medias.lequipe.fr/img-photo-png/-/1500000000833469/0-828-552-75/0cb67.png",
+      "tags": []
+    },
+    {
+      "id": "sudouest-rugby-HRLwLVGIBREZWm",
+      "title": "« Montrer que j’ai ma place parmi les meilleurs » : à Pau, Thomas Laclayat pousse, gratte et percute",
+      "summary": "Le pilier droit palois a retrouvé sa meilleure forme en élargissant le champ de ses compétences. Une tendance particulièrement palpable depuis son retour du Championnat des Nations, où il fut quatre fois",
+      "source": "Sud Ouest Rugby",
+      "url": "https://www.sudouest.fr/sport/rugby/section-paloise/montrer-que-j-ai-ma-place-parmi-les-meilleurs-a-pau-thomas-laclayat-pousse-gratte-et-percute-32072966.php",
+      "publishedAt": "2027-01-01T17:45:00.000Z",
+      "category": "presse-regionale",
+      "competition": "general",
+      "tags": []
+    },
+    {
+      "id": "ladepeche-rugby-gIkiiIjnpvArVm",
+      "title": "Stade Toulousain : une charnière Graou-Mallia, Marchand capitaine, Willis sur le banc... Découvrez la composition des \"rouge et noir\" pour défier Bayonne à Jean-Dauger",
+      "summary": "À Bayonne ce samedi 2 janvier, à l'occasion de la 14e journée de Top 14 (21 heures, sur Canal+), les Toulousains se présenteront face à l'Aviron avec une équipe mêlant jeunesse et expérience.",
+      "source": "La Dépêche Rugby XV",
+      "url": "https://www.ladepeche.fr/2027/01/01/stade-toulousain-une-charniere-graou-mallia-marchand-capitaine-willis-sur-le-banc-decouvrez-la-composition-des-rouge-et-noir-pour-defier-bayonne-a-13727452.php",
+      "publishedAt": "2027-01-01T17:41:40.000Z",
+      "category": "presse-regionale",
+      "competition": "general",
+      "audioUrl": "https://images.ladepeche.fr/api/v1/images/view/6b37de442aace8707c002b22/standard/image.jpg?v=1",
+      "tags": [
+        "top14"
+      ]
+    },
+    {
+      "id": "ladepeche-rugby-7ywG39QP4HI0ub",
+      "title": "DECRYPTAGE. \"Jamais à l’abri avec une année sans descente…\" Comment une saison sans relégation modifie le visage de la Nationale ?",
+      "summary": "En vue du passage de 14 à 16 clubs en Nationale la saison prochaine, aucune relégation ne sera prononcée dans la division. Cela permet aux équipes de bas de tableau de jouer décomplexées, ce qui modifie le jeu et...",
+      "source": "La Dépêche Rugby XV",
+      "url": "https://www.ladepeche.fr/2027/01/01/decryptage-jamais-a-labri-avec-une-annee-sans-descente-comment-une-saison-sans-relegation-modifie-le-visage-de-la-nationale-13727285.php",
+      "publishedAt": "2027-01-01T17:31:02.000Z",
+      "category": "presse-regionale",
+      "competition": "general",
+      "audioUrl": "https://images.ladepeche.fr/api/v1/images/view/6b37a12770b150153d0f3988/standard/image.jpg?v=1",
+      "tags": []
+    },
+    {
+      "id": "ladepeche-rugby-IVozZ8EpIp4iXh",
+      "title": "\"Cette question, tout le monde se la pose...\" Pourquoi le Castres Olympique doit veiller à réussir son entame de match ?",
+      "summary": "Avec des débuts de match aux profils aléatoires, les Tarnais doivent trouver le bon tempo sur leur entame, de rencontre et d'année, afin d’espérer exister au Stade Français, ce samedi 2 janvier (16h35 sur Canal +).",
+      "source": "La Dépêche Rugby XV",
+      "url": "https://www.ladepeche.fr/2027/01/01/cette-question-tout-le-monde-se-la-pose-pourquoi-le-castres-olympique-doit-veiller-a-reussir-son-entame-de-match-13727410.php",
+      "publishedAt": "2027-01-01T17:31:02.000Z",
+      "category": "presse-regionale",
+      "competition": "general",
+      "audioUrl": "https://images.ladepeche.fr/api/v1/images/view/6b37cb1ce5c6436a530070a2/standard/image.jpg?v=1",
+      "tags": []
+    },
+    {
+      "id": "rugbyrama-fe0hwzENzFmke1",
+      "title": "Top 14 - Les compositions de Lyon - Racing 92 : Thomas Moukoro de retour face à son club formateur, Gaston Lagneau en troisième ligne",
+      "summary": "Contre le Racing 92, Thomas Moukoro fera son retour dans le groupe et sera titulaire. Les Franciliens pourront s'appuyer sur Gaston Lagneau titularisé en troisième ligne.",
+      "source": "Rugbyrama",
+      "url": "https://www.rugbyrama.fr/2027/01/01/top-14-les-compositions-de-lyon-racing-92-thomas-moukoro-de-retour-face-a-son-club-formateur-gaston-lagneau-en-troisieme-ligne-13726473.php",
+      "publishedAt": "2027-01-01T17:30:38.000Z",
+      "category": "presse",
+      "competition": "general",
+      "audioUrl": "https://images.rugbyrama.fr/api/v1/images/view/6b37e25df7fb2a5878003430/standard/image.jpg?v=3",
+      "tags": [
+        "top14"
+      ]
+    },
+    {
+      "id": "rugbyrama-Is0ckSCAFqURAf",
+      "title": "Top 14 - Les compositions de Bayonne - Toulouse : Esteban Capilla de retour, Blair Kinghorn sur une aile",
+      "summary": "Face à Toulouse, Esteban Capilla va faire son retour, il n'a plus joué avec Bayonne depuis octobre. En face, l'Écossais Blair Kinghorn sera une aile des Rouge et Noir.",
+      "source": "Rugbyrama",
+      "url": "https://www.rugbyrama.fr/2027/01/01/top-14-les-compositions-de-bayonne-toulouse-esteban-capilla-de-retour-blair-kinghorn-13726553.php",
+      "publishedAt": "2027-01-01T17:22:03.000Z",
+      "category": "presse",
+      "competition": "general",
+      "audioUrl": "https://images.rugbyrama.fr/api/v1/images/view/6b3670000c80c9419f0b0a8d/standard/image.jpg?v=4",
+      "tags": [
+        "top14"
+      ]
+    },
+    {
+      "id": "sudouest-rugby-IC70G0xdPYoFZV",
+      "title": "« A Toulouse ou à Bordeaux, l’objectif est le même » : David Ainu’u se confie sur son arrivée à l’UBB et son départ du Stade Toulousain",
+      "summary": "Après avoir soulevé cinq Brennus avec le Stade Toulousain, le pilier américain d’origine samoane (27 ans) a débarqué à l’UBB avec la même soif de titres",
+      "source": "Sud Ouest Rugby",
+      "url": "https://www.sudouest.fr/sport/rugby/bordeaux-begles/union-bordeaux-begles-david-ainu-u-a-bordeaux-l-objectif-est-le-meme-32079287.php",
+      "publishedAt": "2027-01-01T17:15:00.000Z",
+      "category": "presse-regionale",
+      "competition": "general",
+      "tags": []
+    },
+    {
+      "id": "rugbyrama-7sb4RZNPKPCg6V",
+      "title": "Top 14 - Les compositions de Clermont - Vannes : Alivereti Raka enchaîne, les frères Boulier titulaires",
+      "summary": "Face à Vannes, Alivereti Raka va enchaîner une troisième titularisation sur l'aile de Clermont, il a marqué sur les deux rencontres précédentes. Pour le RCV les deux frères Boulier (Léon en numéro 8 et Marin au...",
+      "source": "Rugbyrama",
+      "url": "https://www.rugbyrama.fr/2027/01/01/top-14-les-compositions-de-clermont-vannes-alivereti-raka-enchaine-les-freres-boulier-titulaires-13726443.php",
+      "publishedAt": "2027-01-01T17:14:05.000Z",
+      "category": "presse",
+      "competition": "general",
+      "audioUrl": "https://images.rugbyrama.fr/api/v1/images/view/6b365f2bd32b47d9c6037dd0/standard/image.jpg?v=5",
+      "tags": [
+        "top14"
+      ]
+    },
+    {
+      "id": "sudouest-rugby-Zv3yIu5wlmTLoH",
+      "title": "« Baptiste mérite de jouer » : à l’Aviron Bayonnais, Tilloles tient son moment face au Stade Toulousain",
+      "summary": "Troisième dans la hiérarchie des demis de mêlée en début de saison, Baptiste Tilloles est petit à petit en train de s’emparer du numéro 9. Il sera titulaire ce samedi à 21 heures face à Toulouse",
+      "source": "Sud Ouest Rugby",
+      "url": "https://www.sudouest.fr/sport/rugby/aviron-bayonnais/baptiste-merite-de-jouer-a-l-aviron-bayonnais-tilloles-tient-son-moment-face-au-stade-toulousain-32079058.php",
+      "publishedAt": "2027-01-01T17:08:00.000Z",
+      "category": "presse-regionale",
+      "competition": "general",
+      "tags": []
+    },
+    {
+      "id": "sudouest-rugby-69YHX3kRYb5Qm1",
+      "title": "Union Bordeaux-Bègles (UBB) : Page-Relo titulaire face à Perpignan, trois changements dans le XV girondin",
+      "summary": "L’UBB recevra Perpignan ce samedi (16 h 35) à Chaban-Delmas lors de la 14e journée de Top 14. Les compositions d’équipes",
+      "source": "Sud Ouest Rugby",
+      "url": "https://www.sudouest.fr/sport/rugby/bordeaux-begles/union-bordeaux-begles-ubb-page-relo-titulaire-face-a-perpignan-trois-changements-dans-le-xv-girondin-32080003.php",
+      "publishedAt": "2027-01-01T17:06:43.000Z",
+      "category": "presse-regionale",
+      "competition": "general",
+      "tags": [
+        "top14"
+      ]
+    },
+    {
+      "id": "rugbyrama-LsAsjpVXdtykOB",
+      "title": "Top 14 - Les compositions de La Rochelle - Pau : Sacha Elissalde à l'arrière, Rodrigo Marta et Théo Attissogbe aux ailes",
+      "summary": "Pour la réception de la Section paloise, Ronan O'Gara a renouvelé sa confiance à Sacha Elissalde qui va enchaîner un sixième match en fond de terrain. En face, Rodrigo Marta et Théo Attissogbe formeront le triangle...",
+      "source": "Rugbyrama",
+      "url": "https://www.rugbyrama.fr/2027/01/01/top-14-les-compositions-de-la-rochelle-pau-sacha-elissalde-a-larriere-rodrigo-marta-et-theo-attissogbe-aux-ailes-13726404.php",
+      "publishedAt": "2027-01-01T17:06:29.000Z",
+      "category": "presse",
+      "competition": "general",
+      "audioUrl": "https://images.rugbyrama.fr/api/v1/images/view/6b3656ebe7215b31bf093031/standard/image.jpg?v=6",
+      "tags": [
+        "top14"
+      ]
+    },
+    {
+      "id": "sudouest-rugby-ZdAuSgl5vyGk3h",
+      "title": "Stade Rochelais - Section Paloise : la paire de centres maritimes aura l’accent fidjien face au leader béarnais",
+      "summary": "Simeli Daunivucu et Semi Lagivala seront associés face à la redoutable ligne arrière paloise, ce samedi (14 h 30), à Marcel-Deflandre",
+      "source": "Sud Ouest Rugby",
+      "url": "https://www.sudouest.fr/sport/rugby/stade-rochelais/stade-rochelais-section-paloise-la-paire-de-centres-maritimes-aura-l-accent-fidjien-face-au-leader-bearnais-32081613.php",
+      "publishedAt": "2027-01-01T17:04:40.000Z",
+      "category": "presse-regionale",
+      "competition": "general",
+      "tags": []
+    },
+    {
+      "id": "ladepeche-rugby-8Yd1hVlf9dc1Q7",
+      "title": "Le Brun au centre, première de Byrne... Découvrez la composition du Castres Olympique pour le déplacement au Stade Français",
+      "summary": "En déplacement au Stade Français ce samedi 2 janvier (16h35 sur Canal +), le Castres Olympique a apporté plusieurs changements à son XV de départ, avec notamment la titularisation de Louis Le Brun au centre. Il...",
+      "source": "La Dépêche Rugby XV",
+      "url": "https://www.ladepeche.fr/2027/01/01/le-brun-au-centre-premiere-de-byrne-decouvrez-la-composition-du-castres-olympique-pour-le-deplacement-au-stade-francais-13727446.php",
+      "publishedAt": "2027-01-01T17:03:39.000Z",
+      "category": "presse-regionale",
+      "competition": "general",
+      "audioUrl": "https://images.ladepeche.fr/api/v1/images/view/6b37da80f3058c26fb0ca8b4/standard/image.jpg?v=1",
+      "tags": []
+    },
+    {
+      "id": "rugbyrama-_0C_I3vbRw_hn1",
+      "title": "Top 14 - Les compositions de Stade français - Castres : Jeremy Ward capitaine, première pour Ross Byrne",
+      "summary": "Après la victoire dans le derby face au Racing 92, les Parisiens veulent enchaîner contre Castres. Jeremy Ward sera le capitaine du Stade français. Côté CO, Ross Byrne va faire sa première sous ses nouvelles couleurs.",
+      "source": "Rugbyrama",
+      "url": "https://www.rugbyrama.fr/2027/01/01/top-14-les-compositions-de-stade-francais-castres-jeremy-ward-capitaine-premiere-pour-ross-byrne-13726509.php",
+      "publishedAt": "2027-01-01T16:56:48.000Z",
+      "category": "presse",
+      "competition": "general",
+      "audioUrl": "https://images.rugbyrama.fr/api/v1/images/view/6b366a7f71c43ef8eb00becf/standard/image.jpg?v=4",
+      "tags": [
+        "top14"
+      ]
+    },
+    {
+      "id": "sudouest-rugby-J30zSmrpeRB98z",
+      "title": "TOP 14. À La Rochelle, le Palois Gailleton s’attend « à un match très serré »",
+      "summary": "« De l’intensité et du combat d’entrée » : dans des conditions dégradées, le leader palois sait sur quel point il sera attendu, ce samedi à Marcel-Deflandre (14 heures)",
+      "source": "Sud Ouest Rugby",
+      "url": "https://www.sudouest.fr/sport/rugby/section-paloise/top-14-a-la-rochelle-le-palois-gailleton-s-attend-a-un-match-tres-serre-32081205.php",
+      "publishedAt": "2027-01-01T16:40:08.000Z",
+      "category": "presse-regionale",
+      "competition": "general",
+      "tags": [
+        "top14"
+      ]
+    },
+    {
+      "id": "sudouest-landes-JMJaEZy8aBKg3k",
+      "title": "Le Récap Landes : les 5 infos à retenir ce vendredi 1er janvier 2027",
+      "summary": "Retrouvez Le Récap de 17 h 30, les 5 infos à retenir dans votre département",
+      "source": "Sud Ouest Landes",
+      "url": "https://www.sudouest.fr/redaction/rendez-vous-sud-ouest/le-recap-landes-les-5-infos-a-retenir-ce-vendredi-1er-janvier-2027-32081417.php",
+      "publishedAt": "2027-01-01T16:33:37.000Z",
+      "category": "presse-locale",
+      "competition": "general",
+      "clubSlug": "stade-montois",
+      "tags": []
+    },
     {
       "id": "sudouest-rugby-BU-sE-0ZV4GIZT",
       "title": "Comptes de campagne. « Pour moi, le risque d’inéligibilité est de 100 % » : Serge Blanco sur la sellette, quels scénarios se dessinent ?",
@@ -69,7 +335,7 @@
     {
       "id": "sudouest-landes-uBoLFGQMuRTuYo",
       "title": "Tempête Éric dans les Landes : un épisode pluvieux exceptionnel et des rafales de vent à 115 km/h à Biscarrosse",
-      "summary": "Ce sont les deux tiers du nord des Landes qui sont particulièrement touchés par les précipitations. Ce vendredi 1er janvier après-midi, aucun dégât majeur n’est à déplorer",
+      "summary": "Ce sont les deux tiers du nord des Landes qui sont particulièrement touchés par les précipitations. Ce vendredi 1er janvier après-midi, aucun dégât majeur n’est à déplorer. Deux routes ont été coupées",
       "source": "Sud Ouest Landes",
       "url": "https://www.sudouest.fr/landes/biscarrosse/tempete-eric-dans-les-landes-un-episode-pluvieux-exceptionnel-et-des-rafales-de-vent-a-115-km-h-a-biscarrosse-32080572.php",
       "publishedAt": "2027-01-01T15:10:12.000Z",
@@ -195,6 +461,20 @@
       "category": "presse",
       "competition": "general",
       "audioUrl": "https://medias.lequipe.fr/img-photo-jpg/le-clermontois-killian-tixeront-et-le-bordelais-tom-willis-m-blondeau-aoppress-presse-sports-et-a-mounic-l-equipe/1500000002693272/0:0,1500:1000-828-552-75/c87b2.jpg",
+      "tags": [
+        "top14"
+      ]
+    },
+    {
+      "id": "rmc-rugby-OJ41jky7kPPptA",
+      "title": "Très serrée la course au maintien? \"C’est une très bonne nouvelle pour le Top 14\"",
+      "summary": "Trois clubs en un point. Cette année, la course au maintien dans le TOP 14 tient tous les spectateurs en haleine. La bagarre entre Castres, Vannes et Perpignan promet une belle deuxième partie de saison.",
+      "source": "RMC Sport Rugby",
+      "url": "https://rmcsport.bfmtv.com/rugby/top-14/tres-serree-la-course-au-maintien-c-est-une-tres-bonne-nouvelle-pour-le-top-14_AV-202701010240.html",
+      "publishedAt": "2027-01-01T13:48:56.000Z",
+      "category": "presse",
+      "competition": "general",
+      "audioUrl": "https://io-fsly-bfmtv.cdn.nextradiotv.com/Q5n61m2yZQEe9Y9laiaJ16LtlvU=/0x106:2048x1258/800x0/images/Florent-Vanverberghe-et-les-Castrais-le-27-decembre-2026-en-Top-14-2409474.jpg",
       "tags": [
         "top14"
       ]
@@ -358,6 +638,20 @@
       "tags": []
     },
     {
+      "id": "rmc-rugby-mDyD2QioYyfLEW",
+      "title": "Top 14 : Le programme de la J14 avec Stade Rochelais - Section Paloise",
+      "summary": "Quatorzième journée de Top 14, à suivre les 2 et 3 janvier. Le leader Pau se déplace à La Rochelle. Son dauphin Toulouse est en déplacement à Bayonne. Le RC Toulon accueille Montpellier.",
+      "source": "RMC Sport Rugby",
+      "url": "https://rmcsport.bfmtv.com/rugby/top-14/video-top-14-le-programme-de-la-j14-avec-stade-rochelais-section-paloise_VN-202701010171.html",
+      "publishedAt": "2027-01-01T09:14:42.000Z",
+      "category": "presse",
+      "competition": "general",
+      "audioUrl": "https://io-fsly-bfmtv.cdn.nextradiotv.com/Bna-94BWAC6J6KXJqU1v82Mm7sE=/0x0:1280x720/800x0/images/Top-14-Le-programme-de-la-J14-avec-Stade-Rochelais-Section-Paloise-2409418.jpg",
+      "tags": [
+        "top14"
+      ]
+    },
+    {
       "id": "ladepeche-rugby-r_3OJcPLLLmgpK",
       "title": "ENTRETIEN. \"Les deux dernières défaites nous ont fait mal\"... Après plusieurs revers consécutifs, le SCA mise sur les vacances pour repartir sur de bonnes bases",
       "summary": "À la trêve des confiseurs, le SCA pointe à une inhabituelle 8e place. Les Albigeois viennent d'encaisser trois défaites consécutives, dont deux lourdes face à Carcassonne à domicile et Orléans à l'extérieur....",
@@ -409,7 +703,7 @@
     },
     {
       "id": "sudouest-landes-tCJhyrYqmT56mC",
-      "title": "DIRECT. Tempête Eric : la Gironde et les Landes passent en vigilance rouge, cinq records mensuels de vent battus... Suivez l’évolution de la situation",
+      "title": "DIRECT. Tempête Eric : la Gironde et les Landes en vigilance rouge, un homme blessé par une chute d’arbre, cinq records mensuels de vent battus... Suivez l’évolution de la situation",
       "summary": "La tempête Eric balaie une grande partie de la France ce vendredi 1er janvier. Qualifiée de “bombe météorologique” par Météo-France, elle arrive par la pointe bretonne, où le vent souffle en rafales de",
       "source": "Sud Ouest Landes",
       "url": "https://www.sudouest.fr/environnement/meteo/intemperies/tempetes/direct-tempete-eric-premieres-rafales-a-plus-de-100km-h-sur-la-pointe-bretonne-64-departements-en-vigilance-orange-bombe-meteorologique-suivez-l-evolution-ce-vendredi-1er-janvier-32076680.php",
@@ -417,7 +711,9 @@
       "category": "presse-locale",
       "competition": "general",
       "clubSlug": "stade-montois",
-      "tags": []
+      "tags": [
+        "infirmerie-discipline"
+      ]
     },
     {
       "id": "sudouest-rugby-Zxsu53-4QmP7eM",
@@ -758,20 +1054,6 @@
       "competition": "general",
       "audioUrl": "https://images.ladepeche.fr/api/v1/images/view/6b3675abc58198935f04b072/standard/image.jpg?v=1",
       "tags": []
-    },
-    {
-      "id": "sudouest-landes-HF_QEazyuEZplt",
-      "title": "Municipales à Mont-de-Marsan : l’ancienne tête de liste de Marsan Citoyen déclarée inéligible",
-      "summary": "Le tribunal administratif de Pau a rendu cette décision le 24 décembre à l’encontre de Diane Legodou. La tête de liste de Marsan Citoyen lors des dernières élections municipales n’a pas déposé ses comptes",
-      "source": "Sud Ouest Landes",
-      "url": "https://www.sudouest.fr/landes/mont-de-marsan/municipales-a-mont-de-marsan-l-ancienne-tete-de-liste-de-marsan-citoyen-declaree-ineligible-32072402.php",
-      "publishedAt": "2026-12-31T15:35:43.000Z",
-      "category": "presse-locale",
-      "competition": "general",
-      "clubSlug": "stade-montois",
-      "tags": [
-        "stade-montois"
-      ]
     },
     {
       "id": "sudouest-rugby-hrg8ZKjUS0uSbq",
@@ -1122,30 +1404,6 @@
       ]
     },
     {
-      "id": "ladepeche-rugby-JsfRswVtfx48jU",
-      "title": "Graulhet. Rugby: la qualification en ligne de mire",
-      "summary": "Actuellement 5e à mi-parcours, le manager du Sporting Frédéric Manca dresse un premier bilan avant la reprise du championnat prévu le 10 janvier.",
-      "source": "La Dépêche Rugby XV",
-      "url": "https://www.ladepeche.fr/2026/12/31/rugby-la-qualification-en-ligne-de-mire-13726020.php",
-      "publishedAt": "2026-12-31T04:39:07.000Z",
-      "category": "presse-regionale",
-      "competition": "general",
-      "audioUrl": "https://images.ladepeche.fr/api/v1/images/view/6b35d8b4a3e285de81063dda/standard/image.jpg?v=1",
-      "tags": []
-    },
-    {
-      "id": "ladepeche-rugby-jqxngDnG1_lQwr",
-      "title": "Gondrin. Les rugbymen ont bien terminé l’année",
-      "summary": "La première partie du championnat se termine sur de très belles performances pour les deux équipes de l’USEGL’équipe première est actuellement 1re ex æquo avec Masseube ! Une première place partagée qui récompense le...",
-      "source": "La Dépêche Rugby XV",
-      "url": "https://www.ladepeche.fr/2026/12/31/les-rugbymen-ont-bien-termine-lannee-13725879.php",
-      "publishedAt": "2026-12-31T04:26:19.000Z",
-      "category": "presse-regionale",
-      "competition": "general",
-      "audioUrl": "https://images.ladepeche.fr/api/v1/images/view/6b35d6c3bd629db03609d2d3/standard/image.jpg?v=1",
-      "tags": []
-    },
-    {
       "id": "ladepeche-rugby-G4hmmaWXqEGMQg",
       "title": "PORTRAIT. Il passe le réveillon à 20 000 kilomètres du Tarn-et-Garonne : le joueur de rugby Landry Bezombes monte des échafaudages en Australie et brille sur les terrains",
       "summary": "Parti il y a trois ans de Montauban (Tarn-et-Garonne) pour changer d’horizon, l’ancien joueur du Racing Landry Besombes a multiplié les expériences, sans jamais échapper à l’appel du ballon ovale. Pour vivre une...",
@@ -1167,19 +1425,6 @@
       "category": "presse",
       "competition": "general",
       "audioUrl": "https://images.rugbyrama.fr/api/v1/images/view/6b3532ceaab2fbbb56006920/standard/image.jpg?v=1",
-      "tags": [
-        "top14"
-      ]
-    },
-    {
-      "id": "sudouest-rugby-pl9JAEetV8rRAw",
-      "title": "Top 14 : Pau et Toulouse au sommet, une véritable course au maintien et des dynamiques à confirmer… Ce qu’il faut retenir de la première moitié de saison",
-      "summary": "La place historique de leader occupée par la Section Paloise est l’un des points marquants de la première partie de saison en Top 14, qui a livré plusieurs enseignements",
-      "source": "Sud Ouest Rugby",
-      "url": "https://www.sudouest.fr/sport/rugby/top14/top-14-pau-et-toulouse-au-sommet-une-veritable-course-au-maintien-et-des-dynamiques-a-confirmer-ce-qu-il-faut-retenir-de-la-premiere-moitie-de-saison-32065800.php",
-      "publishedAt": "2026-12-30T19:29:38.000Z",
-      "category": "presse-regionale",
-      "competition": "general",
       "tags": [
         "top14"
       ]
@@ -1310,30 +1555,6 @@
       ]
     },
     {
-      "id": "sudouest-rugby-SE2wAo-MV0fqLo",
-      "title": "Entretien. « Une alerte, chacun doit remonter son niveau d’exigence », prévient Yann Cucherat après le mauvais bilan 2026 du sport français",
-      "summary": "Yann Cucherat, manager de la haute performance à l’Agence nationale du sport, pondère les chiffres bruts de l’année décevante de la France dans les disciplines olympiques, mais reconnaît des fragilités",
-      "source": "Sud Ouest Rugby",
-      "url": "https://www.sudouest.fr/sport/jeux-olympiques/entretien-une-alerte-chacun-doit-remonter-son-niveau-d-exigence-previent-yann-cucherat-apres-le-mauvais-bilan-2026-du-sport-francais-31653734.php",
-      "publishedAt": "2026-12-30T17:06:00.000Z",
-      "category": "presse-regionale",
-      "competition": "general",
-      "tags": [
-        "france"
-      ]
-    },
-    {
-      "id": "sudouest-rugby-CBVCLYVl4kv2ZU",
-      "title": "La grande dégringolade de la France au tableau des médailles 2026, à deux ans des Jeux de Los Angeles 2028",
-      "summary": "Avec six médailles d’or et 27 au total cette année dans les disciplines olympiques, le sport français a divisé par plus de deux ses standards de la période 2022-2025, soit 15 médailles d’or et une cinquantaine",
-      "source": "Sud Ouest Rugby",
-      "url": "https://www.sudouest.fr/sport/jeux-olympiques/la-grande-degringolade-de-la-france-au-tableau-des-medailles-2026-a-deux-ans-des-jeux-de-los-angeles-2028-31546824.php",
-      "publishedAt": "2026-12-30T17:02:00.000Z",
-      "category": "presse-regionale",
-      "competition": "general",
-      "tags": []
-    },
-    {
       "id": "ladepeche-rugby-dnqw1N8MWxvLTM",
       "title": "Stade Toulousain : après son choc aux cervicales contre Toulouse, Tanginoa Halaifonua raconte sa \"nuit la plus effrayante\"",
       "summary": "Près de deux semaines après son effroyable accident face aux \"Rouge et Noir\", le troisième ligne tongien du Stade Français Tanginoa Halaifonua a donné de ses nouvelles ce mercredi 30 décembre sur Instagram. Opéré avec...",
@@ -1434,19 +1655,6 @@
       ]
     },
     {
-      "id": "sudouest-rugby-x9Z6_pLInSbtAn",
-      "title": "Top 14 : à l’UBB, Woki et Tameifuna ménagés, Moefana en reprise course",
-      "summary": "Les Bordelais reçoivent Perpignan samedi (16 h 35) pour le compte de la 14e journée de Top 14",
-      "source": "Sud Ouest Rugby",
-      "url": "https://www.sudouest.fr/sport/top-14-a-l-ubb-woki-et-tameifuna-menages-moefana-en-reprise-course-32064081.php",
-      "publishedAt": "2026-12-30T13:49:29.000Z",
-      "category": "presse-regionale",
-      "competition": "general",
-      "tags": [
-        "top14"
-      ]
-    },
-    {
       "id": "rugbyrama-P2CCJkUI4C7gg0",
       "title": "International. Il a jeté sa médaille dans la Tamise et souhaité la défaite de l'Angleterre en finale du Mondial... Les confessions de Brian Moore",
       "summary": "Dans un entretien accordé au Times à l’occasion de la sortie de son nouveau livre, l’ancien talonneur anglais Brian Moore (64 sélections) s’est confié sur les difficultés rencontrées après sa carrière. Finaliste...",
@@ -1457,19 +1665,6 @@
       "competition": "general",
       "audioUrl": "https://images.rugbyrama.fr/api/v1/images/view/6b34eaa8b7c3cf31eb094830/standard/image.jpg?v=1",
       "tags": []
-    },
-    {
-      "id": "sudouest-rugby-alozn12rk65pGe",
-      "title": "Aviron Bayonnais : Capilla et Fischer de retour, Tilloles titulaire face à Toulouse",
-      "summary": "Les deux troisièmes lignes internationaux sont remis de leur blessure et prennent place dans le XV de départ de l’Aviron Bayonnais, tout comme Baptiste Tilloles, préféré à Léo Coly à la mêlée, ce samedi",
-      "source": "Sud Ouest Rugby",
-      "url": "https://www.sudouest.fr/sport/rugby/aviron-bayonnais/aviron-bayonnais-capilla-et-fischer-de-retour-tilloles-titulaire-face-a-toulouse-32062899.php",
-      "publishedAt": "2026-12-30T11:18:03.000Z",
-      "category": "presse-regionale",
-      "competition": "general",
-      "tags": [
-        "infirmerie-discipline"
-      ]
     },
     {
       "id": "lequipe-rugby-p7HQyNNRE5a3Yf",
@@ -1568,29 +1763,6 @@
       ]
     },
     {
-      "id": "sudouest-rugby-yBIpOLB3nxh-HE",
-      "title": "« Ce n’était pas du tout prévu » : après sa carrière de rugbyman, Jonathan Laporte s’est lancé dans le monde de l’entreprise",
-      "summary": "Après avoir raccroché les crampons, l’ancien rugbyman de Trélissac ou Sarlat a repris un commerce, en avril 2025. Et a attrapé le virus de l’entreprise",
-      "source": "Sud Ouest Rugby",
-      "url": "https://www.sudouest.fr/dordogne/ce-n-etait-pas-du-tout-prevu-apres-sa-carriere-de-rugbyman-jonathan-laporte-s-est-lance-dans-le-monde-de-l-entreprise-31979525.php",
-      "publishedAt": "2026-12-30T07:00:00.000Z",
-      "category": "presse-regionale",
-      "competition": "general",
-      "tags": []
-    },
-    {
-      "id": "ladepeche-rugby-QEqLAbRRfZhVTa",
-      "title": "ENTRETIEN. \"Comme ma femme parle bien français, j’ai besoin d’elle !\" Humour, souvenirs au Leinster, choix de venir au CO, qui est vraiment Ross Byrne, le nouvel ouvreur du Castres Olympique ?",
-      "summary": "Dans le Tarn depuis une grosse semaine, l'ouvreur, arrivé de Gloucester le 20 décembre, devrait faire ses premiers pas avec le Castres Olympique ce samedi 2 janvier au Stade Français (16 h 35). L'Irlandais de 31 ans,...",
-      "source": "La Dépêche Rugby XV",
-      "url": "https://www.ladepeche.fr/2026/12/30/entretien-comme-ma-femme-parle-bien-francais-jai-besoin-delle-humour-souvenirs-au-leinster-choix-de-venir-au-co-qui-est-vraiment-ross-byrne-le-nouvel-13724287.php",
-      "publishedAt": "2026-12-30T06:30:03.000Z",
-      "category": "presse-regionale",
-      "competition": "general",
-      "audioUrl": "https://images.ladepeche.fr/api/v1/images/view/6b33f63a15cf292be3050bce/standard/image.jpg?v=1",
-      "tags": []
-    },
-    {
       "id": "rugbyrama-oOJn6m7j8ejaa2",
       "title": "Top 14 - \"Une bouillie de rugby\" : les raisons de l'inefficacité offensive de Castres, dernière attaque du championnat",
       "summary": "Lanterne rouge du Top 14 après la phase aller, le Castres olympique inquiète par son manque criant d'efficacité offensive. Pire attaque du championnat à la mi-saison, le CO doit faire de ce secteur la priorité numéro...",
@@ -1602,19 +1774,6 @@
       "audioUrl": "https://images.rugbyrama.fr/api/v1/images/view/6b337c0d3f300b89bc0622bc/standard/image.jpg?v=3",
       "tags": [
         "top14"
-      ]
-    },
-    {
-      "id": "sudouest-rugby-PHsQ3WeRy9kmSh",
-      "title": "Marmande. 2026 dans le rétro : en octobre, émotion nationale, migration médicale et pont suspendu",
-      "summary": "Jusqu’à la fin de l’année, la rédaction réalise une rétrospective des faits qui ont marqué l’actualité du territoire",
-      "source": "Sud Ouest Rugby",
-      "url": "https://www.sudouest.fr/lot-et-garonne/marmande/marmande-2026-dans-le-retro-en-octobre-emotion-nationale-migration-medicale-et-pont-suspendu-31999821.php",
-      "publishedAt": "2026-12-30T06:00:00.000Z",
-      "category": "presse-regionale",
-      "competition": "general",
-      "tags": [
-        "infirmerie-discipline"
       ]
     },
     {
@@ -1671,19 +1830,6 @@
       "competition": "general",
       "audioUrl": "https://images.rugbyrama.fr/api/v1/images/view/6b318d0c97f4e0d43a0d63fe/standard/image.jpg?v=1",
       "tags": []
-    },
-    {
-      "id": "sudouest-rugby-gBUNWagkykJQSf",
-      "title": "Top 14. Antoine Dupont et Thomas Ramos en vacances et absents contre l’Aviron Bayonnais",
-      "summary": "Les deux internationaux français du Stade Toulousain sont en vacances et ne seront pas du voyage à Bayonne ce samedi",
-      "source": "Sud Ouest Rugby",
-      "url": "https://www.sudouest.fr/sport/rugby/stade-toulousain/top-14-antoine-dupont-et-thomas-ramos-ne-seront-pas-presents-contre-l-aviron-bayonnais-32059696.php",
-      "publishedAt": "2026-12-29T19:51:47.000Z",
-      "category": "presse-regionale",
-      "competition": "general",
-      "tags": [
-        "top14"
-      ]
     },
     {
       "id": "rugbyrama-qLy7dAAYuQ-QtG",
@@ -1752,20 +1898,6 @@
       "tags": []
     },
     {
-      "id": "rmc-rugby-JAqZt2RPuCOCyf",
-      "title": "\"J'étais limite en dépression\": les confessions poignantes de Jalibert sur l'après-Coupe du monde 2023",
-      "summary": "Trois ans après le quart de finale de Coupe du monde perdu face à l'Afrique du Sud, Matthieu Jalibert est revenu sur cette élimination et sur la façon dont il a géré la déception, dans le podcast Joli Mindset. L'ouvreur de l'Union Bordeaux-Bègles, 28 ans, assure que c'était le moment le plus difficile de sa carrière avec le XV de France ou en club.",
-      "source": "RMC Sport Rugby",
-      "url": "https://rmcsport.bfmtv.com/rugby/xv-de-france/j-etais-limite-en-depression-les-confessions-poignantes-de-jalibert-sur-l-apres-coupe-du-monde-2023_AV-202612290361.html",
-      "publishedAt": "2026-12-29T16:20:16.000Z",
-      "category": "presse",
-      "competition": "general",
-      "audioUrl": "https://io-fsly-bfmtv.cdn.nextradiotv.com/GTtfhbsYC2Ou3u8PZN7wxsXa3S4=/0x106:2048x1258/800x0/images/Matthieu-Jalibert-avec-le-XV-de-France-contre-le-Japon-en-juillet-2026-2365895.jpg",
-      "tags": [
-        "france"
-      ]
-    },
-    {
       "id": "rmc-rugby-mQmhI7md6KngzZ",
       "title": "Matthieu Jalibert",
       "summary": "Matthieu Jalibert est né le 6 novembre 1998 à Saint-Germain-en-Laye. Il est rugbymen international français de rugby à XV et peut évoluer en demi d’ouverture et en arrière. Joueur de l’Union Bordeaux Bègles, son premier tournoi avec les Bleus est le tournoi des six nations en 2018.",
@@ -1775,6 +1907,20 @@
       "category": "presse",
       "competition": "general",
       "audioUrl": "https://io-fsly-bfmtv.cdn.nextradiotv.com/R_Hzj-_WCUgyrhgkYPhr4QQc-Xo=/0x40:768x472/800x0/images/L-ouvreur-du-XV-de-France-Matthieu-Jalibert-contre-l-Argentine-au-Stade-de-France-le-6-novembre-2021-1165244.jpg",
+      "tags": [
+        "france"
+      ]
+    },
+    {
+      "id": "rmc-rugby-JAqZt2RPuCOCyf",
+      "title": "\"J'étais limite en dépression\": les confessions poignantes de Jalibert sur l'après-Coupe du monde 2023",
+      "summary": "Trois ans après le quart de finale de Coupe du monde perdu face à l'Afrique du Sud, Matthieu Jalibert est revenu sur cette élimination et sur la façon dont il a géré la déception, dans le podcast Joli Mindset. L'ouvreur de l'Union Bordeaux-Bègles, 28 ans, assure que c'était le moment le plus difficile de sa carrière avec le XV de France ou en club.",
+      "source": "RMC Sport Rugby",
+      "url": "https://rmcsport.bfmtv.com/rugby/xv-de-france/j-etais-limite-en-depression-les-confessions-poignantes-de-jalibert-sur-l-apres-coupe-du-monde-2023_AV-202612290361.html",
+      "publishedAt": "2026-12-29T16:20:16.000Z",
+      "category": "presse",
+      "competition": "general",
+      "audioUrl": "https://io-fsly-bfmtv.cdn.nextradiotv.com/GTtfhbsYC2Ou3u8PZN7wxsXa3S4=/0x106:2048x1258/800x0/images/Matthieu-Jalibert-avec-le-XV-de-France-contre-le-Japon-en-juillet-2026-2365895.jpg",
       "tags": [
         "france"
       ]
@@ -1903,20 +2049,6 @@
       "audioUrl": "https://images.rugbyrama.fr/api/v1/images/view/6b33638eba5da4b323004730/standard/image.jpg?v=5",
       "tags": [
         "prod2"
-      ]
-    },
-    {
-      "id": "ladepeche-rugby-jakw0kMEOEDkZG",
-      "title": "Il avait transmis ses comptes de campagne avec trois semaines de retard : Serge Blanco pourrait être contraint de démissionner de son poste de maire de Biarritz.",
-      "summary": "Serge Blanco, élu maire de Biarritz en mars dernier, pourrait déjà devoir quitter son poste de manière (très) prématurée à cause d'une erreur administrative. En effet, l'équipe de campagne de l'ancien arrière des...",
-      "source": "La Dépêche Rugby XV",
-      "url": "https://www.ladepeche.fr/2026/12/29/il-avait-transmis-ses-comptes-de-campagne-avec-trois-semaines-de-retard-serge-blanco-pourrait-etre-contraint-de-demissionner-de-son-poste-de-maire-de-13723749.php",
-      "publishedAt": "2026-12-29T10:30:46.000Z",
-      "category": "presse-regionale",
-      "competition": "general",
-      "audioUrl": "https://images.ladepeche.fr/api/v1/images/view/6b338b9fbdadb62e030f3364/standard/image.jpg?v=1",
-      "tags": [
-        "transferts"
       ]
     },
     {
@@ -2499,35 +2631,6 @@
       ]
     },
     {
-      "id": "rugbyrama-LeIkqDhWZJ3hOP",
-      "title": "Top 14 - Après un début de match difficile, Toulouse déroule face à Toulon et prend le bonus offensif",
-      "summary": "En clôture du Boxing Day du Top 14, le Stade toulousain, loin d'être souverain avec ses trois-quarts sous la pluie, a fait preuve de pragmatisme pour l'emporter, notamment porté par ses avants, face au RC Toulon. Une...",
-      "source": "Rugbyrama",
-      "url": "https://www.rugbyrama.fr/2026/12/27/top-14-apres-un-debut-de-match-difficile-toulouse-a-deroule-face-a-toulon-et-prend-le-bonus-offensif-13721937.php",
-      "publishedAt": "2026-12-28T07:14:51.000Z",
-      "category": "presse",
-      "competition": "general",
-      "audioUrl": "https://images.rugbyrama.fr/api/v1/images/view/6b3186bf88640206680d2110/standard/image.jpg?v=4",
-      "tags": [
-        "top14"
-      ]
-    },
-    {
-      "id": "rugbyrama-8O6JLHFQYO-Dua",
-      "title": "Top 14 - \"Après neuf mois d'absence, je commence à retrouver mon rythme\" : Juan Cruz Mallia (Toulon) revient sur son retour de blessure face à Toulon",
-      "summary": "Malgré un début de rencontre compliqué, les Toulousains prennent le bonus offensif et terminent l'année deuxièmes du Top 14. Pour l'ailier toulousain, son retour est réussi même si, ce soir, il n’a pas marqué.",
-      "source": "Rugbyrama",
-      "url": "https://www.rugbyrama.fr/2026/12/27/top-14-stade-toulousain-juan-cruz-mallia-apres-neuf-mois-dabsence-je-commence-a-retrouver-mon-rythme-13721951.php",
-      "publishedAt": "2026-12-28T07:13:59.000Z",
-      "category": "presse",
-      "competition": "general",
-      "audioUrl": "https://images.rugbyrama.fr/api/v1/images/view/6b3193936220dd417c01d28e/standard/image.jpg?v=9",
-      "tags": [
-        "top14",
-        "infirmerie-discipline"
-      ]
-    },
-    {
       "id": "lequipe-rugby-PTcb0zOSuxFurf",
       "title": "« On avait un plan » : Le dernier braquage du Stade Français dans le derby et la fête gâchée du Racing pour les adieux à l'Arena",
       "summary": "Plus réaliste, le Stade Français a fait assez pour remporter son premier succès en déplacement cette saison et assez pour gâcher les adieux du Racing à l'Arena, dimanche.",
@@ -2568,34 +2671,6 @@
       ]
     },
     {
-      "id": "rugbyrama-xY7qXYvNPXC502",
-      "title": "XV de France - \"Choisir est toujours une souffrance\" : Marc Lièvremont explique comment construire une liste pour une Coupe du monde",
-      "summary": "Marc Lièvremont, consultant Canal+ et ancien sélectionneur des Bleus, revient sur l’un des exercices les plus délicats de sa carrière : choisir les hommes appelés pour la Coupe du monde 2011.",
-      "source": "Rugbyrama",
-      "url": "https://www.rugbyrama.fr/2026/12/28/xv-de-france-choisir-est-toujours-une-souffrance-marc-lievremont-explique-comment-construire-une-liste-pour-une-coupe-du-monde-13721872.php",
-      "publishedAt": "2026-12-28T05:01:02.000Z",
-      "category": "presse",
-      "competition": "general",
-      "audioUrl": "https://images.rugbyrama.fr/api/v1/images/view/6b317598a7576bb6c70e634e/standard/image.jpg?v=5",
-      "tags": [
-        "france"
-      ]
-    },
-    {
-      "id": "rugbyrama-b1FvzQ64Z4HuBc",
-      "title": "Top 14 - Les notes de Toulouse-Toulon : Julien Marchand a montré la voie, Zach Mercer a déraillé",
-      "summary": "Si les Toulousains l'ont emporté contre Toulon, avec un bonus offensif à la clé, ils peuvent en partie remercier Julien Marchand et Célian Pouzelgues, tous deux auteurs d'un doublé. En face, Zack Mercer fut coupable...",
-      "source": "Rugbyrama",
-      "url": "https://www.rugbyrama.fr/2026/12/27/top-14-les-notes-de-toulouse-toulon-julien-marchand-a-montre-la-voie-zach-mercer-a-deraille-13721916.php",
-      "publishedAt": "2026-12-27T23:52:08.000Z",
-      "category": "presse",
-      "competition": "general",
-      "audioUrl": "https://images.rugbyrama.fr/api/v1/images/view/6b31894a062b6213370543ea/standard/image.jpg?v=4",
-      "tags": [
-        "top14"
-      ]
-    },
-    {
       "id": "rmc-rugby-CEUwdttUrDa2Es",
       "title": "Laclayat, Bochaton, Marchand... l'équipe-type de la 13e journée de Top 14",
       "summary": "Comme après chaque week-end de Top 14, RMC Sport salue les meilleures prestations des matchs écoulés. Voici l'équipe-type de la 13e journée du championnat de France de rugby, marquée par les performances de Toulouse ou de l'UBB, ainsi que par la victoire du Stade Français dans le derby francilien.",
@@ -2605,20 +2680,6 @@
       "category": "presse",
       "competition": "general",
       "audioUrl": "https://io-fsly-bfmtv.cdn.nextradiotv.com/qJLTCQmOE2zdMHm3eOrr3roR9XE=/0x107:2048x1259/800x0/images/Pierre-Bochaton-avant-le-match-de-l-UBB-27-decembre-2026-2407767.jpg",
-      "tags": [
-        "top14"
-      ]
-    },
-    {
-      "id": "rugbyrama-CHhLi2QPZIpo1S",
-      "title": "Top 14 - \"Nous ne pouvons pas passer à côté d’un autre rendez-vous\" : Toulouse s’est sorti d’une pente glissante en battant Toulon",
-      "summary": "Même si les Stadistes ont dû se montrer plus patients qu’espéré dans des conditions climatiques difficiles, ils ont assuré un précieux succès bonifié.",
-      "source": "Rugbyrama",
-      "url": "https://www.rugbyrama.fr/2026/12/27/top-14-nous-ne-pouvons-pas-passer-a-cote-dun-autre-rendez-vous-toulouse-sest-sorti-dune-pente-glissante-en-battant-toulon-13721977.php",
-      "publishedAt": "2026-12-27T22:24:55.000Z",
-      "category": "presse",
-      "competition": "general",
-      "audioUrl": "https://images.rugbyrama.fr/api/v1/images/view/6b318f4320c37ccbca02dfce/standard/image.jpg?v=4",
       "tags": [
         "top14"
       ]
@@ -2728,20 +2789,6 @@
       ]
     },
     {
-      "id": "rugbyrama-0L_Rhl8j9C8Dbn",
-      "title": "Top 14 - \"On va avoir deux finales contre Castres et Perpignan\" : Simon Augry et les Vannetais croient plus que jamais à la douzième place après le succès contre La Rochelle",
-      "summary": "Pas mal pour un retour à la compétition pour le flanker de Vannes Simon Augry : un genou qui tient, la victoire, le RCV n’est plus relégable à la mi-saison et regarde plus que jamais devant.",
-      "source": "Rugbyrama",
-      "url": "https://www.rugbyrama.fr/2026/12/27/top-14-on-va-avoir-deux-finales-contre-castres-et-perpignan-simon-augry-et-les-vannetais-croient-plus-que-jamais-a-la-douzieme-place-apres-le-succes-13721901.php",
-      "publishedAt": "2026-12-27T19:38:30.000Z",
-      "category": "presse",
-      "competition": "general",
-      "audioUrl": "https://images.rugbyrama.fr/api/v1/images/view/6b316854ae9b72cd550c61f0/standard/image.jpg?v=6",
-      "tags": [
-        "top14"
-      ]
-    },
-    {
       "id": "lequipe-rugby-I9D61rHRSS9xQd",
       "title": "« Off contre Castres, on contre Vannes » : le manager rochelais Ronan O'Gara relativise la défaite de ses joueurs à Vannes",
       "summary": "Dépité par l'attitude de son équipe la semaine dernière, Ronan O'Gara a apprécié, malgré la défaite, la réaction de ses joueurs face à Vannes (30-32).",
@@ -2833,6 +2880,20 @@
       ]
     },
     {
+      "id": "rmc-rugby-pg0co13wItFteY",
+      "title": "RC Toulonnais",
+      "summary": "Club phare du rugby français dans les années 1980 et au début des années 1990, le Rugby Club Toulonnais a ensuite connu des années de galère, avant de retrouver l’élite à la fin des années 2000. Depuis, le club du charismatique président Mourad Boudjellal a retrouvé sa place au sommet du rugby tricolore et même européen, avec une double victoire en H Cup (2013 et 2014) et le doublé Top 14-Coupe d’Europe la saison der",
+      "source": "RMC Sport Rugby",
+      "url": "https://rmcsport.bfmtv.com/rugby/rc-toulonnais_DN-201503070179.html",
+      "publishedAt": "2026-12-27T16:39:41.000Z",
+      "category": "presse",
+      "competition": "general",
+      "audioUrl": "https://io-fsly-bfmtv.cdn.nextradiotv.com/BQ_IY3aAVGU3Paei4Ic5o7CE3ng=/0x75:800x525/800x0/images/-675468.jpg",
+      "tags": [
+        "top14"
+      ]
+    },
+    {
       "id": "rmc-rugby-NsUBLc43wk_0-Y",
       "title": "Stade Toulousain",
       "summary": "Le Stade Toulousain est le club de rugby de Toulouse et évolue en Top 14, première division du championnat de France. Il a remporté 25 fois le Bouclier de Brennus, qui marque le titre de champion de France, et six fois la Champions Cup, la plus prestigieuse des coupes d'Europe. Le stade où évolue le club est Ernest-Wallon. Ugo Mola entraîne le club depuis 2015 et son joueur phare est Antoine Dupont.",
@@ -2845,20 +2906,6 @@
       "tags": [
         "top14",
         "europe"
-      ]
-    },
-    {
-      "id": "rmc-rugby-pg0co13wItFteY",
-      "title": "RC Toulonnais",
-      "summary": "Club phare du rugby français dans les années 1980 et au début des années 1990, le Rugby Club Toulonnais a ensuite connu des années de galère, avant de retrouver l’élite à la fin des années 2000. Depuis, le club du charismatique président Mourad Boudjellal a retrouvé sa place au sommet du rugby tricolore et même européen, avec une double victoire en H Cup (2013 et 2014) et le doublé Top 14-Coupe d’Europe la saison der",
-      "source": "RMC Sport Rugby",
-      "url": "https://rmcsport.bfmtv.com/rugby/rc-toulonnais_DN-201503070179.html",
-      "publishedAt": "2026-12-27T16:39:41.000Z",
-      "category": "presse",
-      "competition": "general",
-      "audioUrl": "https://io-fsly-bfmtv.cdn.nextradiotv.com/BQ_IY3aAVGU3Paei4Ic5o7CE3ng=/0x75:800x525/800x0/images/-675468.jpg",
-      "tags": [
-        "top14"
       ]
     },
     {
@@ -2900,58 +2947,6 @@
       "competition": "general",
       "audioUrl": "https://io-fsly-bfmtv.cdn.nextradiotv.com/kMZhQC08azHs7n9wSzCnvybQkXM=/0x65:1600x965/800x0/images/-879398.jpg",
       "tags": []
-    },
-    {
-      "id": "lequipe-rugby-K0ELkwnf-n2UVT",
-      "title": "« Ils donnent tout sitôt qu'on les aligne » : Laporte, Jolmès et Parrou, trois Palois de l'ombre qui brillent dès qu'on fait appel à eux",
-      "summary": "S'ils ne sont pas des titulaires assurés, les Palois Clément Laporte, Thomas Jolmès et Hugo Parrou enchaînent actuellement les très bonnes performances. Ils seront là contre l'ASM pour assurer le rythme de la Section, ce dimanche (14 heures).",
-      "source": "L'Équipe Rugby",
-      "url": "https://www.lequipe.fr/Rugby/Article/-ils-donnent-tout-sitot-qu-on-les-aligne-laporte-jolmes-et-parrou-trois-palois-de-l-ombre-qui-brillent-des-qu-on-fait-appel-a-eux/1753275#at_medium=RSS_feeds",
-      "publishedAt": "2026-12-27T12:37:00.000Z",
-      "category": "presse",
-      "competition": "general",
-      "audioUrl": "https://medias.lequipe.fr/img-photo-jpg/clement-laporte-thomas-jolmes-et-hugo-parrou-de-gauche-a-droite-auront-leur-carte-a-jouer-ce-dimanche-apres-midi-face-a-clermont-pierre-costabadie-franck-faugere-et-alain-mounic-icon-sport-et-l-equipe/1500000002691566/0:0,1500:1000-828-552-75/524ca.jpg",
-      "tags": []
-    },
-    {
-      "id": "lequipe-rugby-n1_qW5pDyEH7RQ",
-      "title": "La Section Paloise a-t-elle franchi un cap ?",
-      "summary": "",
-      "source": "L'Équipe Rugby",
-      "url": "https://www.lequipe.fr/collection/podcasts/serie/crunch/#at_medium=RSS_feeds",
-      "publishedAt": "2026-12-27T08:43:00.000Z",
-      "category": "presse",
-      "competition": "general",
-      "audioUrl": "https://medias.lequipe.fr/img-photo-png/-/1500000000833469/0-828-552-75/0cb67.png",
-      "tags": []
-    },
-    {
-      "id": "lequipe-rugby-wWBCeKdY06Dzkr",
-      "title": "« Il ne s'embarrasse pas avec des notions de séduction ou de communication artificielle » : Christophe Laussucq, l'« expert qui va droit au but » et tente de relancer Castres",
-      "summary": "Ancien demi de mêlée au tempérament affirmé et à la franchise déroutante, Christophe Laussucq entraîne Castres depuis un mois avec l'objectif de maintenir en Top 14 le club tarnais, qui reçoit l'UBB ce dimanche (16 heures). Ex-coéquipiers et dirigeants dressent le portrait d'un personnage entier.",
-      "source": "L'Équipe Rugby",
-      "url": "https://www.lequipe.fr/Rugby/Article/-il-ne-s-embarrasse-pas-avec-des-notions-de-seduction-ou-de-communication-artificielle-christophe-laussucq-l-expert-qui-va-droit-au-but-et-tente-de-relancer-castres/1753261#at_medium=RSS_feeds",
-      "publishedAt": "2026-12-27T07:30:00.000Z",
-      "category": "presse",
-      "competition": "general",
-      "audioUrl": "https://medias.lequipe.fr/img-photo-jpg/christophe-laussucq-le-19-decembre-a-la-rochelle-ou-castres-s-est-impose-25-12-quittant-ainsi-la-derniere-place-du-classement-de-top-14-l-cousin-icon-sport/1500000002691724/0:688,2000:2021-828-552-75/30d44.jpg",
-      "tags": [
-        "top14"
-      ]
-    },
-    {
-      "id": "lequipe-rugby-fT-SNx4k9LjcoC",
-      "title": "À quelle heure et sur quelle chaîne voir Stade Toulousain - Toulon en Top 14 ?",
-      "summary": "Pour le compte de la treizième journée de Top 14, le Stade Toulousain reçoit le RC Toulon dimanche. Retrouvez ici toutes les informations concernant la rencontre.",
-      "source": "L'Équipe Rugby",
-      "url": "https://www.lequipe.fr/Rugby/Actualites/A-quelle-heure-et-sur-quelle-chaine-voir-stade-toulousain-toulon-en-top-14/1752867#at_medium=RSS_feeds",
-      "publishedAt": "2026-12-27T07:20:00.000Z",
-      "category": "presse",
-      "competition": "general",
-      "audioUrl": "https://medias.lequipe.fr/img-photo-jpg/peato-mauvaka-et-toulouse-s-etaient-largement-imposes-51-27-lors-de-leur-dernier-match-contre-toulon-le-9-mai-a-mounic-l-equipe/1500000002690588/0:0,1999:1332-828-552-75/7fd14.jpg",
-      "tags": [
-        "top14"
-      ]
     }
   ]
 }

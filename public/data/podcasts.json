@@ -1,6 +1,17 @@
 {
-  "updatedAt": "2027-01-01T16:37:25.951Z",
+  "updatedAt": "2027-01-01T18:28:12.326Z",
   "audio": [
+    {
+      "id": "podcast-itunes-1085539213-iOfbJKY3u4NkrT",
+      "title": "Apéro des Potos - J14 : Clermont veut rebondir, Lyon veut confirmer",
+      "showName": "Entre les potos",
+      "description": "Ca y est, 2027 est là ! Une année particulière pour les amateurs de rugby que nous sommes puisqu'elle verra peut-être nos Bleus être sacrés champions du monde pour la première fois. Mais pour cela il nous faudra patienter quelques mois et nous délecter pour le moment de nos matches de Top 14. Championnat qui ne s’arrête pas en ces périodes de fêtes puisque la 14e journée va se dérouler ce week-end. Avec la promesse p",
+      "publishedAt": "2027-01-01T17:48:45.000Z",
+      "audioUrl": "https://altice.simplecastaudio.com/48de32ad-4fcd-49da-a555-8b5e0c368a34/episodes/fee093ee-7302-477a-a95b-cee2a7cb9daf/audio/128/default.mp3?aid=rss_feed&amp;awCollectionId=48de32ad-4fcd-49da-a555-8b5e0c368a34&amp;awEpisodeId=fee093ee-7302-477a-a95b-cee2a7cb9daf&amp;category=Sports%2CLeisure&amp;episode_published_at=2027-01-01T17%3A48%3A45&amp;episode_title=Ap%C3%A9ro+des+Potos+-+J14+%3A+Clermont+veut+rebondir%2C+Lyon+veut+confirmer&amp;feed=t6Y_nrDD&amp;network=&amp;podcast_title=Entre+les+potos",
+      "episodeUrl": "https://rmc.bfmtv.com/mediaplayer/podcast/direct-laporte/",
+      "imageUrl": "https://image.simplecastcdn.com/images/f7760fb4-fb04-4413-a2da-117e7a9f3a56/d227d030-8c60-4b87-8720-237afda7eda6/3000x3000/couv_podcast_elp_6.png?aid=rss_feed",
+      "duration": "00:27:47"
+    },
     {
       "id": "podcast-itunes-1085539213-iOfbJKY3u4NkrT",
       "title": "Top 14 : quel bilan à la mi-saison ?",
@@ -86,17 +97,6 @@
       "episodeUrl": "https://rmc.bfmtv.com/mediaplayer/podcast/direct-laporte/",
       "imageUrl": "https://image.simplecastcdn.com/images/f7760fb4-fb04-4413-a2da-117e7a9f3a56/fd84f68a-42c1-4854-8f33-f672b8a4d75e/3000x3000/couv_podcast_elp_3.png?aid=rss_feed",
       "duration": "00:12:13"
-    },
-    {
-      "id": "podcast-itunes-1085539213-iOfbJKY3u4NkrT",
-      "title": "Apéro des Potos - J12 : le show au Stade de France pour le Clasico avant LE choc entre l'UBB et Pau",
-      "showName": "Entre les potos",
-      "description": "De gros matches au programme de cette 12e journée de Top 14, à commencer par un show qui aura lieu au Stade de France samedi soir pour le classique du rugby Stade Français-Toulouse ! Près de 60 000 personnes attendues à Saint-Denis pour renouer avec les soirs de fêtes du Stade Français, 12 ans après le dernier match délocalisé dans l'antre des Bleus. Et évidemment LE choc de cette 12e journée : UBB-Pau ! Une rencontr",
-      "publishedAt": "2026-12-18T18:48:22.000Z",
-      "audioUrl": "https://altice.simplecastaudio.com/48de32ad-4fcd-49da-a555-8b5e0c368a34/episodes/573b8489-7111-4075-a6a0-8013fd9df76b/audio/128/default.mp3?aid=rss_feed&amp;awCollectionId=48de32ad-4fcd-49da-a555-8b5e0c368a34&amp;awEpisodeId=573b8489-7111-4075-a6a0-8013fd9df76b&amp;category=Sports%2CLeisure&amp;episode_published_at=2026-12-18T18%3A48%3A22&amp;episode_title=Ap%C3%A9ro+des+Potos+-+J12+%3A+le+show+au+Stade+de+France+pour+le+Clasico+avant+LE+choc+entre+l%27UBB+et+Pau&amp;feed=t6Y_nrDD&amp;network=&amp;podcast_title=Entre+les+potos",
-      "episodeUrl": "https://rmc.bfmtv.com/mediaplayer/podcast/direct-laporte/",
-      "imageUrl": "https://image.simplecastcdn.com/images/f7760fb4-fb04-4413-a2da-117e7a9f3a56/85ff2899-dad2-4de7-987c-fd52a0ca5477/3000x3000/couv_podcast_elp_2.png?aid=rss_feed",
-      "duration": "00:43:42"
     },
     {
       "id": "podcast-itunes-1704572960-LXfZ60dOMzrj9e",
