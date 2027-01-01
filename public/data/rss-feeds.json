@@ -1,6 +1,122 @@
 {
-  "updatedAt": "2027-01-01T18:28:12.326Z",
+  "updatedAt": "2027-01-01T20:27:39.947Z",
   "articles": [
+    {
+      "id": "sudouest-rugby-9Oqsycwnpv1eZK",
+      "title": "Aviron Bayonnais : Jean-Dauger, cette terre hostile pour le Stade Toulousain",
+      "summary": "Pour mettre fin à leur série de quatre revers consécutifs face à l’Aviron Bayonnais dans son stade, les Toulousains, en difficulté à l’extérieur ces dernières semaines, veulent notamment soigner leur entame",
+      "source": "Sud Ouest Rugby",
+      "url": "https://www.sudouest.fr/sport/rugby/aviron-bayonnais/aviron-bayonnais-jean-dauger-cette-terre-hostile-pour-le-stade-toulousain-32082846.php",
+      "publishedAt": "2027-01-01T19:25:12.000Z",
+      "category": "presse-regionale",
+      "competition": "general",
+      "tags": []
+    },
+    {
+      "id": "sudouest-rugby-5Y7L9DpmrPR9xP",
+      "title": "Top 14 : le Stade Rochelais, « sous pression », reçoit une Section Paloise particulièrement vigilante",
+      "summary": "Lourdement handicapés par leur indiscipline, les Maritimes savent qu’ils n’existeront pas, ce samedi (14 h 30), avant de l’avoir réglée. Les Béarnais, eux, redoutent la réaction des Rochelais à domicile",
+      "source": "Sud Ouest Rugby",
+      "url": "https://www.sudouest.fr/sport/rugby/top14/top-14-le-stade-rochelais-sous-pression-recoit-une-section-paloise-particulierement-vigilante-32082673.php",
+      "publishedAt": "2027-01-01T19:15:55.000Z",
+      "category": "presse-regionale",
+      "competition": "general",
+      "tags": [
+        "top14"
+      ]
+    },
+    {
+      "id": "sudouest-landes-vri5cDzf75C_mA",
+      "title": "Tempête Éric dans les Landes : le nord-ouest du département a été le plus touché",
+      "summary": "Les Landes ont été placées en vigilance rouge pluies et inondations à 18 heures, ce vendredi 1er janvier jusqu’à ce samedi 8 heures",
+      "source": "Sud Ouest Landes",
+      "url": "https://www.sudouest.fr/landes/tempete-eric-dans-les-landes-le-nord-ouest-du-departement-a-ete-le-plus-touche-32081212.php",
+      "publishedAt": "2027-01-01T19:12:46.000Z",
+      "category": "presse-locale",
+      "competition": "general",
+      "clubSlug": "stade-montois",
+      "tags": []
+    },
+    {
+      "id": "lequipe-rugby-9HVGhoEQEHcfJB",
+      "title": "Clément Fontaine, l'ancien joueur de Nationale qui cherche un club... sur LinkedIn : « Ça ne vous tombe pas dessus tout seul, il faut mettre son ego de côté »",
+      "summary": "Clément Fontaine, 33 ans, ancien deuxième-ligne à l'US Carcassonne et rugbyman professionnel depuis onze ans, cherche un club. Il a notamment recours au réseau professionnel LinkedIn pour trouver.",
+      "source": "L'Équipe Rugby",
+      "url": "https://www.lequipe.fr/Rugby/Actualites/Clement-fontaine-l-ancien-joueur-de-nationale-qui-cherche-un-club-sur-linkedin-ca-ne-vous-tombe-pas-dessus-tout-seul-il-faut-mettre-son-ego-de-cote/1754090#at_medium=RSS_feeds",
+      "publishedAt": "2027-01-01T19:02:00.000Z",
+      "category": "presse",
+      "competition": "general",
+      "audioUrl": "https://medias.lequipe.fr/img-photo-jpg/clement-fontaine-avec-le-maillot-de-carcassonne-dr/1500000002693664/81:54,1438:959-828-552-75/7ba7c.jpg",
+      "tags": []
+    },
+    {
+      "id": "sudouest-landes-Ilq7SImSj9ZOro",
+      "title": "Landes. « Il faudrait un ouragan pour nous arrêter » : le lac d’Hossegor pris d’assaut pour le bain du Nouvel An malgré la tempête Éric",
+      "summary": "Une centaine de baigneurs se sont retrouvés sur la plage des Chênes-Lièges ce 1er janvier. En raison de la forte houle dans l’océan, les Marsouins ont été rejoints cette année par le Cercle des nageurs",
+      "source": "Sud Ouest Landes",
+      "url": "https://www.sudouest.fr/landes/soorts-hossegor/landes-il-faudrait-un-ouragan-pour-nous-arreter-le-lac-d-hossegor-pris-d-assaut-pour-le-bain-du-nouvel-an-malgre-la-tempete-eric-32081089.php",
+      "publishedAt": "2027-01-01T19:00:00.000Z",
+      "category": "presse-locale",
+      "competition": "general",
+      "clubSlug": "stade-montois",
+      "tags": [
+        "transferts"
+      ]
+    },
+    {
+      "id": "ladepeche-rugby-gIkiiIjnpvArVm",
+      "title": "Stade Toulousain : une charnière Graou-Mallia, Marchand capitaine, Willis sur le banc... Découvrez la composition des \"rouge et noir\" pour défier Bayonne à Jean-Dauger",
+      "summary": "À Bayonne ce samedi 2 janvier, à l'occasion de la 14e journée de Top 14 (21 heures, sur Canal+), les Toulousains se présenteront face à l'Aviron avec une équipe mêlant jeunesse et expérience.",
+      "source": "La Dépêche Rugby XV",
+      "url": "https://www.ladepeche.fr/2027/01/01/stade-toulousain-une-charniere-graou-mallia-marchand-capitaine-willis-sur-le-banc-decouvrez-la-composition-des-rouge-et-noir-pour-defier-bayonne-a-13727452.php",
+      "publishedAt": "2027-01-01T18:59:51.000Z",
+      "category": "presse-regionale",
+      "competition": "general",
+      "audioUrl": "https://images.ladepeche.fr/api/v1/images/view/6b37de442aace8707c002b22/standard/image.jpg?v=1",
+      "tags": [
+        "top14"
+      ]
+    },
+    {
+      "id": "rugbyrama-F3MTKtAQ5wTRzA",
+      "title": "Pro D2 - \"Qualifier Nice de mercenaire, c'est un peu facile, je trouve\" : Étienne Falgoux se livre sur son départ de Clermont et son arrivée à Nissa Rugby",
+      "summary": "Étienne Falgoux en rigole : jamais, à Clermont, il n'aurait pu se promener en short et en tee-shirt au mois de décembre. Assis au soleil, le pilier gauche international français (trois capes) s'est confié sur son...",
+      "source": "Rugbyrama",
+      "url": "https://www.rugbyrama.fr/2027/01/01/pro-d2-qualifier-nice-de-mercenaire-cest-un-peu-facile-je-trouve-etienne-falgoux-se-livre-sur-son-depart-de-clermont-et-son-arrivee-a-nissa-rugby-13718795.php",
+      "publishedAt": "2027-01-01T18:56:02.000Z",
+      "category": "presse",
+      "competition": "general",
+      "audioUrl": "https://images.rugbyrama.fr/api/v1/images/view/6b379a6c96feacb31601c2a5/standard/image.jpg?v=3",
+      "tags": [
+        "prod2"
+      ]
+    },
+    {
+      "id": "sudouest-landes-sQLT4Tdp66fO9O",
+      "title": "Dax : un week-end pour célébrer les 20 ans du mouvement des Enfants de Don Quichotte",
+      "summary": "Dès ce samedi 2 janvier midi, le Droit au logement organise à Dax un week-end anniversaire pour célébrer les 20 ans du mouvement. Au programme, stand d’informations, vidéoprojection et concerts",
+      "source": "Sud Ouest Landes",
+      "url": "https://www.sudouest.fr/societe/logement/dax-un-week-end-pour-celebrer-les-20-ans-du-mouvement-des-enfants-de-don-quichotte-32082300.php",
+      "publishedAt": "2027-01-01T18:34:53.000Z",
+      "category": "presse-locale",
+      "competition": "general",
+      "clubSlug": "stade-montois",
+      "tags": []
+    },
+    {
+      "id": "lequipe-rugby-BnWp7sqHooZ0jx",
+      "title": "Un Irlandais pour sauver Castres, des Catalans fanny en Gironde, Capilla de retour face à ses futurs coéquipiers : tout ce qu'il faut savoir sur la 14e journée de Top 14",
+      "summary": "Place à 2027 et à la phase retour du Top 14. Le leader palois se sait attendu à La Rochelle samedi (14h30), alors que les quatre derniers du classement vont poursuivre leur lutte à distance pour le maintien en déplacement.",
+      "source": "L'Équipe Rugby",
+      "url": "https://www.lequipe.fr/Rugby/Actualites/Un-irlandais-pour-sauver-castres-des-catalans-fanny-en-gironde-capilla-de-retour-face-a-ses-futurs-coequipiers-tout-ce-qu-il-faut-savoir-sur-la-14e-journee-de-top-14/1754184#at_medium=RSS_feeds",
+      "publishedAt": "2027-01-01T18:30:00.000Z",
+      "category": "presse",
+      "competition": "general",
+      "audioUrl": "https://medias.lequipe.fr/img-photo-jpg/les-palois-seront-attendus-autour-de-joe-simmonds-emilien-gailleton-et-theo-attisogbe-samedi-a-la-rochelle-a-mounic-l-equipe/1500000002693911/0:0,2000:1333-828-552-75/fbb54.jpg",
+      "tags": [
+        "top14"
+      ]
+    },
     {
       "id": "rugbyrama-KiyNuuqWIzbuHo",
       "title": "Top 14 - Les compositions d'UBB - Perpignan : Matthieu Jalibert capitaine, Posolo Tuilagi remplaçant",
@@ -48,7 +164,7 @@
       "publishedAt": "2027-01-01T17:55:00.000Z",
       "category": "presse",
       "competition": "general",
-      "audioUrl": "https://medias.lequipe.fr/img-photo-jpg/louis-le-brun-sione-kalamafoni-lucas-velarte-et-maxime-baudonne-a-dimou-icon-sport-v-joly-presse-sports-a-mounic-et-f-faugere-l-equipe/1500000002693890/0:0,1500:1000-828-552-75/07e20.jpg",
+      "audioUrl": "https://medias.lequipe.fr/img-photo-jpg/louis-le-brun-simon-augry-lucas-velarte-et-maxime-baudonne-n-barange-et-a-dimou-icon-sport-f-faugere-et-j-b-autissier-l-equipe/1500000002693900/0:0,1500:1000-828-552-75/f93dc.jpg",
       "tags": [
         "top14"
       ]
@@ -75,20 +191,6 @@
       "category": "presse-regionale",
       "competition": "general",
       "tags": []
-    },
-    {
-      "id": "ladepeche-rugby-gIkiiIjnpvArVm",
-      "title": "Stade Toulousain : une charnière Graou-Mallia, Marchand capitaine, Willis sur le banc... Découvrez la composition des \"rouge et noir\" pour défier Bayonne à Jean-Dauger",
-      "summary": "À Bayonne ce samedi 2 janvier, à l'occasion de la 14e journée de Top 14 (21 heures, sur Canal+), les Toulousains se présenteront face à l'Aviron avec une équipe mêlant jeunesse et expérience.",
-      "source": "La Dépêche Rugby XV",
-      "url": "https://www.ladepeche.fr/2027/01/01/stade-toulousain-une-charniere-graou-mallia-marchand-capitaine-willis-sur-le-banc-decouvrez-la-composition-des-rouge-et-noir-pour-defier-bayonne-a-13727452.php",
-      "publishedAt": "2027-01-01T17:41:40.000Z",
-      "category": "presse-regionale",
-      "competition": "general",
-      "audioUrl": "https://images.ladepeche.fr/api/v1/images/view/6b37de442aace8707c002b22/standard/image.jpg?v=1",
-      "tags": [
-        "top14"
-      ]
     },
     {
       "id": "ladepeche-rugby-7ywG39QP4HI0ub",
@@ -334,7 +436,7 @@
     },
     {
       "id": "sudouest-landes-uBoLFGQMuRTuYo",
-      "title": "Tempête Éric dans les Landes : un épisode pluvieux exceptionnel et des rafales de vent à 115 km/h à Biscarrosse",
+      "title": "Vidéo. Tempête Éric dans les Landes : un épisode pluvieux exceptionnel et des rafales de vent à 115 km/h à Biscarrosse",
       "summary": "Ce sont les deux tiers du nord des Landes qui sont particulièrement touchés par les précipitations. Ce vendredi 1er janvier après-midi, aucun dégât majeur n’est à déplorer. Deux routes ont été coupées",
       "source": "Sud Ouest Landes",
       "url": "https://www.sudouest.fr/landes/biscarrosse/tempete-eric-dans-les-landes-un-episode-pluvieux-exceptionnel-et-des-rafales-de-vent-a-115-km-h-a-biscarrosse-32080572.php",
@@ -478,18 +580,6 @@
       "tags": [
         "top14"
       ]
-    },
-    {
-      "id": "lequipe-rugby-9HVGhoEQEHcfJB",
-      "title": "Clément Fontaine, l'ancien joueur de Nationale qui cherche un club... sur LinkedIn : « Ça ne vous tombe pas dessus tout seul, il faut mettre son ego de côté »",
-      "summary": "Clément Fontaine, 33 ans, ancien deuxième-ligne à l'US Carcassonne et rugbyman professionnel depuis onze ans, cherche un club. Il a notamment recours au réseau professionnel LinkedIn pour trouver.",
-      "source": "L'Équipe Rugby",
-      "url": "https://www.lequipe.fr/Rugby/Actualites/Clement-fontaine-l-ancien-joueur-de-nationale-qui-cherche-un-club-sur-linkedin-ca-ne-vous-tombe-pas-dessus-tout-seul-il-faut-mettre-son-ego-de-cote/1754090#at_medium=RSS_feeds",
-      "publishedAt": "2027-01-01T13:45:00.000Z",
-      "category": "presse",
-      "competition": "general",
-      "audioUrl": "https://medias.lequipe.fr/img-photo-jpg/clement-fontaine-avec-le-maillot-de-carcassonne-dr/1500000002693664/81:54,1438:959-828-552-75/7ba7c.jpg",
-      "tags": []
     },
     {
       "id": "sudouest-rugby-yHHY90K-gjAIWX",
@@ -996,42 +1086,6 @@
       "tags": []
     },
     {
-      "id": "sudouest-landes-Vz7-G_Z-LakilF",
-      "title": "Sarraziet : quand le maire écrit la petite et la grande histoire de sa commune",
-      "summary": "Ancien journaliste, le maire de Sarraziet, Jean-Louis Gaillard, a mené des recherches durant trois ans pour rédiger une monographie sur son village",
-      "source": "Sud Ouest Landes",
-      "url": "https://www.sudouest.fr/landes/sarraziet/sarraziet-quand-le-maire-ecrit-la-petite-et-la-grande-histoire-de-sa-commune-32057738.php",
-      "publishedAt": "2026-12-31T16:30:00.000Z",
-      "category": "presse-locale",
-      "competition": "general",
-      "clubSlug": "stade-montois",
-      "tags": []
-    },
-    {
-      "id": "sudouest-landes-YVfdf5H7tUE7Mo",
-      "title": "Le Récap Landes : les 5 infos à retenir ce jeudi 31 décembre 2026",
-      "summary": "Retrouvez Le Récap de 17 h 30, les 5 infos à retenir dans votre département",
-      "source": "Sud Ouest Landes",
-      "url": "https://www.sudouest.fr/redaction/rendez-vous-sud-ouest/le-recap-landes-les-5-infos-a-retenir-ce-jeudi-31-decembre-2026-32073671.php",
-      "publishedAt": "2026-12-31T16:28:42.000Z",
-      "category": "presse-locale",
-      "competition": "general",
-      "clubSlug": "stade-montois",
-      "tags": []
-    },
-    {
-      "id": "sudouest-landes-VkbQ2v75N1b_pH",
-      "title": "Tempête Éric : Le Lot-et-Garonne placé en vigilance orange pluie inondation à partir du 1er janvier",
-      "summary": "Les cumuls de pluie pourront dépasser les 70 mm voire atteindre les 100 mm localement, le département est également placé en vigilance jaune vent",
-      "source": "Sud Ouest Landes",
-      "url": "https://www.sudouest.fr/environnement/meteo/intemperies/tempetes/tempete-eric-le-lot-et-garonne-place-en-vigilance-orange-pluie-inondation-a-partir-du-1er-janvier-32073593.php",
-      "publishedAt": "2026-12-31T16:20:22.000Z",
-      "category": "presse-locale",
-      "competition": "general",
-      "clubSlug": "stade-montois",
-      "tags": []
-    },
-    {
       "id": "rugbyrama-1a4qcaA-3gs4ly",
       "title": "Insolite - \"Justice pour Jordie !\" Sept ans après son expulsion, Barrett retrouve le stade de sa mésaventure",
       "summary": "En 2019, Jordie Barrett avait écopé de 24 heures d’interdiction de stade pour avoir terminé sa bière dans les tribunes du Melbourne Cricket Ground. Ce lundi, les supporters néo-zélandais lui ont rendu un hommage pour...",
@@ -1109,17 +1163,6 @@
       ]
     },
     {
-      "id": "sudouest-rugby-HLHj6vi-FqGvZz",
-      "title": "« Atteindre des objectifs inédits avec la Section » : Facundo Isa prolonge son bail à Pau de deux saisons supplémentaires",
-      "summary": "Arrivé il y a deux saisons, le n°8 argentin de 33 ans sera lié à la Section Paloise jusqu’en 2029",
-      "source": "Sud Ouest Rugby",
-      "url": "https://www.sudouest.fr/sport/rugby/section-paloise/top-14-facundo-isa-prolonge-son-bail-a-pau-de-deux-saisons-supplementaire-32071736.php",
-      "publishedAt": "2026-12-31T12:40:03.000Z",
-      "category": "presse-regionale",
-      "competition": "general",
-      "tags": []
-    },
-    {
       "id": "rugbyrama-tZ_oXlte_wELjv",
       "title": "Nationale. \"Carcassonne est à sa place\" assure, Joël Rey, manager de l'USC",
       "summary": "Le technicien revient sur la première partie de saison de son club. Avant la reprise face à Bourg-en-Bresse le 8 janvier, il s’attend à une phase retour pleine de surprises.",
@@ -1170,20 +1213,6 @@
       "competition": "general",
       "audioUrl": "https://images.rugbyrama.fr/api/v1/images/view/6b34c3ab5785349a13012eea/standard/image.jpg?v=1",
       "tags": []
-    },
-    {
-      "id": "sudouest-rugby-Si661xH3c30m6e",
-      "title": "Marta (Section Paloise), Avogadro (UBB), Bouju (Stade Rochelais)… : les révélations, à mi-parcours du Top 14",
-      "summary": "Chaque année, le Top 14 révèle de nouvelles pépites et cette saison 2026-2027 n’y a pas dérogé, au point pour certains d’être déjà convoqués par les Bleus, comme Avogadro l’ailier bordelais ou Deliance",
-      "source": "Sud Ouest Rugby",
-      "url": "https://www.sudouest.fr/sport/rugby/stade-rochelais/marta-section-paloise-avogadro-ubb-bouju-stade-rochelais-les-revelations-a-mi-parcours-du-top-14-32070583.php",
-      "publishedAt": "2026-12-31T11:30:00.000Z",
-      "category": "presse-regionale",
-      "competition": "general",
-      "tags": [
-        "top14",
-        "france"
-      ]
     },
     {
       "id": "lequipe-rugby-acqtgILi-_59UR",
@@ -1898,20 +1927,6 @@
       "tags": []
     },
     {
-      "id": "rmc-rugby-mQmhI7md6KngzZ",
-      "title": "Matthieu Jalibert",
-      "summary": "Matthieu Jalibert est né le 6 novembre 1998 à Saint-Germain-en-Laye. Il est rugbymen international français de rugby à XV et peut évoluer en demi d’ouverture et en arrière. Joueur de l’Union Bordeaux Bègles, son premier tournoi avec les Bleus est le tournoi des six nations en 2018.",
-      "source": "RMC Sport Rugby",
-      "url": "https://rmcsport.bfmtv.com/rugby/matthieu-jalibert_DN-202108310599.html",
-      "publishedAt": "2026-12-29T16:20:16.000Z",
-      "category": "presse",
-      "competition": "general",
-      "audioUrl": "https://io-fsly-bfmtv.cdn.nextradiotv.com/R_Hzj-_WCUgyrhgkYPhr4QQc-Xo=/0x40:768x472/800x0/images/L-ouvreur-du-XV-de-France-Matthieu-Jalibert-contre-l-Argentine-au-Stade-de-France-le-6-novembre-2021-1165244.jpg",
-      "tags": [
-        "france"
-      ]
-    },
-    {
       "id": "rmc-rugby-JAqZt2RPuCOCyf",
       "title": "\"J'étais limite en dépression\": les confessions poignantes de Jalibert sur l'après-Coupe du monde 2023",
       "summary": "Trois ans après le quart de finale de Coupe du monde perdu face à l'Afrique du Sud, Matthieu Jalibert est revenu sur cette élimination et sur la façon dont il a géré la déception, dans le podcast Joli Mindset. L'ouvreur de l'Union Bordeaux-Bègles, 28 ans, assure que c'était le moment le plus difficile de sa carrière avec le XV de France ou en club.",
@@ -1921,6 +1936,20 @@
       "category": "presse",
       "competition": "general",
       "audioUrl": "https://io-fsly-bfmtv.cdn.nextradiotv.com/GTtfhbsYC2Ou3u8PZN7wxsXa3S4=/0x106:2048x1258/800x0/images/Matthieu-Jalibert-avec-le-XV-de-France-contre-le-Japon-en-juillet-2026-2365895.jpg",
+      "tags": [
+        "france"
+      ]
+    },
+    {
+      "id": "rmc-rugby-mQmhI7md6KngzZ",
+      "title": "Matthieu Jalibert",
+      "summary": "Matthieu Jalibert est né le 6 novembre 1998 à Saint-Germain-en-Laye. Il est rugbymen international français de rugby à XV et peut évoluer en demi d’ouverture et en arrière. Joueur de l’Union Bordeaux Bègles, son premier tournoi avec les Bleus est le tournoi des six nations en 2018.",
+      "source": "RMC Sport Rugby",
+      "url": "https://rmcsport.bfmtv.com/rugby/matthieu-jalibert_DN-202108310599.html",
+      "publishedAt": "2026-12-29T16:20:16.000Z",
+      "category": "presse",
+      "competition": "general",
+      "audioUrl": "https://io-fsly-bfmtv.cdn.nextradiotv.com/R_Hzj-_WCUgyrhgkYPhr4QQc-Xo=/0x40:768x472/800x0/images/L-ouvreur-du-XV-de-France-Matthieu-Jalibert-contre-l-Argentine-au-Stade-de-France-le-6-novembre-2021-1165244.jpg",
       "tags": [
         "france"
       ]
@@ -2657,20 +2686,6 @@
       ]
     },
     {
-      "id": "rugbyrama--y6f_9Sgwc3SEH",
-      "title": "XV de France - François Cros, Anthony Jelonch, Esteban Capilla, Lenni Nouchi ou encore Charles Ollivon... Beaucoup de talents pour peu d’élus en troisième ligne...",
-      "summary": "Si Jelonch, Cros et Jegou font quasiment l’unanimité, la troisième ligne demeure le secteur où nos suffrages se sont le plus dispersés.",
-      "source": "Rugbyrama",
-      "url": "https://www.rugbyrama.fr/2026/12/28/xv-de-france-francois-cros-anthony-jelonch-esteban-capilla-lenni-nouchi-ou-encore-charles-ollivon-beaucoup-de-talents-pour-peu-delus-en-troisieme-13721874.php",
-      "publishedAt": "2026-12-28T05:01:03.000Z",
-      "category": "presse",
-      "competition": "general",
-      "audioUrl": "https://images.rugbyrama.fr/api/v1/images/view/6b315d8c56983db08700832e/standard/image.jpg?v=3",
-      "tags": [
-        "france"
-      ]
-    },
-    {
       "id": "rmc-rugby-CEUwdttUrDa2Es",
       "title": "Laclayat, Bochaton, Marchand... l'équipe-type de la 13e journée de Top 14",
       "summary": "Comme après chaque week-end de Top 14, RMC Sport salue les meilleures prestations des matchs écoulés. Voici l'équipe-type de la 13e journée du championnat de France de rugby, marquée par les performances de Toulouse ou de l'UBB, ainsi que par la victoire du Stade Français dans le derby francilien.",
@@ -2880,20 +2895,6 @@
       ]
     },
     {
-      "id": "rmc-rugby-pg0co13wItFteY",
-      "title": "RC Toulonnais",
-      "summary": "Club phare du rugby français dans les années 1980 et au début des années 1990, le Rugby Club Toulonnais a ensuite connu des années de galère, avant de retrouver l’élite à la fin des années 2000. Depuis, le club du charismatique président Mourad Boudjellal a retrouvé sa place au sommet du rugby tricolore et même européen, avec une double victoire en H Cup (2013 et 2014) et le doublé Top 14-Coupe d’Europe la saison der",
-      "source": "RMC Sport Rugby",
-      "url": "https://rmcsport.bfmtv.com/rugby/rc-toulonnais_DN-201503070179.html",
-      "publishedAt": "2026-12-27T16:39:41.000Z",
-      "category": "presse",
-      "competition": "general",
-      "audioUrl": "https://io-fsly-bfmtv.cdn.nextradiotv.com/BQ_IY3aAVGU3Paei4Ic5o7CE3ng=/0x75:800x525/800x0/images/-675468.jpg",
-      "tags": [
-        "top14"
-      ]
-    },
-    {
       "id": "rmc-rugby-NsUBLc43wk_0-Y",
       "title": "Stade Toulousain",
       "summary": "Le Stade Toulousain est le club de rugby de Toulouse et évolue en Top 14, première division du championnat de France. Il a remporté 25 fois le Bouclier de Brennus, qui marque le titre de champion de France, et six fois la Champions Cup, la plus prestigieuse des coupes d'Europe. Le stade où évolue le club est Ernest-Wallon. Ugo Mola entraîne le club depuis 2015 et son joueur phare est Antoine Dupont.",
@@ -2906,6 +2907,20 @@
       "tags": [
         "top14",
         "europe"
+      ]
+    },
+    {
+      "id": "rmc-rugby-pg0co13wItFteY",
+      "title": "RC Toulonnais",
+      "summary": "Club phare du rugby français dans les années 1980 et au début des années 1990, le Rugby Club Toulonnais a ensuite connu des années de galère, avant de retrouver l’élite à la fin des années 2000. Depuis, le club du charismatique président Mourad Boudjellal a retrouvé sa place au sommet du rugby tricolore et même européen, avec une double victoire en H Cup (2013 et 2014) et le doublé Top 14-Coupe d’Europe la saison der",
+      "source": "RMC Sport Rugby",
+      "url": "https://rmcsport.bfmtv.com/rugby/rc-toulonnais_DN-201503070179.html",
+      "publishedAt": "2026-12-27T16:39:41.000Z",
+      "category": "presse",
+      "competition": "general",
+      "audioUrl": "https://io-fsly-bfmtv.cdn.nextradiotv.com/BQ_IY3aAVGU3Paei4Ic5o7CE3ng=/0x75:800x525/800x0/images/-675468.jpg",
+      "tags": [
+        "top14"
       ]
     },
     {
@@ -2935,18 +2950,6 @@
       "tags": [
         "top14"
       ]
-    },
-    {
-      "id": "rmc-rugby-vZt77pIcEe78XQ",
-      "title": "Stade Français",
-      "summary": "Si Max Guazzini n’est plus aux manettes, l’image du club parisien reste indéfectiblement liée à celle de son ancien président. Maillots roses, calendrier des Dieux du Stade, délocalisations au Stade de France… et cinq titres de champion de France remportés entre 1998 et 2007 : un sacré bilan pour celui qui a cédé les rênes en 2011 à Thomas Savare. Après quelques années de disette, le Stade Français, qui a investi un ",
-      "source": "RMC Sport Rugby",
-      "url": "https://rmcsport.bfmtv.com/rugby/stade-francais_DN-201503070180.html",
-      "publishedAt": "2026-12-27T14:35:38.000Z",
-      "category": "presse",
-      "competition": "general",
-      "audioUrl": "https://io-fsly-bfmtv.cdn.nextradiotv.com/kMZhQC08azHs7n9wSzCnvybQkXM=/0x65:1600x965/800x0/images/-879398.jpg",
-      "tags": []
     }
   ]
 }
