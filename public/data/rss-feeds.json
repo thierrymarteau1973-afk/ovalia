@@ -1,6 +1,44 @@
 {
-  "updatedAt": "2027-01-01T06:52:00.309Z",
+  "updatedAt": "2027-01-01T08:41:51.983Z",
   "articles": [
+    {
+      "id": "rugbyrama-URRKpqtSoFe5CX",
+      "title": "Top 14 - \"J’ai découvert des facettes de chez moi qui étaient enfouies\" : Emerick Setiano se confie sur son nouveau départ à Bayonne",
+      "summary": "Joueur de l'Aviron bayonnais depuis l'an passé, après onze saisons du côté de Toulon, Emerick Setiano a retrouvé un niveau intéressant et du temps de jeu au Pays basque. Avant de recevoir Toulouse, le pilier...",
+      "source": "Rugbyrama",
+      "url": "https://www.rugbyrama.fr/2027/01/01/top-14-jai-decouvert-des-facettes-de-chez-moi-qui-etaient-enfouies-emerick-setiano-se-confie-sur-son-nouveau-depart-a-bayonne-13725697.php",
+      "publishedAt": "2027-01-01T08:01:03.000Z",
+      "category": "presse",
+      "competition": "general",
+      "audioUrl": "https://images.rugbyrama.fr/api/v1/images/view/6b3574676fb6fc45f80b68ea/standard/image.jpg?v=5",
+      "tags": [
+        "top14"
+      ]
+    },
+    {
+      "id": "sudouest-landes-eS45VseKEe2X7F",
+      "title": "Landes : les dates incontournables de l’année 2027",
+      "summary": "Entre fêtes populaires, festivals, événements sportifs et culturels, sans oublier une série d’hommages, l’année 2027 sera très animée dans le département",
+      "source": "Sud Ouest Landes",
+      "url": "https://www.sudouest.fr/culture/landes-les-dates-incontournables-de-l-annee-2027-32035530.php",
+      "publishedAt": "2027-01-01T08:00:00.000Z",
+      "category": "presse-locale",
+      "competition": "general",
+      "clubSlug": "stade-montois",
+      "tags": []
+    },
+    {
+      "id": "sudouest-landes-RT-QW-WjQI5JtJ",
+      "title": "Incendies, municipales, faits divers : avez-vous bien suivi l’actualité dans les Landes en 2026 ?",
+      "summary": "L’année 2026 a connu une actualité des plus intenses dans les Landes. Avez-vous tout bien suivi au cours de ces douze derniers mois ? On vous propose de tester vos connaissances à travers 15 questions…",
+      "source": "Sud Ouest Landes",
+      "url": "https://www.sudouest.fr/landes/incendies-municipales-faits-divers-avez-vous-bien-suivi-l-actualite-dans-les-landes-en-2026-31902540.php",
+      "publishedAt": "2027-01-01T07:05:00.000Z",
+      "category": "presse-locale",
+      "competition": "general",
+      "clubSlug": "stade-montois",
+      "tags": []
+    },
     {
       "id": "sudouest-landes-tCJhyrYqmT56mC",
       "title": "DIRECT. Tempête Eric : premières rafales à plus de 110km/h sur la pointe bretonne, 64 départements en vigilance orange, “bombe météorologique”... Suivez l’évolution ce vendredi 1er janvier",
@@ -612,18 +650,6 @@
       ]
     },
     {
-      "id": "sudouest-landes-B666LNYcCnkq36",
-      "title": "Landes : vigilance orange pluie-inondation ce vendredi 1er janvier, jusqu’à 100 mm de pluie attendus",
-      "summary": "Le département des Landes sera placé en vigilance orange pluie-inondation à partir de ce vendredi 1er janvier, à midi. La tempête Éric doit apporter des précipitations soutenues",
-      "source": "Sud Ouest Landes",
-      "url": "https://www.sudouest.fr/landes/landes-vigilance-orange-pluie-inondation-ce-vendredi-1er-janvier-jusqu-a-100-mm-de-pluie-attendus-32071274.php",
-      "publishedAt": "2026-12-31T11:23:24.000Z",
-      "category": "presse-locale",
-      "competition": "general",
-      "clubSlug": "stade-montois",
-      "tags": []
-    },
-    {
       "id": "lequipe-rugby-acqtgILi-_59UR",
       "title": "Le troisième-ligne argentin Facundo Isa prolonge à Pau jusqu'en 2029",
       "summary": "La Section Paloise a annoncé la prolongation de deux ans du contrat qui se terminait en fin de saison du troisième-ligne international argentin Facundo Isa, arrivé en Béarn en 2025.",
@@ -665,18 +691,6 @@
         "top14",
         "transferts"
       ]
-    },
-    {
-      "id": "sudouest-landes-p9TCY2uERYQ84g",
-      "title": "Magescq : la crèche, installée dans l’église, visible jusqu’à la mi-janvier",
-      "summary": "Elle attire curieux et fidèles. Elle est le fruit du travail des bénévoles de la paroisse",
-      "source": "Sud Ouest Landes",
-      "url": "https://www.sudouest.fr/landes/magescq/magescq-la-creche-installee-dans-l-eglise-visible-jusqu-a-la-mi-janvier-32048402.php",
-      "publishedAt": "2026-12-31T10:44:21.000Z",
-      "category": "presse-locale",
-      "competition": "general",
-      "clubSlug": "stade-montois",
-      "tags": []
     },
     {
       "id": "rugbyrama-YXgOUDAbJkRqCr",
@@ -2695,20 +2709,6 @@
       "competition": "general",
       "audioUrl": "https://io-fsly-bfmtv.cdn.nextradiotv.com/AksCbX4fSUiMG_RzzwOfiy-SKfw=/0x107:2048x1259/800x0/images/Ilhaia-West-l-ouvreur-du-Stade-Francais-qui-scelle-ce-succes-precieux-a-l-Arena-pour-gacher-les-adieux-du-Racing-2407717.jpg",
       "tags": []
-    },
-    {
-      "id": "rugbyrama-XXiOwGY269eZDj",
-      "title": "Top 14 - Les notes de Vannes - La Rochelle : Ioane Iashagashvili sur tous les fronts, Tolu Latu indiscipliné",
-      "summary": "Le RC Vannes signe un précieux succès et clôture l'année 2026 de la meilleure des manières. Rayonnant depuis le début de la saison, le troisième ligne géorgien Ioane Iashagashvili a encore su montrer toute l'étendue...",
-      "source": "Rugbyrama",
-      "url": "https://www.rugbyrama.fr/2026/12/27/top-14-les-notes-de-vannes-la-rochelle-ioane-iashagashvili-sur-tous-les-fronts-tolu-latu-indiscipline-13721416.php",
-      "publishedAt": "2026-12-27T18:27:26.000Z",
-      "category": "presse",
-      "competition": "general",
-      "audioUrl": "https://images.rugbyrama.fr/api/v1/images/view/6b3142f742cca7283f09f2dd/standard/image.jpg?v=1",
-      "tags": [
-        "top14"
-      ]
     },
     {
       "id": "rugbyrama-pNExUeN-2u4hTr",
