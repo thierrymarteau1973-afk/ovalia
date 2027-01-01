@@ -1,10 +1,9 @@
-﻿const CACHE_NAME = 'ovalia-pwa-v16';
-const DATA_CACHE = 'ovalia-data-v16';
+﻿const CACHE_NAME = 'ovalia-pwa-v17';
+const DATA_CACHE = 'ovalia-data-v17';
 
 const CORE_ASSETS = [
   './',
   './index.html',
-  './manifest.webmanifest',
   './icons/ovalia-logo-512.png',
   './icons/ovalia-logo.svg',
 ];
@@ -52,6 +51,14 @@ self.addEventListener('fetch', (event) => {
           return response;
         })
         .catch(() => caches.match(request))
+    );
+    return;
+  }
+
+  // Manifest PWA : toujours Network First sans cache HTTP pour éviter les WebAPK obsolètes
+  if (url.pathname.endsWith('manifest.webmanifest')) {
+    event.respondWith(
+      fetch(request, { cache: 'no-store' }).catch(() => caches.match(request))
     );
     return;
   }

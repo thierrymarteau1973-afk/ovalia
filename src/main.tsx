@@ -6,9 +6,14 @@ import './index.css';
 // Enregistrement du Service Worker PWA
 if ('serviceWorker' in navigator) {
   window.addEventListener('load', () => {
-    navigator.serviceWorker.register('./sw.js').catch(() => {
-      // Silencieux en cas de restriction navigateur locale
-    });
+    navigator.serviceWorker
+      .register('./sw.js', { updateViaCache: 'none' })
+      .then((reg) => {
+        reg.update().catch(() => {});
+      })
+      .catch(() => {
+        // Silencieux en cas de restriction navigateur locale
+      });
   });
 }
 

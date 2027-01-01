@@ -209,8 +209,12 @@ for (const quizRel of ['src/data/quizCatalog.ts', 'src/components/QuizPanel.tsx'
 // 9) Compatibilité PWA Mobile Portrait (orientation libre, safe-area iOS/Android, navigation basse)
 const manifestJson = JSON.parse(await fs.readFile(path.join(root, 'dist/manifest.webmanifest'), 'utf8'));
 assert(
-  manifestJson.orientation === 'any',
-  `Manifest PWA déverrouillé pour mode portrait mobile (orientation: ${manifestJson.orientation})`
+  manifestJson.orientation === 'portrait',
+  `Manifest PWA configuré en mode portrait mobile (orientation: ${manifestJson.orientation})`
+);
+assert(
+  indexHtml.includes('manifest.webmanifest?v=17'),
+  'URL de manifeste cache-busted (manifest.webmanifest?v=17) présente dans dist/index.html'
 );
 assert(
   indexHtml.includes('viewport-fit=cover') && indexHtml.includes('apple-mobile-web-app-capable'),
