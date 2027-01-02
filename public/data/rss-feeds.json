@@ -1,6 +1,101 @@
 {
-  "updatedAt": "2027-01-02T10:24:17.208Z",
+  "updatedAt": "2027-01-02T12:28:39.936Z",
   "articles": [
+    {
+      "id": "rugbyrama-s7bMu6EqmjRoHr",
+      "title": "Top 14 - Le temps presse pour le Racing 92 qui se rapproche dangereusement de la zone rouge",
+      "summary": "Onzième avec seulement quatre points d’avance sur la zone rouge après sa défaite dans le derby, le Racing 92 se déplace à Lyon sous haute pression.",
+      "source": "Rugbyrama",
+      "url": "https://www.rugbyrama.fr/2027/01/02/top-14-le-temps-presse-pour-le-racing-92-qui-se-rapproche-dangereusement-de-la-zone-rouge-13725156.php",
+      "publishedAt": "2027-01-02T12:01:04.000Z",
+      "category": "presse",
+      "competition": "general",
+      "audioUrl": "https://images.rugbyrama.fr/api/v1/images/view/6b3819030a478d7c13018c2e/standard/image.jpg?v=5",
+      "tags": [
+        "top14"
+      ]
+    },
+    {
+      "id": "rugbyrama-ZWxAKL9gLrOVgi",
+      "title": "Top 14 - \"On sait que la qualif’ passera désormais par nos matchs à domicile\" : Lyon doit évacuer la frustration de Perpignan",
+      "summary": "Lyon solide sur ses fondamentaux depuis un peu plus de deux mois, le Lou a renoué avec ses vieux démons en Catalogne, et doit vite réagir afin de confirmer la thèse de l’accident.",
+      "source": "Rugbyrama",
+      "url": "https://www.rugbyrama.fr/2027/01/02/top-14-on-sait-que-la-qualif-passera-desormais-par-nos-matchs-a-domicile-lyon-doit-evacuer-la-frustration-de-perpignan-13725157.php",
+      "publishedAt": "2027-01-02T12:01:03.000Z",
+      "category": "presse",
+      "competition": "general",
+      "audioUrl": "https://images.rugbyrama.fr/api/v1/images/view/6b34e4775b5e31174a03f272/standard/image.jpg?v=2",
+      "tags": [
+        "top14"
+      ]
+    },
+    {
+      "id": "sudouest-landes-nRt4kabbnZoOQS",
+      "title": "Saint-Vincent-de-Tyrosse : de nouvelles conférences à Pôle Sud pour décrypter les courants musicaux",
+      "summary": "Chaque lundi, dès le 4 janvier, l’auditorium de Pôle Sud va accueillir une nouvelle conférence dédiée à la musique. Ouvertes à tous, ces rencontres proposeront notamment une soirée le 1er février en compagnie",
+      "source": "Sud Ouest Landes",
+      "url": "https://www.sudouest.fr/landes/saint-vincent-de-tyrosse/saint-vincent-de-tyrosse-de-nouvelles-conferences-a-pole-sud-pour-decrypter-les-courants-musicaux-32036125.php",
+      "publishedAt": "2027-01-02T11:15:00.000Z",
+      "category": "presse-locale",
+      "competition": "general",
+      "clubSlug": "stade-montois",
+      "tags": []
+    },
+    {
+      "id": "rugbyrama-AHTgQHbCNx2Izc",
+      "title": "Top 14 - \"C’est une perspective inédite pour moi mais passionnante de jouer le maintien\" : Ross Byrne est attendu comme le Messie à Castres",
+      "summary": "Le numéro 10 irlandais, fraîchement débarqué au CO, devrait jouer ses premières minutes sous ses nouvelles couleurs face aux parisiens.",
+      "source": "Rugbyrama",
+      "url": "https://www.rugbyrama.fr/2027/01/02/top-14-cest-une-perspective-inedite-pour-moi-mais-passionnante-de-jouer-le-maintien-ross-byrne-est-attendu-comme-le-messie-a-castres-13724948.php",
+      "publishedAt": "2027-01-02T11:02:02.000Z",
+      "category": "presse",
+      "competition": "general",
+      "audioUrl": "https://images.rugbyrama.fr/api/v1/images/view/6b37b55c059ff4c3a0034320/standard/image.jpg?v=6",
+      "tags": [
+        "top14"
+      ]
+    },
+    {
+      "id": "sudouest-landes-vzrOn-wsyOarSY",
+      "title": "Landes : le village de Campagne a couvert ses arènes de panneaux photovoltaïques sans rien débourser",
+      "summary": "Comment moderniser une infrastructure et produire de l’énergie sans plomber les finances de la commune ? La couverture des arènes de Campagne a relevé ce triple défi au coût de plus de 600 000 euros",
+      "source": "Sud Ouest Landes",
+      "url": "https://www.sudouest.fr/landes/campagne/landes-le-village-de-campagne-a-couvert-ses-arenes-de-panneaux-photovoltaiques-sans-rien-debourser-32065480.php",
+      "publishedAt": "2027-01-02T11:00:00.000Z",
+      "category": "presse-locale",
+      "competition": "general",
+      "clubSlug": "stade-montois",
+      "tags": []
+    },
+    {
+      "id": "lequipe-rugby-LsNaHBPQpEfVKw",
+      "title": "Constamment à la lutte, jamais ridicule : Vannes progresse grâce à ses nombreuses recrues",
+      "summary": "Si le promu vannetais, qui se déplace à Clermont samedi (16h35), est encore dans la bataille pour le maintien en Top 14, il le doit en partie à l'adaptation et l'efficacité de ses nouveaux joueurs.",
+      "source": "L'Équipe Rugby",
+      "url": "https://www.lequipe.fr/Rugby/Article/Constamment-a-la-lutte-jamais-ridicule-vannes-progresse-grace-a-ses-nombreuses-recrues/1754226#at_medium=RSS_feeds",
+      "publishedAt": "2027-01-02T10:28:00.000Z",
+      "category": "presse",
+      "competition": "general",
+      "audioUrl": "https://medias.lequipe.fr/img-photo-jpg/santiago-medrano-mills-sanerivi-giorgi-beria-de-gauche-a-droite-et-ioane-iashagashvili-genou-au-sol-font-partie-des-recrues-vannetaises-a-mounic-l-equipe/1500000002693951/0:0,1999:1332-828-552-75/93bf7.jpg",
+      "tags": [
+        "top14",
+        "transferts"
+      ]
+    },
+    {
+      "id": "lequipe-rugby-BnWp7sqHooZ0jx",
+      "title": "Un Irlandais pour sauver Castres, des Catalans fanny en Gironde, Capilla de retour face à ses futurs coéquipiers : tout ce qu'il faut savoir sur la 14e journée de Top 14",
+      "summary": "Place à 2027 et à la phase retour du Top 14. Le leader palois se sait attendu à La Rochelle samedi (14h30), alors que les quatre derniers du classement vont poursuivre leur lutte à distance pour le maintien en déplacement.",
+      "source": "L'Équipe Rugby",
+      "url": "https://www.lequipe.fr/Rugby/Actualites/Un-irlandais-pour-sauver-castres-des-catalans-fanny-en-gironde-capilla-de-retour-face-a-ses-futurs-coequipiers-tout-ce-qu-il-faut-savoir-sur-la-14e-journee-de-top-14/1754184#at_medium=RSS_feeds",
+      "publishedAt": "2027-01-02T10:06:00.000Z",
+      "category": "presse",
+      "competition": "general",
+      "audioUrl": "https://medias.lequipe.fr/img-photo-jpg/les-palois-seront-attendus-autour-de-joe-simmonds-emilien-gailleton-et-theo-attisogbe-samedi-a-la-rochelle-a-mounic-l-equipe/1500000002693911/0:0,2000:1333-828-552-75/fbb54.jpg",
+      "tags": [
+        "top14"
+      ]
+    },
     {
       "id": "sudouest-landes-8W07_h0DYbS95J",
       "title": "Tempête Éric : plusieurs records de pluie battus dans les Landes, notamment à Sabres et à Labouheyre",
@@ -12,20 +107,6 @@
       "competition": "general",
       "clubSlug": "stade-montois",
       "tags": []
-    },
-    {
-      "id": "rugbyrama-EA_zujA825XqEu",
-      "title": "Direct video. Top 14. On fait notre équipe La Grande Mêlée pour la 14ème journée de championnat !",
-      "summary": "Les streams La Grande Mêlée font leur grand retour pour cette saison 2026/2027 ! On se retrouve en direct sur Twitch chaque samedi 11h pour composer notre équipe pour la quatorzième journée du championnat.",
-      "source": "Rugbyrama",
-      "url": "https://www.rugbyrama.fr/2027/01/02/direct-video-top-14-on-fait-notre-equipe-la-grande-melee-pour-la-14eme-journee-de-championnat-13728497.php",
-      "publishedAt": "2027-01-02T09:59:10.000Z",
-      "category": "presse",
-      "competition": "general",
-      "audioUrl": "https://images.rugbyrama.fr/api/v1/images/view/6331d986d213a8304e3ba153/standard/image.png?v=1",
-      "tags": [
-        "top14"
-      ]
     },
     {
       "id": "rugbyrama--UNlfB_pbl1w2s",
@@ -304,7 +385,7 @@
     },
     {
       "id": "sudouest-landes-ZYlWcGY-EpXH8f",
-      "title": "DIRECT. Tempête Eric : routes coupées, inondations... Le Sud-Ouest sous les eaux ce samedi matin",
+      "title": "DIRECT. Tempête Eric : records de pluie battus, habitants sinistrés, évacuation d’une maternité à Bordeaux... plusieurs départements du Sud-Ouest sous les eaux ce samedi",
       "summary": "Si le vent qui accompagne la tempête Eric s’est bien atténué ce samedi 2 janvier, la pluie, elle, continue à tomber, en particulier en Gironde et dans les Landes",
       "source": "Sud Ouest Landes",
       "url": "https://www.sudouest.fr/environnement/meteo/intemperies/tempetes/direct-tempete-eric-12-departements-encore-en-vigilance-orange-la-gironde-et-les-landes-toujours-en-rouge-5-blesses-suivez-l-evolution-de-la-situation-ce-samedi-2-janvier-32084394.php",
@@ -363,21 +444,6 @@
       "competition": "general",
       "audioUrl": "https://images.ladepeche.fr/api/v1/images/view/6b37e95432419331f80b000c/standard/image.jpg?v=1",
       "tags": []
-    },
-    {
-      "id": "lequipe-rugby-LsNaHBPQpEfVKw",
-      "title": "Constamment à la lutte, jamais ridicule : Vannes progresse grâce à ses nombreuses recrues",
-      "summary": "Si le promu vannetais, qui se déplace à Clermont samedi (16h35), est encore dans la bataille pour le maintien en Top 14, il le doit en partie à l'adaptation et l'efficacité de ses nouveaux joueurs.",
-      "source": "L'Équipe Rugby",
-      "url": "https://www.lequipe.fr/Rugby/Article/Constamment-a-la-lutte-jamais-ridicule-vannes-progresse-grace-a-ses-nombreuses-recrues/1754226#at_medium=RSS_feeds",
-      "publishedAt": "2027-01-02T05:30:00.000Z",
-      "category": "presse",
-      "competition": "general",
-      "audioUrl": "https://medias.lequipe.fr/img-photo-jpg/santiago-medrano-mills-sanerivi-giorgi-beria-de-gauche-a-droite-et-ioane-iashagashvili-genou-au-sol-font-partie-des-recrues-vannetaises-a-mounic-l-equipe/1500000002693951/0:0,1999:1332-828-552-75/93bf7.jpg",
-      "tags": [
-        "top14",
-        "transferts"
-      ]
     },
     {
       "id": "rugbyrama-EX7qcbN4B-81BM",
@@ -666,20 +732,6 @@
       "competition": "general",
       "clubSlug": "stade-montois",
       "tags": []
-    },
-    {
-      "id": "lequipe-rugby-BnWp7sqHooZ0jx",
-      "title": "Un Irlandais pour sauver Castres, des Catalans fanny en Gironde, Capilla de retour face à ses futurs coéquipiers : tout ce qu'il faut savoir sur la 14e journée de Top 14",
-      "summary": "Place à 2027 et à la phase retour du Top 14. Le leader palois se sait attendu à La Rochelle samedi (14h30), alors que les quatre derniers du classement vont poursuivre leur lutte à distance pour le maintien en déplacement.",
-      "source": "L'Équipe Rugby",
-      "url": "https://www.lequipe.fr/Rugby/Actualites/Un-irlandais-pour-sauver-castres-des-catalans-fanny-en-gironde-capilla-de-retour-face-a-ses-futurs-coequipiers-tout-ce-qu-il-faut-savoir-sur-la-14e-journee-de-top-14/1754184#at_medium=RSS_feeds",
-      "publishedAt": "2027-01-01T18:30:00.000Z",
-      "category": "presse",
-      "competition": "general",
-      "audioUrl": "https://medias.lequipe.fr/img-photo-jpg/les-palois-seront-attendus-autour-de-joe-simmonds-emilien-gailleton-et-theo-attisogbe-samedi-a-la-rochelle-a-mounic-l-equipe/1500000002693911/0:0,2000:1333-828-552-75/fbb54.jpg",
-      "tags": [
-        "top14"
-      ]
     },
     {
       "id": "rugbyrama-KiyNuuqWIzbuHo",
@@ -1038,18 +1090,6 @@
       ]
     },
     {
-      "id": "sudouest-landes-eqAeOgnpoSk6ZB",
-      "title": "Tempête Éric : les recommandations de la préfecture des Landes pour le passage en vigilance rouge",
-      "summary": "Face à la tempête Éric qui balaie la façade ouest de la France, ce vendredi 1er janvier 2027, la préfecture des Landes décide de passer en vigilance rouge à partir de 18 heures. Voici les comportements",
-      "source": "Sud Ouest Landes",
-      "url": "https://www.sudouest.fr/environnement/meteo/intemperies/tempetes/tempete-eric-les-recommandations-de-la-prefecture-des-landes-pour-le-passage-en-vigilance-rouge-32080132.php",
-      "publishedAt": "2027-01-01T14:35:49.000Z",
-      "category": "presse-locale",
-      "competition": "general",
-      "clubSlug": "stade-montois",
-      "tags": []
-    },
-    {
       "id": "sudouest-rugby-XtZKiDRGgbb6k-",
       "title": "« J’étais plus proche de raccrocher les crampons que de retourner sur le terrain » : après des mois de galère, le Rochelais Thomas Berjon apprécie de pouvoir rejouer",
       "summary": "Le demi de mêlée, opéré d’un tendon du genou pendant l’été, renoue enfin avec la compétition. Dans un rôle nouveau puisqu’à 28 ans, il sera le plus vieux trois-quarts de La Rochelle, ce samedi face à Pau",
@@ -1239,18 +1279,6 @@
         "top14",
         "stade-montois"
       ]
-    },
-    {
-      "id": "sudouest-landes-VJJ75va7DOHzY1",
-      "title": "Vieux-Boucau : des changements dans le cadre du dispositif « Orchestre à l’école » validés lors du Conseil municipal",
-      "summary": "Le Conseil municipal a adopté les modifications relatives au dispositif “Orchestre à l’école”, ainsi que plusieurs conventions avec le Centre de gestion de la fonction publique territoriale des Landes",
-      "source": "Sud Ouest Landes",
-      "url": "https://www.sudouest.fr/landes/vieux-boucau-les-bains/vieux-boucau-des-changements-dans-le-cadre-du-dispositif-orchestre-a-l-ecole-valides-lors-du-conseil-municipal-32063103.php",
-      "publishedAt": "2027-01-01T11:53:58.000Z",
-      "category": "presse-locale",
-      "competition": "general",
-      "clubSlug": "stade-montois",
-      "tags": []
     },
     {
       "id": "rmc-rugby-mDyD2QioYyfLEW",
@@ -2670,20 +2698,6 @@
       ]
     },
     {
-      "id": "rugbyrama-7O3skEmMs2BIpj",
-      "title": "Top 14 - \"Mais il y a essai, j’ai marqué !\" : des Lyonnais peu convaincants mais pleins de regrets à Perpignan",
-      "summary": "Insuffisant en conquête et dans son jeu au pied, le Lou regrettera néanmoins le non-recours à la vidéo sur l'essai refusé à Mickaël Guillard à la 56e…",
-      "source": "Rugbyrama",
-      "url": "https://www.rugbyrama.fr/2026/12/28/top-14-mais-il-y-a-essai-jai-marque-des-lyonnais-peu-convaincants-mais-pleins-de-regrets-a-perpignan-13721973.php",
-      "publishedAt": "2026-12-28T10:38:27.000Z",
-      "category": "presse",
-      "competition": "general",
-      "audioUrl": "https://images.rugbyrama.fr/api/v1/images/view/6b323ad82542285f25058895/standard/image.jpg?v=5",
-      "tags": [
-        "top14"
-      ]
-    },
-    {
       "id": "lequipe-rugby-Xl6maEUqTumqYu",
       "title": "Aucagne, Rayasi... L'équipe type de la 13e journée de Top 14",
       "summary": "L'équipe type de la 13e journée récompense les avants Vannetais, les bonnes opérations de l'UBB et de Montpellier, mais fait aussi une place à un Clermontois et à un Lyonnais, qui ont ramené un bonus défensif en déplacement.",
@@ -2696,20 +2710,6 @@
       "tags": [
         "top14",
         "stade-montois"
-      ]
-    },
-    {
-      "id": "rugbyrama-9f_YxH73bfeP-P",
-      "title": "Top 14 - La Section Paloise championne d'automne, la compétition prend un nouveau tournant à l’approche de la nouvelle année",
-      "summary": "Partenaire - La 13e journée de TOP 14 a été riche en affiches et en rebondissements, avec plusieurs rencontres importantes aussi bien dans la course aux premières places que dans la lutte pour le maintien.",
-      "source": "Rugbyrama",
-      "url": "https://www.rugbyrama.fr/2026/12/28/top-14-la-section-paloise-championne-dautomne-la-competition-prend-un-nouveau-tournant-a-lapproche-de-la-nouvelle-annee-13722438.php",
-      "publishedAt": "2026-12-28T09:11:12.000Z",
-      "category": "presse",
-      "competition": "general",
-      "audioUrl": "https://images.rugbyrama.fr/api/v1/images/view/6b32274995d749cb3207a2e3/standard/image.png?v=1",
-      "tags": [
-        "top14"
       ]
     },
     {
