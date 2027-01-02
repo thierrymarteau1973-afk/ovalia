@@ -1,13 +1,53 @@
 {
-  "updatedAt": "2027-01-02T15:44:44.546Z",
+  "updatedAt": "2027-01-02T16:16:32.590Z",
   "items": [
+    {
+      "id": "breaking-rugbyrama-nW4wNuYevUB96U",
+      "title": "Direct. Top 14. Clermont - Vannes. Clermont à l'heure des bonnes résolutions face aux Bretons ?... Suivez le match de la 14ème journée",
+      "summary": "Bonjour et bienvenue sur Rugbyrama pour suivre le direct commenté de la rencontre qui oppose Clermont à Vannes pour le compte de la 14e journée de Top 14.",
+      "source": "Rugbyrama",
+      "url": "https://www.rugbyrama.fr/2027/01/02/direct-top-14-clermont-vannes-clermont-a-lheure-des-bonnes-resolutions-face-aux-bretons-suivez-le-match-de-la-14eme-journee-13728442.php",
+      "publishedAt": "2027-01-02T16:12:09.000Z"
+    },
+    {
+      "id": "breaking-rugbyrama-ONbJHnnh8zaFnX",
+      "title": "Direct. Top 14. Stade français - Castres. Paris veut surfer sur sa belle dynamique... Suivez le match de la 14ème journée",
+      "summary": "Bonjour et bienvenue sur Rugbyrama pour suivre le direct commenté de la rencontre qui oppose le Stade français à Castres pour le compte de la 14e journée de Top 14.",
+      "source": "Rugbyrama",
+      "url": "https://www.rugbyrama.fr/2027/01/02/direct-top-14-stade-francais-castres-paris-veut-surfer-sur-sa-belle-dynamique-suivez-le-match-de-la-14eme-journee-13728448.php",
+      "publishedAt": "2027-01-02T16:10:14.000Z"
+    },
+    {
+      "id": "breaking-rugbyrama-421wHRJXi5dYX2",
+      "title": "Direct. Top 14. UBB - Perpignan. Les Bordelais veulent confirmer leur victoire à l'extérieur... Suivez le match de la 14ème journée",
+      "summary": "Bonjour et bienvenue sur Rugbyrama pour suivre le direct commenté de la rencontre qui oppose l'Union Bordeaux-Bègles à Perpignan pour le compte de la 14e journée de Top 14.",
+      "source": "Rugbyrama",
+      "url": "https://www.rugbyrama.fr/2027/01/02/direct-top-14-ubb-perpignan-les-bordelais-veulent-confirmer-leur-victoire-a-lexterieur-suivez-le-match-de-la-14eme-journee-13728438.php",
+      "publishedAt": "2027-01-02T16:02:32.000Z"
+    },
     {
       "id": "breaking-rugbyrama-4J9bw_AbaWWvcL",
       "title": "Top 14 - Inégal mais valeureux, le Stade rochelais se relance en s'offrant le leader palois",
       "summary": "En difficulté ces dernières semaines, les Rochelais auraient pu trembler à la venue des Palois, leaders du championnat. La fin a été très tendue, les Palois passant près de l'exploit. Mais l'essentiel a été conservé...",
       "source": "Rugbyrama",
       "url": "https://www.rugbyrama.fr/2027/01/02/top-14-inegal-mais-valeureux-le-stade-rochelais-se-relance-en-soffrant-le-leader-palois-13728627.php",
-      "publishedAt": "2027-01-02T15:40:11.000Z"
+      "publishedAt": "2027-01-02T15:58:15.000Z"
+    },
+    {
+      "id": "breaking-rugbyrama-PgkkAhI9chDQ5R",
+      "title": "Direct. Top 14. Lyon - Racing 92. Le Lou vise le top 4... Suivez le match de la 14ème journée",
+      "summary": "Bonjour et bienvenue sur Rugbyrama pour suivre le direct commenté de la rencontre qui oppose Lyon au Racing 92 pour le compte de la 14e journée de Top 14.",
+      "source": "Rugbyrama",
+      "url": "https://www.rugbyrama.fr/2027/01/02/direct-top-14-lyon-racing-92-le-lou-vise-le-top-4-suivez-le-match-de-la-14eme-journee-13728462.php",
+      "publishedAt": "2027-01-02T15:56:54.000Z"
+    },
+    {
+      "id": "breaking-lequipe-IvjukeSlD82uX6",
+      "title": "Clermont annonce la prolongation du deuxième-ligne Thibaud Lanen jusqu'en 2029",
+      "summary": "Avant le match contre Vannes samedi, Clermont a annoncé la prolongation de contrat du deuxième-ligne Thibaud Lanen jusqu'en 2029 (avec une autre année en option).",
+      "source": "L'Équipe Rugby",
+      "url": "https://www.lequipe.fr/Rugby/Actualites/Clermont-annonce-la-prolongation-du-deuxieme-ligne-thibaud-lanen-jusqu-en-2029/1754299#at_medium=RSS_feeds",
+      "publishedAt": "2027-01-02T15:55:59.000Z"
     },
     {
       "id": "breaking-lequipe-VaV0wZQiOmioJO",
@@ -16,38 +56,6 @@
       "source": "L'Équipe Rugby",
       "url": "https://www.lequipe.fr/Rugby/Actualites/La-rochelle-se-relance-en-top-14-en-s-offrant-le-leader-pau/1754295#at_medium=RSS_feeds",
       "publishedAt": "2027-01-02T15:23:20.000Z"
-    },
-    {
-      "id": "breaking-rugbyrama-421wHRJXi5dYX2",
-      "title": "Direct. Top 14. UBB - Perpignan. Les Bordelais veulent confirmer leur victoire à l'extérieur... Suivez le match de la 14ème journée",
-      "summary": "Bonjour et bienvenue sur Rugbyrama pour suivre le direct commenté de la rencontre qui oppose l'Union Bordeaux-Bègles à Perpignan pour le compte de la 14e journée de Top 14.",
-      "source": "Rugbyrama",
-      "url": "https://www.rugbyrama.fr/2027/01/02/direct-top-14-ubb-perpignan-les-bordelais-veulent-confirmer-leur-victoire-a-lexterieur-suivez-le-match-de-la-14eme-journee-13728438.php",
-      "publishedAt": "2027-01-02T15:01:08.000Z"
-    },
-    {
-      "id": "breaking-rugbyrama-PgkkAhI9chDQ5R",
-      "title": "Direct. Top 14. Lyon - Racing 92. Le Lou vise le top 4... Suivez le match de la 14ème journée",
-      "summary": "Bonjour et bienvenue sur Rugbyrama pour suivre le direct commenté de la rencontre qui oppose Lyon au Racing 92 pour le compte de la 14e journée de Top 14.",
-      "source": "Rugbyrama",
-      "url": "https://www.rugbyrama.fr/2027/01/02/direct-top-14-lyon-racing-92-le-lou-vise-le-top-4-suivez-le-match-de-la-14eme-journee-13728462.php",
-      "publishedAt": "2027-01-02T15:01:07.000Z"
-    },
-    {
-      "id": "breaking-rugbyrama-ONbJHnnh8zaFnX",
-      "title": "Direct. Top 14. Stade français - Castres. Paris veut surfer sur sa belle dynamique... Suivez le match de la 14ème journée",
-      "summary": "Bonjour et bienvenue sur Rugbyrama pour suivre le direct commenté de la rencontre qui oppose le Stade français à Castres pour le compte de la 14e journée de Top 14.",
-      "source": "Rugbyrama",
-      "url": "https://www.rugbyrama.fr/2027/01/02/direct-top-14-stade-francais-castres-paris-veut-surfer-sur-sa-belle-dynamique-suivez-le-match-de-la-14eme-journee-13728448.php",
-      "publishedAt": "2027-01-02T15:01:05.000Z"
-    },
-    {
-      "id": "breaking-rugbyrama-nW4wNuYevUB96U",
-      "title": "Direct. Top 14. Clermont - Vannes. Clermont à l'heure des bonnes résolutions face aux Bretons ?... Suivez le match de la 14ème journée",
-      "summary": "Bonjour et bienvenue sur Rugbyrama pour suivre le direct commenté de la rencontre qui oppose Clermont à Vannes pour le compte de la 14e journée de Top 14.",
-      "source": "Rugbyrama",
-      "url": "https://www.rugbyrama.fr/2027/01/02/direct-top-14-clermont-vannes-clermont-a-lheure-des-bonnes-resolutions-face-aux-bretons-suivez-le-match-de-la-14eme-journee-13728442.php",
-      "publishedAt": "2027-01-02T15:01:03.000Z"
     },
     {
       "id": "breaking-lequipe-FbaF1x-WMgE2fp",
@@ -152,14 +160,6 @@
       "source": "Rugbyrama",
       "url": "https://www.rugbyrama.fr/2027/01/02/top-14-cest-un-competiteur-le-pret-gagnant-de-guillaume-cramont-bayonne-qui-va-retrouver-toulouse-son-ancien-club-13723706.php",
       "publishedAt": "2027-01-02T06:01:08.000Z"
-    },
-    {
-      "id": "breaking-ladepeche-Us3OvkgTHbKo2H",
-      "title": "Stade Toulousain : \"On sait que ça ne pardonne pas à l’extérieur...\" Face à Bayonne à Jean-Dauger, les \"rouge et noir\" doivent absolument mettre le réveil et se relever du bon pied",
-      "summary": "Après trois déplacements consécutifs conclus par des défaites, les \"rouge et noir\", souvent plombés par des entames manquées, espèrent retrouver de la consistance à Bayonne, ce samedi 2 janvier, à l'occasion de la 14e...",
-      "source": "La Dépêche Rugby XV",
-      "url": "https://www.ladepeche.fr/2027/01/02/stade-toulousain-on-sait-que-ca-ne-pardonne-pas-a-lexterieur-face-a-bayonne-a-jean-dauger-les-rouge-et-noir-doivent-absolument-mettre-le-reveil-et-se-13727445.php",
-      "publishedAt": "2027-01-02T05:30:02.000Z"
     }
   ]
 }
