@@ -1,40 +1,24 @@
 {
-  "updatedAt": "2027-01-02T06:31:36.352Z",
+  "updatedAt": "2027-01-02T06:58:06.516Z",
   "items": [
     {
-      "id": "sudouest-landes-ZYlWcGY-EpXH8f",
-      "title": "DIRECT. Tempête Eric : 12 départements encore en vigilance orange, la Gironde et les Landes toujours en rouge, 5 blessés... Suivez l’évolution de la situation ce samedi 2 janvier",
-      "summary": "Si le vent qui accompagne la tempête Eric s’est bien atténué ce samedi 2 janvier, la pluie, elle, continue à tomber, en particulier en Gironde et dans les Landes",
-      "source": "Sud Ouest Landes",
-      "url": "https://www.sudouest.fr/environnement/meteo/intemperies/tempetes/direct-tempete-eric-12-departements-encore-en-vigilance-orange-la-gironde-et-les-landes-toujours-en-rouge-5-blesses-suivez-l-evolution-de-la-situation-ce-samedi-2-janvier-32084394.php",
-      "publishedAt": "2027-01-02T06:17:37.000Z"
+      "id": "breaking-ladepeche-blNKLoaGtv1fAh",
+      "title": "Stade Toulousain : \"Ça ne collait pas...\" Ugo Mola explique comment \"un garçon qui était hyper talentueux chez nous\" a dû partir du club avant de devenir international",
+      "summary": "Véritable usine à champions, le Stade Toulousain a également vu certains de ses plus grands talents partir éclore sous d'autres horizons. Manager des \"rouge et noir\", Ugo Mola a pris l'exemple de Florian Verhaghe, \"un...",
+      "source": "La Dépêche Rugby XV",
+      "url": "https://www.ladepeche.fr/2027/01/02/stade-toulousain-ca-ne-collait-pas-ugo-mola-explique-comment-un-garcon-qui-etait-hyper-talentueux-chez-nous-a-du-partir-du-club-avant-de-devenir-13727518.php",
+      "publishedAt": "2027-01-02T06:31:03.000Z"
     },
     {
-      "id": "rugbyrama-ka8bPlfvrOJ_J1",
-      "title": "Top 14 - \"C’est un compétiteur\" : le prêt gagnant de Guillaume Cramont (Bayonne) qui va retrouver Toulouse, son ancien club",
-      "summary": "Arrivé à l’été 2026 à Bayonne, où il a été prêté par le Stade toulousain, Guillaume Cramont s’est assez vite imposé comme une des valeurs sûres du pack.",
-      "source": "Rugbyrama",
-      "url": "https://www.rugbyrama.fr/2027/01/02/top-14-cest-un-competiteur-le-pret-gagnant-de-guillaume-cramont-bayonne-qui-va-retrouver-toulouse-son-ancien-club-13723706.php",
-      "publishedAt": "2027-01-02T06:01:08.000Z"
+      "id": "breaking-ladepeche-SalyD6CjxLsv1l",
+      "title": "\"Ne pas incriminer untel ou untel...\" Pourquoi le défi du staff du Castres Olympique touche autant le rugby que la dimension mentale du groupe ?",
+      "summary": "Le CO se déplace à Paris dans la peau de lanterne rouge du Top 14, ce samedi 2 janvier (16h35, sur Canal +). Dans ce contexte délicat, le rôle du staff s’avère plus complexe, avec cette nécessité de jongler entre...",
+      "source": "La Dépêche Rugby XV",
+      "url": "https://www.ladepeche.fr/2027/01/02/ne-pas-incriminer-untel-ou-untel-pourquoi-le-defi-du-staff-du-castres-olympique-touche-autant-le-rugby-que-la-dimension-mentale-du-groupe-13727286.php",
+      "publishedAt": "2027-01-02T06:31:02.000Z"
     },
     {
-      "id": "sudouest-landes-ysJ1A8e0x-FACf",
-      "title": "Pontonx-sur-l’Adour : pour les 15 ans du Festival Trail du cœur des Landes, une édition 2027 conçue pour tous",
-      "summary": "L’événement, prévu le 3 avril 2027, propose sept courses, dont deux pour les enfants. Les inscriptions seront ouvertes ce dimanche 3 janvier. Distances, nouveautés, tour d’horizon",
-      "source": "Sud Ouest Landes",
-      "url": "https://www.sudouest.fr/landes/pontonx-sur-l-adour/pontonx-sur-l-adour-pour-les-15-ans-du-festival-trail-du-coeur-des-landes-une-edition-2027-concue-pour-tous-32059161.php",
-      "publishedAt": "2027-01-02T06:00:00.000Z"
-    },
-    {
-      "id": "sudouest-landes-UZSqxowoaP21px",
-      "title": "« Un coup de chance » : de Hong Kong à Paris, en passant par les Landes et la Pays basque, Davé Cheung, le restaurateur chinois devenu l’ami des grands de la mode",
-      "summary": "Madonna, David et Iman Bowie, Yves Saint Laurent… tous sont passés par la table de Chez Davé, à Paris. Pendant quarante ans, de 1982 à 2018, Tai « Davé » Cheung, le propriétaire de l’iconique restaurant",
-      "source": "Sud Ouest Landes",
-      "url": "https://www.sudouest.fr/pyrenees-atlantiques/pays-basque/un-coup-de-chance-de-hong-kong-a-paris-en-passant-par-les-landes-et-la-pays-basque-dave-cheung-le-restaurateur-chinois-devenu-l-ami-des-grands-de-la-mode-31655514.php",
-      "publishedAt": "2027-01-02T06:00:00.000Z"
-    },
-    {
-      "id": "ladepeche-rugby-Us3OvkgTHbKo2H",
+      "id": "breaking-ladepeche-Us3OvkgTHbKo2H",
       "title": "Stade Toulousain : \"On sait que ça ne pardonne pas à l’extérieur...\" Face à Bayonne à Jean-Dauger, les \"rouge et noir\" doivent absolument mettre le réveil et se relever du bon pied",
       "summary": "Après trois déplacements consécutifs conclus par des défaites, les \"rouge et noir\", souvent plombés par des entames manquées, espèrent retrouver de la consistance à Bayonne, ce samedi 2 janvier, à l'occasion de la 14e...",
       "source": "La Dépêche Rugby XV",
@@ -42,7 +26,7 @@
       "publishedAt": "2027-01-02T05:30:02.000Z"
     },
     {
-      "id": "lequipe-rugby-LsNaHBPQpEfVKw",
+      "id": "breaking-lequipe-LsNaHBPQpEfVKw",
       "title": "Constamment à la lutte, jamais ridicule : Vannes progresse grâce à ses nombreuses recrues",
       "summary": "Si le promu vannetais, qui se déplace à Clermont samedi (16h35), est encore dans la bataille pour le maintien en Top 14, il le doit en partie à l'adaptation et l'efficacité de ses nouveaux joueurs.",
       "source": "L'Équipe Rugby",
@@ -50,15 +34,7 @@
       "publishedAt": "2027-01-02T05:30:00.000Z"
     },
     {
-      "id": "rugbyrama-EX7qcbN4B-81BM",
-      "title": "Top 14 - À quelle heure et sur quelle chaîne voir l'alléchant duel entre Bayonne et Toulouse ?",
-      "summary": "Ce dimanche soir, l'Aviron bayonnais reçoit le Stade toulousain dans le cadre de la 14e journée de la Top 14. Découvrez toutes les informations à connaître avant ce match !",
-      "source": "Rugbyrama",
-      "url": "https://www.rugbyrama.fr/2027/01/02/top-14-a-quelle-heure-et-sur-quelle-chaine-voir-lallechant-duel-entre-bayonne-et-toulouse-13727294.php",
-      "publishedAt": "2027-01-02T05:01:04.000Z"
-    },
-    {
-      "id": "ladepeche-rugby-YUa5GNL1b9BCOv",
+      "id": "breaking-ladepeche-YUa5GNL1b9BCOv",
       "title": "Débuts à Moissac, échec à Agen et éclosion au Stade Toulousain : le parcours atypique du Tarn-et-Garonnais Célian Pouzelgues raconté par ceux qui l'ont vu grandir",
       "summary": "Passé par Moissac, Agen puis Valence-d’Agen avant de rejoindre le Stade Toulousain, Célian Pouzelgues a construit son parcours loin des trajectoires toutes tracées. À 23 ans, le jeune Tarn-et-Garonnais commence à se...",
       "source": "La Dépêche Rugby XV",
@@ -66,7 +42,7 @@
       "publishedAt": "2027-01-02T05:01:03.000Z"
     },
     {
-      "id": "lequipe-rugby-ozp-4qVVjImiDm",
+      "id": "breaking-lequipe-ozp-4qVVjImiDm",
       "title": "Émilien Gailleton, confessions d'un obsédé de la perfection qui essaie de se mettre moins de pression : « C'est débile de rester enfermé dans un schéma »",
       "summary": "Le centre international de Pau Émilien Gailleton, titulaire face à La Rochelle samedi après-midi (14 h 30), a longtemps voulu tout contrôler dans sa vie avant de se lancer dans une quête de légèreté. Un équilibre pas toujours évident à trouver.",
       "source": "L'Équipe Rugby",
@@ -74,7 +50,7 @@
       "publishedAt": "2027-01-02T04:55:00.000Z"
     },
     {
-      "id": "lequipe-rugby-FbaF1x-WMgE2fp",
+      "id": "breaking-lequipe-FbaF1x-WMgE2fp",
       "title": "« Il faut développer la culture de la gagne et l'envie d'aller au Stade de France » : septième à mi-saison, Bayonne veut voir plus grand en Top 14",
       "summary": "Septième à mi-parcours, Bayonne peine encore à jouer les premiers rôles en Top 14. Les dirigeants et le staff ont identifié des lacunes, à la fois financières et sportives, à combler.",
       "source": "L'Équipe Rugby",
@@ -82,84 +58,108 @@
       "publishedAt": "2027-01-02T04:50:00.000Z"
     },
     {
-      "id": "sudouest-landes-qMgkb8hUJmYrix",
-      "title": "Météo du 2 janvier 2027 à Mont-de-Marsan : de la pluie et des rafales jusqu’à 62,8 km/h",
-      "summary": "À Mont-de-Marsan, il pleuvra sans interruption de minuit à 23 heures ce samedi 2 janvier",
-      "source": "Sud Ouest Landes",
-      "url": "https://www.sudouest.fr/landes/mont-de-marsan/meteo-du-2-janvier-2027-a-mont-de-marsan-de-la-pluie-et-des-rafales-jusqu-a-62-8-km-h-32084309.php",
-      "publishedAt": "2027-01-02T04:43:25.000Z"
+      "id": "breaking-rugbyrama-F3MTKtAQ5wTRzA",
+      "title": "Pro D2 - \"Qualifier Nice de mercenaires, c'est un peu facile, je trouve\" : Étienne Falgoux se livre sur son départ de Clermont et son arrivée à Nissa Rugby",
+      "summary": "Étienne Falgoux en rigole : jamais, à Clermont, il n'aurait pu se promener en short et en tee-shirt au mois de décembre. Assis au soleil, le pilier gauche international français (trois capes) s'est confié sur son...",
+      "source": "Rugbyrama",
+      "url": "https://www.rugbyrama.fr/2027/01/01/pro-d2-qualifier-nice-de-mercenaire-cest-un-peu-facile-je-trouve-etienne-falgoux-se-livre-sur-son-depart-de-clermont-et-son-arrivee-a-nissa-rugby-13718795.php",
+      "publishedAt": "2027-01-01T21:14:24.000Z"
     },
     {
-      "id": "ladepeche-rugby-095xxfADhzjNzW",
-      "title": "Bilan parfait pour l’AS Passage invaincue à ce jour",
-      "summary": "Avec une armada comme jamais connue dans le club, l’ASP veut régler sa discipline dans la phase retour pour connaître un printemps heureux.",
+      "id": "breaking-lequipe-n1_qW5pDyEH7RQ",
+      "title": "La Section Paloise a-t-elle franchi un cap ?",
+      "summary": "",
+      "source": "L'Équipe Rugby",
+      "url": "https://www.lequipe.fr/collection/podcasts/serie/crunch/#at_medium=RSS_feeds",
+      "publishedAt": "2027-01-01T21:05:00.000Z"
+    },
+    {
+      "id": "breaking-lequipe-9HVGhoEQEHcfJB",
+      "title": "Clément Fontaine, l'ancien joueur de Nationale qui cherche un club... sur LinkedIn : « Ça ne vous tombe pas dessus tout seul, il faut mettre son ego de côté »",
+      "summary": "Clément Fontaine, 33 ans, ancien deuxième-ligne à l'US Carcassonne et rugbyman professionnel depuis onze ans, cherche un club. Il a notamment recours au réseau professionnel LinkedIn pour trouver.",
+      "source": "L'Équipe Rugby",
+      "url": "https://www.lequipe.fr/Rugby/Actualites/Clement-fontaine-l-ancien-joueur-de-nationale-qui-cherche-un-club-sur-linkedin-ca-ne-vous-tombe-pas-dessus-tout-seul-il-faut-mettre-son-ego-de-cote/1754090#at_medium=RSS_feeds",
+      "publishedAt": "2027-01-01T19:02:00.000Z"
+    },
+    {
+      "id": "breaking-ladepeche-gIkiiIjnpvArVm",
+      "title": "Stade Toulousain : une charnière Graou-Mallia, Marchand capitaine, Willis sur le banc... Découvrez la composition des \"rouge et noir\" pour défier Bayonne à Jean-Dauger",
+      "summary": "À Bayonne ce samedi 2 janvier, à l'occasion de la 14e journée de Top 14 (21 heures, sur Canal+), les Toulousains se présenteront face à l'Aviron avec une équipe mêlant jeunesse et expérience.",
       "source": "La Dépêche Rugby XV",
-      "url": "https://www.ladepeche.fr/2027/01/02/bilan-parfait-pour-las-passage-invaincue-a-ce-jour-13728364.php",
-      "publishedAt": "2027-01-02T04:39:09.000Z"
+      "url": "https://www.ladepeche.fr/2027/01/01/stade-toulousain-une-charniere-graou-mallia-marchand-capitaine-willis-sur-le-banc-decouvrez-la-composition-des-rouge-et-noir-pour-defier-bayonne-a-13727452.php",
+      "publishedAt": "2027-01-01T18:59:51.000Z"
     },
     {
-      "id": "ladepeche-rugby-RDoU7oeRo7s1qR",
-      "title": "Sainte-Livrade joue les gros bras",
-      "summary": "Le Stade Saint-Livradais, en tête de la Régionale 1 Nouvelle-Aquitaine, poule 3, affiche un parcours impressionnant à la trêve hivernale de la saison 2026-2027 avec cinq victoires consécutives.",
+      "id": "breaking-lequipe-BnWp7sqHooZ0jx",
+      "title": "Un Irlandais pour sauver Castres, des Catalans fanny en Gironde, Capilla de retour face à ses futurs coéquipiers : tout ce qu'il faut savoir sur la 14e journée de Top 14",
+      "summary": "Place à 2027 et à la phase retour du Top 14. Le leader palois se sait attendu à La Rochelle samedi (14h30), alors que les quatre derniers du classement vont poursuivre leur lutte à distance pour le maintien en déplacement.",
+      "source": "L'Équipe Rugby",
+      "url": "https://www.lequipe.fr/Rugby/Actualites/Un-irlandais-pour-sauver-castres-des-catalans-fanny-en-gironde-capilla-de-retour-face-a-ses-futurs-coequipiers-tout-ce-qu-il-faut-savoir-sur-la-14e-journee-de-top-14/1754184#at_medium=RSS_feeds",
+      "publishedAt": "2027-01-01T18:30:00.000Z"
+    },
+    {
+      "id": "breaking-rugbyrama-KiyNuuqWIzbuHo",
+      "title": "Top 14 - Les compositions d'UBB - Perpignan : Matthieu Jalibert capitaine, Posolo Tuilagi remplaçant",
+      "summary": "Matthieu Jalibert sera le capitaine de l'UBB ce samedi face à Perpignan. Les Catalans vont, eux, s'appuyer en fin de match sur Posolo Tuilagi, remplaçant.",
+      "source": "Rugbyrama",
+      "url": "https://www.rugbyrama.fr/2027/01/01/top-14-les-compositions-dubb-perpignan-matthieu-jalibert-capitaine-posolo-tuilagi-remplacant-13726422.php",
+      "publishedAt": "2027-01-01T18:20:58.000Z"
+    },
+    {
+      "id": "breaking-lequipe-EpKB-G68k5zLET",
+      "title": "Castres, Vannes, Perpignan et le Racing 92 : les quatre retardataires du Top 14 dans une course au maintien très incertaine",
+      "summary": "À l'arrière du classement, Castres, Vannes, Perpignan et le Racing 92 ont le même objectif : terminer au pire douzième pour s'assurer du maintien sans passer par un barrage. Tous les quatre attaquent la phase retour par un déplacement.",
+      "source": "L'Équipe Rugby",
+      "url": "https://www.lequipe.fr/Rugby/Article/Castres-vannes-perpignan-et-le-racing-92-les-quatre-retardataires-du-top-14-dans-une-course-au-maintien-tres-incertaine/1754169#at_medium=RSS_feeds",
+      "publishedAt": "2027-01-01T17:55:00.000Z"
+    },
+    {
+      "id": "breaking-lequipe-Dyk546PRNkFAtE",
+      "title": "Alldritt : « On va essayer d’agir »",
+      "summary": "",
+      "source": "L'Équipe Rugby",
+      "url": "https://www.lequipe.fr/Rugby/Video/Top-14-la-rochelle-alldritt-on-va-essayer-d-agir/20248520#at_medium=RSS_feeds",
+      "publishedAt": "2027-01-01T17:47:00.000Z"
+    },
+    {
+      "id": "breaking-rugbyrama-Is0ckSCAFqURAf",
+      "title": "Top 14 - Les compositions de Bayonne - Toulouse : Esteban Capilla de retour, Blair Kinghorn sur une aile",
+      "summary": "Face à Toulouse, Esteban Capilla va faire son retour, il n'a plus joué avec Bayonne depuis octobre. En face, l'Écossais Blair Kinghorn sera une aile des Rouge et Noir.",
+      "source": "Rugbyrama",
+      "url": "https://www.rugbyrama.fr/2027/01/01/top-14-les-compositions-de-bayonne-toulouse-esteban-capilla-de-retour-blair-kinghorn-13726553.php",
+      "publishedAt": "2027-01-01T17:22:03.000Z"
+    },
+    {
+      "id": "breaking-rugbyrama-LsAsjpVXdtykOB",
+      "title": "Top 14 - Les compositions de La Rochelle - Pau : Sacha Elissalde à l'arrière, Rodrigo Marta et Théo Attissogbe aux ailes",
+      "summary": "Pour la réception de la Section paloise, Ronan O'Gara a renouvelé sa confiance à Sacha Elissalde qui va enchaîner un sixième match en fond de terrain. En face, Rodrigo Marta et Théo Attissogbe formeront le triangle...",
+      "source": "Rugbyrama",
+      "url": "https://www.rugbyrama.fr/2027/01/01/top-14-les-compositions-de-la-rochelle-pau-sacha-elissalde-a-larriere-rodrigo-marta-et-theo-attissogbe-aux-ailes-13726404.php",
+      "publishedAt": "2027-01-01T17:06:29.000Z"
+    },
+    {
+      "id": "breaking-rugbyrama-IgrSREbdD93_Lh",
+      "title": "XV de France. À dix mois du Mondial en Australie, quel programme pour les Bleus du XV de France en 2027",
+      "summary": "En 2027, les Bleus auront pour objectif de ramener le titre suprême, celui de champion du monde. D'ici là, se déroulera un Tournoi des 6 Nations toujours important et une préparation millimétrée dont nous vous...",
+      "source": "Rugbyrama",
+      "url": "https://www.rugbyrama.fr/2027/01/01/xv-de-france-a-dix-mois-du-mondial-en-australie-quel-programme-pour-les-bleus-du-xv-de-france-en-2027-13727224.php",
+      "publishedAt": "2027-01-01T15:26:28.000Z"
+    },
+    {
+      "id": "breaking-ladepeche-M3Ro12jyVa-Vid",
+      "title": "Top 14 : \"Pas à pas...\" Après son grave accident de scooter, l'ancien joueur du Stade Toulousain Paul Costes publie des photos de lui sur le terrain d'entraînement du Racing 92",
+      "summary": "Hospitalisé trois semaines au mois d'octobre après un accident de la circulation, l'ancien centre du Stade Toulousain, parti au Racing 92, poursuit sa convalescence et retrouve progressivement le chemin de...",
       "source": "La Dépêche Rugby XV",
-      "url": "https://www.ladepeche.fr/2027/01/02/sainte-livrade-joue-les-gros-bras-13728363.php",
-      "publishedAt": "2027-01-02T04:39:09.000Z"
+      "url": "https://www.ladepeche.fr/2027/01/01/top-14-pas-a-pas-apres-son-grave-accident-de-scooter-lancien-joueur-du-stade-toulousain-paul-costes-publie-des-photos-de-lui-sur-le-terrain-13727323.php",
+      "publishedAt": "2027-01-01T14:14:52.000Z"
     },
     {
-      "id": "ladepeche-rugby-gf99U_TXT7Zc7i",
-      "title": "La lutte à trois pour deux places continue",
-      "summary": "Cela va se jouer serré dans cette promotion de Régionale 3 pour une place en finale de terroir. Cette poule 4 de la division la plus basse de compétition a été tronquée au départ par la défection d’un club ; aussi le...",
-      "source": "La Dépêche Rugby XV",
-      "url": "https://www.ladepeche.fr/2027/01/02/la-lutte-a-trois-pour-deux-places-continue-13728362.php",
-      "publishedAt": "2027-01-02T04:39:09.000Z"
-    },
-    {
-      "id": "ladepeche-rugby-VzYHKHIdwmbZb_",
-      "title": "Promesses, rechutes et questions à Cazères",
-      "summary": "La trêve des confiseurs est venue mettre un terme provisoire à une série de 6 défaites des Commingeois dont les objectifs ont été plombés par un début de saison erratique.Un nul face à Magnoac, suivi d’un succès...",
-      "source": "La Dépêche Rugby XV",
-      "url": "https://www.ladepeche.fr/2027/01/02/promesses-rechutes-et-questions-a-cazeres-13728337.php",
-      "publishedAt": "2027-01-02T04:39:07.000Z"
-    },
-    {
-      "id": "ladepeche-rugby-nGiwvdQCeKYEnm",
-      "title": "Salies-du-Salat. Un mois de janvier essentiel pour Saint-Gaudens/Luchon",
-      "summary": "Après un départ en trombes et une invincibilité de 7 matchs, le SSGL a marqué le pas avec un mois de décembre bien moins prolifique. Au terme de 3 déplacements consécutifs, le Stade termine l’année avec une victoire...",
-      "source": "La Dépêche Rugby XV",
-      "url": "https://www.ladepeche.fr/2027/01/02/un-mois-de-janvier-essentiel-pour-saint-gaudensluchon-13728341.php",
-      "publishedAt": "2027-01-02T04:38:10.000Z"
-    },
-    {
-      "id": "ladepeche-rugby--fbeNvhQC-Y5PE",
-      "title": "Aspet. Montréjeau/Gourdan : bon bilan et solides ambitions",
-      "summary": "Au terme des onze premières journées, l’équipe fanion de l’Union Sportive Montréjeau Gourdan-Polignan (USMGP) occupe la 6e place de la poule avec 27 points, portée par un bilan comptable parfaitement équilibré de cinq...",
-      "source": "La Dépêche Rugby XV",
-      "url": "https://www.ladepeche.fr/2027/01/02/montrejeaugourdan-bon-bilan-et-solides-ambitions-13728339.php",
-      "publishedAt": "2027-01-02T04:38:10.000Z"
-    },
-    {
-      "id": "ladepeche-rugby-jbccYJgoJ8qJRk",
-      "title": "Pour l’Isle-en-Dodon chaque point comptera",
-      "summary": "À la trêve, l’US L’Isloise occupe la septième place de sa poule 8 de Fédérale 3 avec 19 points, après dix rencontres marquées par quatre victoires et six défaites. Pour ce groupe en reconstruction, qui compte...",
-      "source": "La Dépêche Rugby XV",
-      "url": "https://www.ladepeche.fr/2027/01/02/pour-lisle-en-dodon-chaque-point-comptera-13728338.php",
-      "publishedAt": "2027-01-02T04:38:10.000Z"
-    },
-    {
-      "id": "ladepeche-rugby-4VIcNSeVU7O18E",
-      "title": "Mazères-sur-Salat. Le père Noël est passé à Mazères-Cassagne",
-      "summary": "Avant d’observer un repos bien mérité, toutes les équipes de jeunes, du Baby Rugby aux Juniors, ainsi que leurs éducateurs se sont retrouvés à la Salle des Fêtes de Cassagne, pour accueillir le Père Noël. Si les plus...",
-      "source": "La Dépêche Rugby XV",
-      "url": "https://www.ladepeche.fr/2027/01/02/le-pere-noel-est-passe-a-mazeres-cassagne-13728340.php",
-      "publishedAt": "2027-01-02T04:38:10.000Z"
-    },
-    {
-      "id": "sudouest-rugby-aYFq1hx5gxSJrF",
-      "title": "DIRECT. Top 14 : suivez Aviron Bayonnais - Stade Toulousain en live commenté",
-      "summary": "L’Aviron Bayonnais reçoit le Stade Toulousain à Jean-Dauger, ce samedi soir, dans un stade qui ne réussit pas aux quadruples champions de France en titre, revenus à chaque fois bredouilles du Pays basque",
-      "source": "Sud Ouest Rugby",
-      "url": "https://www.sudouest.fr/sport/rugby/aviron-bayonnais/direct-top-14-suivez-aviron-bayonnais-stade-toulousain-en-live-commente-32079418.php",
-      "publishedAt": "2027-01-02T04:30:00.000Z"
+      "id": "breaking-rmc-OJ41jky7kPPptA",
+      "title": "Très serrée la course au maintien? \"C’est une très bonne nouvelle pour le Top 14\"",
+      "summary": "Trois clubs en un point. Cette année, la course au maintien dans le TOP 14 tient tous les spectateurs en haleine. La bagarre entre Castres, Vannes et Perpignan promet une belle deuxième partie de saison.",
+      "source": "RMC Sport Rugby",
+      "url": "https://rmcsport.bfmtv.com/rugby/top-14/tres-serree-la-course-au-maintien-c-est-une-tres-bonne-nouvelle-pour-le-top-14_AV-202701010240.html",
+      "publishedAt": "2027-01-01T13:48:56.000Z"
     }
   ]
 }
