@@ -1,6 +1,16 @@
 {
-  "updatedAt": "2027-01-02T14:25:39.180Z",
+  "updatedAt": "2027-01-02T16:25:47.442Z",
   "videos": [
+    {
+      "videoId": "uBdshcInsqo",
+      "title": "TOP 14 - Le premier essai de l'année il est pour Attissogbe 👍",
+      "channelTitle": "TOP 14 - Officiel",
+      "publishedAt": "2027-01-02T16:13:06.000Z",
+      "thumbnailUrl": "https://i.ytimg.com/vi/uBdshcInsqo/hqdefault.jpg",
+      "watchUrl": "https://www.youtube.com/watch?v=uBdshcInsqo",
+      "category": "resume",
+      "tag": "top14"
+    },
     {
       "videoId": "_-cFi-KKGbM",
       "title": "EPIC BATTLE | Union Bordeaux Bègles v Munster Rugby | Investec Champions Cup 2025",
@@ -198,16 +208,6 @@
       "publishedAt": "2026-12-29T14:38:12.000Z",
       "thumbnailUrl": "https://i.ytimg.com/vi/HvLpGcCrA9I/hqdefault.jpg",
       "watchUrl": "https://www.youtube.com/watch?v=HvLpGcCrA9I",
-      "category": "resume",
-      "tag": "top14"
-    },
-    {
-      "videoId": "2e6svLzLOtw",
-      "title": "TOP 14 Best Of 2026 - Kevin Bralley sait se faire respecter 🫡",
-      "channelTitle": "TOP 14 - Officiel",
-      "publishedAt": "2026-12-29T14:36:05.000Z",
-      "thumbnailUrl": "https://i.ytimg.com/vi/2e6svLzLOtw/hqdefault.jpg",
-      "watchUrl": "https://www.youtube.com/watch?v=2e6svLzLOtw",
       "category": "resume",
       "tag": "top14"
     },

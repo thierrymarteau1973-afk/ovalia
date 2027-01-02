@@ -1,8 +1,16 @@
 {
-  "updatedAt": "2027-01-02T16:16:32.590Z",
+  "updatedAt": "2027-01-02T16:25:47.442Z",
   "items": [
     {
-      "id": "breaking-rugbyrama-nW4wNuYevUB96U",
+      "id": "rugbyrama-PgkkAhI9chDQ5R",
+      "title": "Direct. Top 14. Lyon - Racing 92. Le Lou vise le top 4... Suivez le match de la 14ème journée",
+      "summary": "Bonjour et bienvenue sur Rugbyrama pour suivre le direct commenté de la rencontre qui oppose Lyon au Racing 92 pour le compte de la 14e journée de Top 14.",
+      "source": "Rugbyrama",
+      "url": "https://www.rugbyrama.fr/2027/01/02/direct-top-14-lyon-racing-92-le-lou-vise-le-top-4-suivez-le-match-de-la-14eme-journee-13728462.php",
+      "publishedAt": "2027-01-02T16:18:33.000Z"
+    },
+    {
+      "id": "rugbyrama-nW4wNuYevUB96U",
       "title": "Direct. Top 14. Clermont - Vannes. Clermont à l'heure des bonnes résolutions face aux Bretons ?... Suivez le match de la 14ème journée",
       "summary": "Bonjour et bienvenue sur Rugbyrama pour suivre le direct commenté de la rencontre qui oppose Clermont à Vannes pour le compte de la 14e journée de Top 14.",
       "source": "Rugbyrama",
@@ -10,7 +18,15 @@
       "publishedAt": "2027-01-02T16:12:09.000Z"
     },
     {
-      "id": "breaking-rugbyrama-ONbJHnnh8zaFnX",
+      "id": "sudouest-landes-TzrnwmmdlkS1QL",
+      "title": "Le Récap Landes : les 5 infos à retenir ce samedi 2 janvier 2027",
+      "summary": "Retrouvez Le Récap de 17 h 30, les 5 infos à retenir dans votre département",
+      "source": "Sud Ouest Landes",
+      "url": "https://www.sudouest.fr/redaction/rendez-vous-sud-ouest/le-recap-landes-les-5-infos-a-retenir-ce-samedi-2-janvier-2027-32089462.php",
+      "publishedAt": "2027-01-02T16:11:31.000Z"
+    },
+    {
+      "id": "rugbyrama-ONbJHnnh8zaFnX",
       "title": "Direct. Top 14. Stade français - Castres. Paris veut surfer sur sa belle dynamique... Suivez le match de la 14ème journée",
       "summary": "Bonjour et bienvenue sur Rugbyrama pour suivre le direct commenté de la rencontre qui oppose le Stade français à Castres pour le compte de la 14e journée de Top 14.",
       "source": "Rugbyrama",
@@ -18,7 +34,15 @@
       "publishedAt": "2027-01-02T16:10:14.000Z"
     },
     {
-      "id": "breaking-rugbyrama-421wHRJXi5dYX2",
+      "id": "rugbyrama-LTTuSCy8GDLdNh",
+      "title": "Top 14 - Les notes de La Rochelle - Pau : Semi Lagivala dans ses œuvres, Rémi Picquette passe à côté",
+      "summary": "Dans une rencontre finalement indécise, La Rochelle a pu compter sur ses individualités offensives, notamment Semi Lagivala et Simeli Daunivucu, tandis que l'ancien de la maison Rémi Picquette est passé à côté de son...",
+      "source": "Rugbyrama",
+      "url": "https://www.rugbyrama.fr/2027/01/02/top-14-les-notes-de-la-rochelle-pau-semi-lagivala-dans-ses-oeuvres-remi-picquette-passe-a-cote-13728620.php",
+      "publishedAt": "2027-01-02T16:06:10.000Z"
+    },
+    {
+      "id": "rugbyrama-421wHRJXi5dYX2",
       "title": "Direct. Top 14. UBB - Perpignan. Les Bordelais veulent confirmer leur victoire à l'extérieur... Suivez le match de la 14ème journée",
       "summary": "Bonjour et bienvenue sur Rugbyrama pour suivre le direct commenté de la rencontre qui oppose l'Union Bordeaux-Bègles à Perpignan pour le compte de la 14e journée de Top 14.",
       "source": "Rugbyrama",
@@ -26,7 +50,7 @@
       "publishedAt": "2027-01-02T16:02:32.000Z"
     },
     {
-      "id": "breaking-rugbyrama-4J9bw_AbaWWvcL",
+      "id": "rugbyrama-4J9bw_AbaWWvcL",
       "title": "Top 14 - Inégal mais valeureux, le Stade rochelais se relance en s'offrant le leader palois",
       "summary": "En difficulté ces dernières semaines, les Rochelais auraient pu trembler à la venue des Palois, leaders du championnat. La fin a été très tendue, les Palois passant près de l'exploit. Mais l'essentiel a été conservé...",
       "source": "Rugbyrama",
@@ -34,15 +58,7 @@
       "publishedAt": "2027-01-02T15:58:15.000Z"
     },
     {
-      "id": "breaking-rugbyrama-PgkkAhI9chDQ5R",
-      "title": "Direct. Top 14. Lyon - Racing 92. Le Lou vise le top 4... Suivez le match de la 14ème journée",
-      "summary": "Bonjour et bienvenue sur Rugbyrama pour suivre le direct commenté de la rencontre qui oppose Lyon au Racing 92 pour le compte de la 14e journée de Top 14.",
-      "source": "Rugbyrama",
-      "url": "https://www.rugbyrama.fr/2027/01/02/direct-top-14-lyon-racing-92-le-lou-vise-le-top-4-suivez-le-match-de-la-14eme-journee-13728462.php",
-      "publishedAt": "2027-01-02T15:56:54.000Z"
-    },
-    {
-      "id": "breaking-lequipe-IvjukeSlD82uX6",
+      "id": "lequipe-rugby-IvjukeSlD82uX6",
       "title": "Clermont annonce la prolongation du deuxième-ligne Thibaud Lanen jusqu'en 2029",
       "summary": "Avant le match contre Vannes samedi, Clermont a annoncé la prolongation de contrat du deuxième-ligne Thibaud Lanen jusqu'en 2029 (avec une autre année en option).",
       "source": "L'Équipe Rugby",
@@ -50,7 +66,31 @@
       "publishedAt": "2027-01-02T15:55:59.000Z"
     },
     {
-      "id": "breaking-lequipe-VaV0wZQiOmioJO",
+      "id": "sudouest-landes-s2_ufFRggcXMAs",
+      "title": "Landes : l’agenda de vos communes du 2 janvier 2027",
+      "summary": "Découvrez les rendez-vous qui rythmeront la vie de vos communes landaises dans les prochains jours. Au programme, des projections cinématographiques, des assemblées générales et des réunions de vœux municipaux.",
+      "source": "Sud Ouest Landes",
+      "url": "https://www.sudouest.fr/landes/landes-l-agenda-de-vos-communes-du-2-janvier-2027-32088876.php",
+      "publishedAt": "2027-01-02T15:39:37.000Z"
+    },
+    {
+      "id": "rugbyrama-Wq7XY4xHIjhY4e",
+      "title": "Top 14 - La Rochelle - Pau : revivez le match d'ouverture à grand suspense de la 14e journée",
+      "summary": "Bonjour et bienvenue sur Rugbyrama pour revivre le direct commenté de la rencontre qui oppose le Stade rochelais à la Section paloise pour le compte de la 14e journée de Top 14.",
+      "source": "Rugbyrama",
+      "url": "https://www.rugbyrama.fr/2027/01/02/direct-top-14-la-rochelle-pau-les-rochelais-recoivent-le-leader-palois-suivez-le-match-de-la-14eme-journee-13728426.php",
+      "publishedAt": "2027-01-02T15:38:20.000Z"
+    },
+    {
+      "id": "rugbyrama-SEkQmVseq7aFr7",
+      "title": "Transferts Top 14 - Thibaud Lanen prolonge à Clermont jusqu’en 2029",
+      "summary": "En marge de Clermont - Vannes, Jean-Claude Pats, le président de l'ASM, a annoncé la prolongation de Thibaud Lanen jusqu'en 2029.",
+      "source": "Rugbyrama",
+      "url": "https://www.rugbyrama.fr/2027/01/02/transferts-top-14-thibaud-lanen-prolonge-a-clermont-jusquen-2029-13728762.php",
+      "publishedAt": "2027-01-02T15:37:30.000Z"
+    },
+    {
+      "id": "lequipe-rugby-VaV0wZQiOmioJO",
       "title": "La Rochelle se relance en Top 14 en s'offrant le leader Pau",
       "summary": "La Rochelle, qui restait sur trois défaites de rang en Top 14, s'est imposée de justesse face à Pau, ce samedi, en ouverture de la 14e journée (34-31). La Section, leader, doit se contenter du bonus défensif et a provisoirement quatre points d'avance sur Toulouse, attendu à Bayonne dans la soirée (21 heures).",
       "source": "L'Équipe Rugby",
@@ -58,7 +98,15 @@
       "publishedAt": "2027-01-02T15:23:20.000Z"
     },
     {
-      "id": "breaking-lequipe-FbaF1x-WMgE2fp",
+      "id": "ladepeche-rugby-8cX-h3rmiLCAax",
+      "title": "Les joueurs de l'Aviron castrais découvrent le stade Pierre-Fabre face au CO Castelnau pour un match crucial",
+      "summary": "Dimanche 10 janvier, l'Aviron castrais affrontera le Club olympique castelnau au stade Pierre-Fabre, habituellement réservé au Castres olympique, pour la 12e journée de Régionale 1. Cette rencontre symbolique...",
+      "source": "La Dépêche Rugby XV",
+      "url": "https://www.ladepeche.fr/2027/01/02/les-joueurs-de-laviron-castrais-decouvrent-le-stade-pierre-fabre-face-au-co-castelnau-pour-un-match-crucial-13727453.php",
+      "publishedAt": "2027-01-02T15:01:09.000Z"
+    },
+    {
+      "id": "lequipe-rugby-FbaF1x-WMgE2fp",
       "title": "« Il faut développer la culture de la gagne et l'envie d'aller au Stade de France » : septième à mi-saison, Bayonne veut voir plus grand en Top 14",
       "summary": "Septième à mi-parcours, Bayonne peine encore à jouer les premiers rôles en Top 14. Les dirigeants et le staff ont identifié des lacunes, à la fois financières et sportives, à combler.",
       "source": "L'Équipe Rugby",
@@ -66,7 +114,7 @@
       "publishedAt": "2027-01-02T14:52:00.000Z"
     },
     {
-      "id": "breaking-lequipe-0Qy25ws7F6M1RO",
+      "id": "lequipe-rugby-0Qy25ws7F6M1RO",
       "title": "Le match entre l'UBB et Perpignan maintenu malgré les inondations autour du stade Chaban-Delmas à Bordeaux",
       "summary": "Malgré le passage de la tempête Éric et les inondations autour du stade Chaban-Delmas, la rencontre de la 14e journée de Top 14 entre l'UBB et Perpignan a bien été maintenue ce samedi, à 16h35. L'accès à l'enceinte sera tout de même compliqué.",
       "source": "L'Équipe Rugby",
@@ -74,7 +122,7 @@
       "publishedAt": "2027-01-02T14:51:25.000Z"
     },
     {
-      "id": "breaking-lequipe-LsNaHBPQpEfVKw",
+      "id": "lequipe-rugby-LsNaHBPQpEfVKw",
       "title": "Constamment à la lutte, jamais ridicule : Vannes progresse grâce à ses nombreuses recrues",
       "summary": "Si le promu vannetais, qui se déplace à Clermont samedi (16h35), est encore dans la bataille pour le maintien en Top 14, il le doit en partie à l'adaptation et l'efficacité de ses nouveaux joueurs.",
       "source": "L'Équipe Rugby",
@@ -82,84 +130,36 @@
       "publishedAt": "2027-01-02T14:42:00.000Z"
     },
     {
-      "id": "breaking-lequipe-ozp-4qVVjImiDm",
-      "title": "Émilien Gailleton, confessions d'un obsédé de la perfection qui essaie de se mettre moins de pression : « C'est débile de rester enfermé dans un schéma »",
-      "summary": "Le centre international de Pau Émilien Gailleton, titulaire face à La Rochelle samedi après-midi (14 h 30), a longtemps voulu tout contrôler dans sa vie avant de se lancer dans une quête de légèreté. Un équilibre pas toujours évident à trouver.",
-      "source": "L'Équipe Rugby",
-      "url": "https://www.lequipe.fr/Rugby/Article/Emilien-gailleton-confessions-d-un-obsede-de-la-perfection-qui-essaie-de-se-mettre-moins-de-pression-c-est-debile-de-rester-enferme-dans-un-schema/1754015#at_medium=RSS_feeds",
-      "publishedAt": "2027-01-02T11:36:00.000Z"
-    },
-    {
-      "id": "breaking-rugbyrama-AHTgQHbCNx2Izc",
-      "title": "Top 14 - \"C’est une perspective inédite pour moi mais passionnante de jouer le maintien\" : Ross Byrne est attendu comme le Messie à Castres",
-      "summary": "Le numéro 10 irlandais, fraîchement débarqué au CO, devrait jouer ses premières minutes sous ses nouvelles couleurs face aux parisiens.",
+      "id": "rugbyrama-EX7qcbN4B-81BM",
+      "title": "Top 14 - À quelle heure et sur quelle chaîne voir l'alléchant duel entre Bayonne et Toulouse ?",
+      "summary": "Ce samedi soir, l'Aviron bayonnais reçoit le Stade toulousain dans le cadre de la 14e journée de la Top 14. Découvrez toutes les informations à connaître avant ce match !",
       "source": "Rugbyrama",
-      "url": "https://www.rugbyrama.fr/2027/01/02/top-14-cest-une-perspective-inedite-pour-moi-mais-passionnante-de-jouer-le-maintien-ross-byrne-est-attendu-comme-le-messie-a-castres-13724948.php",
-      "publishedAt": "2027-01-02T11:02:02.000Z"
+      "url": "https://www.rugbyrama.fr/2027/01/02/top-14-a-quelle-heure-et-sur-quelle-chaine-voir-lallechant-duel-entre-bayonne-et-toulouse-13727294.php",
+      "publishedAt": "2027-01-02T14:37:48.000Z"
     },
     {
-      "id": "breaking-lequipe-BnWp7sqHooZ0jx",
-      "title": "Un Irlandais pour sauver Castres, des Catalans fanny en Gironde, Capilla de retour face à ses futurs coéquipiers : tout ce qu'il faut savoir sur la 14e journée de Top 14",
-      "summary": "Place à 2027 et à la phase retour du Top 14. Le leader palois se sait attendu à La Rochelle samedi (14h30), alors que les quatre derniers du classement vont poursuivre leur lutte à distance pour le maintien en déplacement.",
-      "source": "L'Équipe Rugby",
-      "url": "https://www.lequipe.fr/Rugby/Actualites/Un-irlandais-pour-sauver-castres-des-catalans-fanny-en-gironde-capilla-de-retour-face-a-ses-futurs-coequipiers-tout-ce-qu-il-faut-savoir-sur-la-14e-journee-de-top-14/1754184#at_medium=RSS_feeds",
-      "publishedAt": "2027-01-02T10:06:00.000Z"
+      "id": "sudouest-rugby-YbFnGTtpGiI-1q",
+      "title": "Stade Rochelais : Davit Niniashvili, forfait, est remplacé par Avakuki Nuisalelekitoga face à Pau",
+      "summary": "L’ailier géorgien cède sa place, ce samedi, au Fidjien, pour qui ce sera la deuxième titularisation sous le maillot rochelais",
+      "source": "Sud Ouest Rugby",
+      "url": "https://www.sudouest.fr/sport/rugby/stade-rochelais/stade-rochelais-davit-niniashvili-forfait-est-remplace-par-avakuki-nuisalelekitoga-face-a-pau-32087184.php",
+      "publishedAt": "2027-01-02T13:26:21.000Z"
     },
     {
-      "id": "breaking-ladepeche-YUa5GNL1b9BCOv",
-      "title": "Débuts à Moissac, échec à Agen et éclosion au Stade Toulousain : le parcours atypique du Tarn-et-Garonnais Célian Pouzelgues raconté par ceux qui l'ont vu grandir",
-      "summary": "Passé par Moissac, Agen puis Valence-d’Agen avant de rejoindre le Stade Toulousain, Célian Pouzelgues a construit son parcours loin des trajectoires toutes tracées. À 23 ans, le jeune Tarn-et-Garonnais commence à se...",
-      "source": "La Dépêche Rugby XV",
-      "url": "https://www.ladepeche.fr/2027/01/02/debuts-a-moissac-echec-a-agen-et-eclosion-au-stade-toulousain-le-parcours-atypique-du-tarn-et-garonnais-celian-pouzelgues-raconte-par-ceux-qui-lont-vu-13724119.php",
-      "publishedAt": "2027-01-02T09:43:12.000Z"
-    },
-    {
-      "id": "breaking-ladepeche-cSS5aZGJaHcNRF",
-      "title": "Stade Toulousain : privés d'Antoine Dupont et de Thomas Ramos, les \"rouge et noir\" parviendront-ils à l'emporter à Bayonne... À quelle heure et sur quelle chaîne suivre la rencontre ?",
-      "summary": "Toulouse se déplace à Bayonne ce samedi 2 janvier pour le début de la phase retour du Top 14. Malgré l'absence de certains cadres, les Haut-Garonnais font tout de même le voyage au pays Basque avec des ambitions....",
-      "source": "La Dépêche Rugby XV",
-      "url": "https://www.ladepeche.fr/2027/01/02/stade-toulousain-prives-dantoine-dupont-et-de-thomas-ramos-les-rouge-et-noir-parviendront-ils-a-lemporter-a-bayonne-a-quelle-heure-et-sur-quelle-13728453.php",
-      "publishedAt": "2027-01-02T09:41:04.000Z"
-    },
-    {
-      "id": "breaking-ladepeche-8F_xM9xsMQhyO1",
-      "title": "Dans la course au top 6 en Pro D2, Charles Laloi joueur le plus utilisé et meilleur marqueur d'essais... le bilan de mi-saison du SU Agen en statistiques",
-      "summary": "Le SU Agen, septième de Pro D2 avec 38 points, reste en lice pour les play-offs malgré un point de pénalité. Avec 42 joueurs utilisés, Charles Laloi se distingue comme meilleur marqueur d'essais. Le club, qui entame...",
-      "source": "La Dépêche Rugby XV",
-      "url": "https://www.ladepeche.fr/2027/01/02/dans-la-course-au-top-6-en-pro-d2-charles-laloi-joueur-le-plus-utilise-et-meilleur-marqueur-dessais-le-bilan-de-mi-saison-du-su-agen-en-statistiques-13727322.php",
-      "publishedAt": "2027-01-02T08:02:02.000Z"
-    },
-    {
-      "id": "breaking-lequipe-lYc4xPZK5hltui",
-      "title": "À quelle heure et sur quelle chaîne voir Aviron Bayonnais - Stade Toulousain en Top 14 ?",
-      "summary": "Pour le compte de la quatorzième journée de Top 14, l'Aviron Bayonnais reçoit le Stade Toulousain. Retrouvez ici toutes les informations concernant la rencontre.",
-      "source": "L'Équipe Rugby",
-      "url": "https://www.lequipe.fr/Rugby/Actualites/A-quelle-heure-et-sur-quelle-chaine-voir-aviron-bayonnais-stade-toulousain-en-top-14/1754037#at_medium=RSS_feeds",
-      "publishedAt": "2027-01-02T08:00:00.000Z"
-    },
-    {
-      "id": "breaking-ladepeche-iHarS5rAIlXwFo",
-      "title": "Rugby : à Auch, les anciens du FCAG présentent leurs vœux pour 2027... et annoncent deux dates incontournables",
-      "summary": "L'Amicale des Anciens Joueurs du FCAG annonce deux événements majeurs pour 2027 à Auch. Le 6 février, un rassemblement annuel avec repas et match de rugby est prévu. Le 30 avril, un concert du groupe \"Combo Jazz 124\"...",
-      "source": "La Dépêche Rugby XV",
-      "url": "https://www.ladepeche.fr/2027/01/02/rugby-a-auch-les-anciens-du-fcag-presentent-leurs-voeux-pour-2027-et-annoncent-deux-dates-incontournables-13726463.php",
-      "publishedAt": "2027-01-02T07:30:02.000Z"
-    },
-    {
-      "id": "breaking-ladepeche-blNKLoaGtv1fAh",
-      "title": "Stade Toulousain : \"Ça ne collait pas...\" Ugo Mola explique comment \"un garçon qui était hyper talentueux chez nous\" a dû partir du club avant de devenir international",
-      "summary": "Véritable usine à champions, le Stade Toulousain a également vu certains de ses plus grands talents partir éclore sous d'autres horizons. Manager des \"rouge et noir\", Ugo Mola a pris l'exemple de Florian Verhaghe, \"un...",
-      "source": "La Dépêche Rugby XV",
-      "url": "https://www.ladepeche.fr/2027/01/02/stade-toulousain-ca-ne-collait-pas-ugo-mola-explique-comment-un-garcon-qui-etait-hyper-talentueux-chez-nous-a-du-partir-du-club-avant-de-devenir-13727518.php",
-      "publishedAt": "2027-01-02T06:31:03.000Z"
-    },
-    {
-      "id": "breaking-rugbyrama-ka8bPlfvrOJ_J1",
-      "title": "Top 14 - \"C’est un compétiteur\" : le prêt gagnant de Guillaume Cramont (Bayonne) qui va retrouver Toulouse, son ancien club",
-      "summary": "Arrivé à l’été 2026 à Bayonne, où il a été prêté par le Stade toulousain, Guillaume Cramont s’est assez vite imposé comme une des valeurs sûres du pack.",
+      "id": "rugbyrama-IArATeoSF3XKLp",
+      "title": "Top 14 - Davit Niniashvili (La Rochelle) forfait de dernière minute, remplacé dans le quinze de départ par un jeune joueur pour défier le leader palois",
+      "summary": "Le Stade rochelais devra faire sans l'international géorgien Davit Niniashvili pour le choc d'ouverture de la 14e journée de Top 14. Malade, l'absence de l'ailier oblige la ligne de trois-quarts rochelaise à se...",
       "source": "Rugbyrama",
-      "url": "https://www.rugbyrama.fr/2027/01/02/top-14-cest-un-competiteur-le-pret-gagnant-de-guillaume-cramont-bayonne-qui-va-retrouver-toulouse-son-ancien-club-13723706.php",
-      "publishedAt": "2027-01-02T06:01:08.000Z"
+      "url": "https://www.rugbyrama.fr/2027/01/02/top-14-davit-niniashvili-la-rochelle-forfait-de-derniere-minute-remplace-dans-le-quinze-de-depart-par-un-jeune-joueur-pour-defier-le-leader-palois-13728621.php",
+      "publishedAt": "2027-01-02T13:21:01.000Z"
+    },
+    {
+      "id": "sudouest-rugby-kkmeRR6HPWbZ79",
+      "title": "DIRECT. La Section Paloise tombe à La Rochelle, doublé français en Coupe du monde de ski alpin, l’OM se déplace à Brest en Ligue 1... Suivez les temps forts sportifs de ce samedi",
+      "summary": "Comptes rendus, réactions, analyses, vidéos : les points chauds de la journée de sport sont à suivre en direct commenté",
+      "source": "Sud Ouest Rugby",
+      "url": "https://www.sudouest.fr/sport/rugby/top14/direct-double-francais-en-ski-alpin-le-stade-rochelais-face-a-la-section-paloise-en-top-14-suivez-les-temps-forts-sportifs-de-ce-samedi-2-janvier-32087047.php",
+      "publishedAt": "2027-01-02T13:15:47.000Z"
     }
   ]
 }

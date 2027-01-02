@@ -1,14 +1,29 @@
 {
-  "updatedAt": "2027-01-02T14:25:39.183Z",
+  "updatedAt": "2027-01-02T16:25:47.446Z",
   "season": "2026-2027",
   "competitions": {
     "top14": {
       "competitionId": "top14",
       "season": "2026-2027",
-      "updatedAt": "2027-01-02T14:25:41.522Z",
+      "updatedAt": "2027-01-02T16:25:50.117Z",
       "sourceName": "LNR Top 14 (Officiel)",
       "sourceUrl": "https://top14.lnr.fr/",
       "results": [
+        {
+          "id": "lnr-top14-j14-stade-rochelais-vs-section-paloise",
+          "competition": "top14",
+          "round": "J14",
+          "dateIso": "2027-01-02T15:00:00+01:00",
+          "homeTeam": "Stade Rochelais",
+          "awayTeam": "Section Paloise",
+          "homeScore": 34,
+          "awayScore": 31,
+          "status": "finished",
+          "broadcaster": "Canal+ / Canal+ Sport",
+          "venue": null,
+          "sourceUrl": "https://top14.lnr.fr/feuille-de-match/2026-2027/j14/11913-la-rochelle-pau",
+          "lineup": null
+        },
         {
           "id": "lnr-top14-j13-section-paloise-vs-asm-clermont",
           "competition": "top14",
@@ -224,16 +239,16 @@
         {
           "rank": 1,
           "clubName": "Section Paloise",
-          "played": 13,
+          "played": 14,
           "won": 10,
           "drawn": 0,
-          "lost": 3,
-          "pointsFor": 488,
-          "pointsAgainst": 333,
-          "diff": 155,
-          "offensiveBonus": 6,
+          "lost": 4,
+          "pointsFor": 519,
+          "pointsAgainst": 367,
+          "diff": 152,
+          "offensiveBonus": 7,
           "defensiveBonus": 0,
-          "points": 46
+          "points": 47
         },
         {
           "rank": 2,
@@ -293,6 +308,20 @@
         },
         {
           "rank": 6,
+          "clubName": "Stade Rochelais",
+          "played": 14,
+          "won": 7,
+          "drawn": 0,
+          "lost": 7,
+          "pointsFor": 344,
+          "pointsAgainst": 377,
+          "diff": -33,
+          "offensiveBonus": 3,
+          "defensiveBonus": 0,
+          "points": 31
+        },
+        {
+          "rank": 7,
           "clubName": "RC Toulon",
           "played": 13,
           "won": 6,
@@ -306,7 +335,7 @@
           "points": 31
         },
         {
-          "rank": 7,
+          "rank": 8,
           "clubName": "Aviron Bayonnais",
           "played": 13,
           "won": 6,
@@ -320,7 +349,7 @@
           "points": 30
         },
         {
-          "rank": 8,
+          "rank": 9,
           "clubName": "ASM Clermont",
           "played": 13,
           "won": 6,
@@ -334,7 +363,7 @@
           "points": 29
         },
         {
-          "rank": 9,
+          "rank": 10,
           "clubName": "Stade Français Paris",
           "played": 13,
           "won": 6,
@@ -346,20 +375,6 @@
           "offensiveBonus": 3,
           "defensiveBonus": 0,
           "points": 29
-        },
-        {
-          "rank": 10,
-          "clubName": "Stade Rochelais",
-          "played": 13,
-          "won": 6,
-          "drawn": 0,
-          "lost": 7,
-          "pointsFor": 310,
-          "pointsAgainst": 346,
-          "diff": -36,
-          "offensiveBonus": 3,
-          "defensiveBonus": 0,
-          "points": 27
         },
         {
           "rank": 11,
@@ -419,21 +434,6 @@
         }
       ],
       "upcoming": [
-        {
-          "id": "lnr-top14-j14-stade-rochelais-vs-section-paloise",
-          "competition": "top14",
-          "round": "J14",
-          "dateIso": "2027-01-02T14:30:00+01:00",
-          "homeTeam": "Stade Rochelais",
-          "awayTeam": "Section Paloise",
-          "homeScore": null,
-          "awayScore": null,
-          "status": "upcoming",
-          "broadcaster": "Canal+ / Canal+ Sport",
-          "venue": null,
-          "sourceUrl": "https://top14.lnr.fr/",
-          "lineup": null
-        },
         {
           "id": "lnr-top14-j14-union-bordeaux-begles-vs-usa-perpignan",
           "competition": "top14",
@@ -531,7 +531,7 @@
     "prod2": {
       "competitionId": "prod2",
       "season": "2026-2027",
-      "updatedAt": "2027-01-02T14:25:42.444Z",
+      "updatedAt": "2027-01-02T16:25:50.744Z",
       "sourceName": "LNR Pro D2 (Officiel)",
       "sourceUrl": "https://prod2.lnr.fr/",
       "results": [
@@ -1130,7 +1130,7 @@
     "elite1": {
       "competitionId": "elite1",
       "season": "2026-2027",
-      "updatedAt": "2027-01-02T14:25:39.183Z",
+      "updatedAt": "2027-01-02T16:25:47.446Z",
       "sourceName": "FFR Compétitions / ItsRugby — Élite 1 Féminine",
       "sourceUrl": "https://competitions.ffr.fr/competitions/elite-1-feminine.html",
       "results": [],
@@ -1283,7 +1283,7 @@
     "elite2": {
       "competitionId": "elite2",
       "season": "2026-2027",
-      "updatedAt": "2027-01-02T14:25:39.183Z",
+      "updatedAt": "2027-01-02T16:25:47.446Z",
       "sourceName": "FFR Compétitions / ItsRugby — Élite 2 Féminine",
       "sourceUrl": "https://competitions.ffr.fr/competitions/elite-2-feminine.html",
       "results": [],
@@ -1436,7 +1436,7 @@
     "champions-cup": {
       "competitionId": "champions-cup",
       "season": "2026-2027",
-      "updatedAt": "2027-01-02T14:25:39.183Z",
+      "updatedAt": "2027-01-02T16:25:47.446Z",
       "sourceName": "EPCR Champions Cup (Officiel)",
       "sourceUrl": "https://www.epcrugby.com/champions-cup/matches/pool-tables",
       "results": [],
@@ -1809,7 +1809,7 @@
     "challenge-cup": {
       "competitionId": "challenge-cup",
       "season": "2026-2027",
-      "updatedAt": "2027-01-02T14:25:39.183Z",
+      "updatedAt": "2027-01-02T16:25:47.446Z",
       "sourceName": "EPCR Challenge Cup (Officiel)",
       "sourceUrl": "https://www.epcrugby.com/challenge-cup/matches/pool-tables",
       "results": [],
@@ -2093,7 +2093,7 @@
   "france": {
     "xv-masculin": {
       "teamId": "xv-masculin",
-      "updatedAt": "2027-01-02T14:25:39.183Z",
+      "updatedAt": "2027-01-02T16:25:47.446Z",
       "sourceName": "FFR / Tournoi des 6 Nations",
       "sourceUrl": "https://www.ffr.fr/equipe-de-france/rugby-a-xv/xv-de-france-masculin",
       "worldRugbyRank": null,
@@ -2188,7 +2188,7 @@
     },
     "xv-feminin": {
       "teamId": "xv-feminin",
-      "updatedAt": "2027-01-02T14:25:39.183Z",
+      "updatedAt": "2027-01-02T16:25:47.446Z",
       "sourceName": "FFR / Tournoi des 6 Nations Féminin",
       "sourceUrl": "https://www.ffr.fr/equipe-de-france/rugby-a-xv/xv-de-france-feminin",
       "worldRugbyRank": null,
@@ -2283,7 +2283,7 @@
     },
     "france-u20": {
       "teamId": "france-u20",
-      "updatedAt": "2027-01-02T14:25:39.183Z",
+      "updatedAt": "2027-01-02T16:25:47.446Z",
       "sourceName": "FFR / Tournoi des 6 Nations U20",
       "sourceUrl": "https://www.ffr.fr/equipe-de-france/rugby-a-xv/france-moins-20-ans",
       "worldRugbyRank": null,
