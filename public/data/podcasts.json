@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-02T00:31:52.520Z",
+  "updatedAt": "2027-01-02T02:36:35.643Z",
   "audio": [
     {
       "id": "podcast-itunes-1085539213-iOfbJKY3u4NkrT",
@@ -186,6 +186,17 @@
       "duration": "00:57:48"
     },
     {
+      "id": "podcast-itunes-1478795556-gbSnTe-E23pQ6n",
+      "title": "Ep. 197: Romain Poite - Nouvelles directions du rugby et de l'arbitrage",
+      "showName": "Pack de Potes Rugby Podcast",
+      "description": "Ep. 197: Romain Poite - Nouvelles directions du rugby et de l'arbitrage Le Pack est toujours heureux de retrouver ses Potes ! Et nous voici donc ravis d'accueillir pour la troisième fois Romain Poite ! Ancien arbitre international (et élu 6 fois meilleur arbitre français !), passé notamment par Toulon et aujourd'hui impliqué dans l'encadrement de l'arbitrage à la FFR, Romain revient au micro pour partager son parcour",
+      "publishedAt": "2026-12-09T05:00:00.000Z",
+      "audioUrl": "https://audio.ausha.co/od7WZSaPJXmM.mp3?t=1796732992",
+      "episodeUrl": "https://podcast.ausha.co/pack-de-potes-rugby-podcast/ep-197-romain-poite-nouvelles-directions-du-rugby-et-de-l-arbitrage",
+      "imageUrl": "https://image.ausha.co/Liv6M1v3yVxpWmJ1bt4Bp9PlaAtpJedLWMp6ApEt_1400x1400.jpeg?t=1796733044",
+      "duration": "40:05"
+    },
+    {
       "id": "podcast-itunes-1278958831-7pxnMCoazaHsF4",
       "title": "Le Castres Olympique en route vers la Pro D2 ?",
       "showName": "Crunch, le podcast rugby de L'Équipe",
@@ -238,6 +249,17 @@
       "episodeUrl": "https://podcasters.spotify.com/pod/show/rugbyphysio/episodes/XV-de-FRANCE--le-grand-BILAN--moins-dun-an-de-la-coupe-du-monde-e3tc681",
       "imageUrl": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/44385437/44385437-1796154147425-f272d4a08405f.jpg",
       "duration": "00:45:08"
+    },
+    {
+      "id": "podcast-itunes-1478795556-BinudD2_fZy8AL",
+      "title": "Ep. 196: UNE PURE FOLIE !!! - France vs Afrique du Sud - Finale Nations Championship 2026",
+      "showName": "Pack de Potes Rugby Podcast",
+      "description": "Ep. 196: UNE PURE FOLIE !!! - France vs Afrique du Sud - la Finale Nations Championship 2026 Finale en apothéose pour cette nouvelle compétition Nord Sud, et les premiers à jamais à la remporter sont bien les bleus de France ! A l'issue d'une confrontation de styles où des français fabuleux passèrent parfois au travers mais ont maté des Springboks désespérants de brutalité. Dans un scenario complètement dingue les Bl",
+      "publishedAt": "2026-12-01T13:11:37.000Z",
+      "audioUrl": "https://audio.ausha.co/yORDzIadp8Wm.mp3?t=1796130616",
+      "episodeUrl": "https://podcast.ausha.co/pack-de-potes-rugby-podcast/ep-196-une-pure-folie-france",
+      "imageUrl": "https://image.ausha.co/rCz1FtDMkUOTmnlZrWgXlYlLNN2vD5nz00mVYf1k_1400x1400.jpeg?t=1796130697",
+      "duration": "47:51"
     },
     {
       "id": "podcast-itunes-1669771494-_iEsHO_p4KTZof",
@@ -302,28 +324,6 @@
       "audioUrl": "https://podcast-download.azerion.tech/azerion/crunch-le-podcast-rugby-de-lequipe/28dfb504-df84-486a-9686-0cb40bc685af.mp3",
       "episodeUrl": "https://shows.azerion.tech/crunch-le-podcast-rugby-de-lequipe/episodes/3502",
       "imageUrl": "https://podcast-cdn.azerion.tech/images/17081da5-31b7-40fb-9d03-e07a9a93ef3f/469868f2-6684-44d3-8360-4c06b9b99090.jpeg"
-    },
-    {
-      "id": "podcast-itunes-1643166616-z9yHx-W_i7ZX1Y",
-      "title": "XV de FRANCE : KING in the NORTH !🏉S06E13",
-      "showName": "Le PTIT BURO - L'émission RUGBY",
-      "description": "Tous les lundis 18h, l'émission rugby sur Twitch, Youtube et en podcast qui te résume l'actualité du rugby, en France (Top14, ProD2, Equipes de France) et partout dans le monde. Avec Alex Priam et Clément Combes voir parfois Joseph Ruiz, Rivenzi ou Nogodi ! Abonnez vous pour plus de rugby !",
-      "publishedAt": "2026-11-24T01:13:43.000Z",
-      "audioUrl": "https://traffic.megaphone.fm/APO3428238528.mp3",
-      "episodeUrl": "https://podcasters.spotify.com/pod/show/poneeey-club/episodes/XV-de-FRANCE--KING-in-the-NORTH--S06E13-e3stfvp",
-      "imageUrl": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/43283503/43283503-1780068948738-5a4fa03e9be36.jpg",
-      "duration": "01:53:36"
-    },
-    {
-      "id": "podcast-itunes-1708029060-jSxnijw7-uErxi",
-      "title": "L'After Rugby du samedi 21 novembre 2026",
-      "showName": "Intégrale Rugby",
-      "description": "Toute l'actualité du rugby en direct sur RMC tous les samedis.",
-      "publishedAt": "2026-11-21T22:46:01.000Z",
-      "audioUrl": "https://altice.simplecastaudio.com/31c6af2a-2013-42d6-ac3f-47f21d383cc8/episodes/f5cca1b0-e6ff-4f79-a3b3-37d6981b0666/audio/128/default.mp3?aid=rss_feed&amp;awCollectionId=31c6af2a-2013-42d6-ac3f-47f21d383cc8&amp;awEpisodeId=f5cca1b0-e6ff-4f79-a3b3-37d6981b0666&amp;category=Sports&amp;episode_published_at=2026-11-21T22%3A46%3A01&amp;episode_title=L%27After+Rugby+du+samedi+21+novembre+2026&amp;feed=psyGeCYl&amp;network=&amp;podcast_title=Int%C3%A9grale+Rugby+",
-      "episodeUrl": "https://integrale-rugby.simplecast.com/episodes/lafter-rugby-du-samedi-21-novembre-2026-X_rvSsaL",
-      "imageUrl": "https://image.simplecastcdn.com/images/1f33b729-4875-40ed-853c-de6e0f4706db/c5fa2cca-6b2d-435f-be41-994ef6a8642d/3000x3000/2ad08a03_4f62_4b92_a736_21ee34a0ed65.jpg?aid=rss_feed",
-      "duration": "00:22:11"
     }
   ]
 }
