@@ -1,9 +1,214 @@
 {
-  "updatedAt": "2027-01-02T06:31:36.352Z",
+  "updatedAt": "2027-01-02T08:32:50.214Z",
   "articles": [
     {
+      "id": "ladepeche-rugby-xbu-zC3-CFZqVh",
+      "title": "Oyonnax leader du classement, meilleure attaque et meilleure défense de la phase aller de Pro D2 2026-2027",
+      "summary": "Oyonnax domine le classement des meilleures attaques et défenses du championnat avec 579 points marqués et seulement 282 encaissés. Aurillac se distingue par ses 75 essais, tandis que Strachan d'Aurillac est le...",
+      "source": "La Dépêche Rugby XV",
+      "url": "https://www.ladepeche.fr/2027/01/02/oyonnax-leader-du-classement-meilleure-attaque-et-meilleure-defense-de-la-phase-aller-de-pro-d2-2026-2027-13727403.php",
+      "publishedAt": "2027-01-02T08:29:02.000Z",
+      "category": "presse-regionale",
+      "competition": "general",
+      "audioUrl": "https://images.ladepeche.fr/api/v1/images/view/6b37c41219caad761c0c2dd0/standard/image.jpg?v=1",
+      "tags": [
+        "prod2"
+      ]
+    },
+    {
+      "id": "ladepeche-rugby-8F_xM9xsMQhyO1",
+      "title": "Dans la course au top 6 en Pro D2, Charles Laloi joueur le plus utilisé et meilleur marqueur d'essais... le bilan de mi-saison du SU Agen en statistiques",
+      "summary": "Le SU Agen, septième de Pro D2 avec 38 points, reste en lice pour les play-offs malgré un point de pénalité. Avec 42 joueurs utilisés, Charles Laloi se distingue comme meilleur marqueur d'essais. Le club, qui entame...",
+      "source": "La Dépêche Rugby XV",
+      "url": "https://www.ladepeche.fr/2027/01/02/dans-la-course-au-top-6-en-pro-d2-charles-laloi-joueur-le-plus-utilise-et-meilleur-marqueur-dessais-le-bilan-de-mi-saison-du-su-agen-en-statistiques-13727322.php",
+      "publishedAt": "2027-01-02T08:02:02.000Z",
+      "category": "presse-regionale",
+      "competition": "general",
+      "audioUrl": "https://images.ladepeche.fr/api/v1/images/view/6b37c2b15efd9fa9010aceec/standard/image.jpg?v=1",
+      "tags": [
+        "prod2"
+      ]
+    },
+    {
+      "id": "rugbyrama-x4tB_qRy2d5KSy",
+      "title": "Top 14. Pour Toulon, cette réception de Montpellier est une question de fierté",
+      "summary": "Battu lors des deux dernières journées de Top 14, Toulon retrouve Mayol, près d’un mois après sa dernière réception en championnat, et Montpellier, une équipe qui l’avait humilié à l’aller (28-0). La déconvenue avait...",
+      "source": "Rugbyrama",
+      "url": "https://www.rugbyrama.fr/2027/01/02/top-14-pour-toulon-cette-reception-de-montpellier-est-une-question-de-fierte-13724383.php",
+      "publishedAt": "2027-01-02T08:01:02.000Z",
+      "category": "presse",
+      "competition": "general",
+      "audioUrl": "https://images.rugbyrama.fr/api/v1/images/view/6b342c4e1caadd9ec7061832/standard/image.jpg?v=1",
+      "tags": [
+        "top14"
+      ]
+    },
+    {
+      "id": "lequipe-rugby-lYc4xPZK5hltui",
+      "title": "À quelle heure et sur quelle chaîne voir Aviron Bayonnais - Stade Toulousain en Top 14 ?",
+      "summary": "Pour le compte de la quatorzième journée de Top 14, l'Aviron Bayonnais reçoit le Stade Toulousain. Retrouvez ici toutes les informations concernant la rencontre.",
+      "source": "L'Équipe Rugby",
+      "url": "https://www.lequipe.fr/Rugby/Actualites/A-quelle-heure-et-sur-quelle-chaine-voir-aviron-bayonnais-stade-toulousain-en-top-14/1754037#at_medium=RSS_feeds",
+      "publishedAt": "2027-01-02T08:00:00.000Z",
+      "category": "presse",
+      "competition": "general",
+      "audioUrl": "https://medias.lequipe.fr/img-photo-jpg/les-toulousains-se-sont-largement-imposes-face-a-toulon-31-6-f-lancelot-l-equipe/1500000002693587/0:0,1999:1332-828-552-75/59b9d.jpg",
+      "tags": [
+        "top14"
+      ]
+    },
+    {
+      "id": "sudouest-landes-PGHOIA6b8y0l4E",
+      "title": "Landes : il mord au doigt un policier, qui a un tendon sectionné",
+      "summary": "Les forces de l’ordre sont intervenues suite à un comportement préoccupant d’un jeune, fin décembre à Saint-Pierre-du-Mont. L’agent s’est vu prescrire huit jours d’incapacité totale de travail",
+      "source": "Sud Ouest Landes",
+      "url": "https://www.sudouest.fr/faits-divers/faits-divers-dans-les-landes/landes-il-mord-au-doigt-un-policier-qui-a-un-tendon-sectionne-32082153.php",
+      "publishedAt": "2027-01-02T08:00:00.000Z",
+      "category": "presse-locale",
+      "competition": "general",
+      "clubSlug": "stade-montois",
+      "tags": []
+    },
+    {
+      "id": "lequipe-rugby-ozp-4qVVjImiDm",
+      "title": "Émilien Gailleton, confessions d'un obsédé de la perfection qui essaie de se mettre moins de pression : « C'est débile de rester enfermé dans un schéma »",
+      "summary": "Le centre international de Pau Émilien Gailleton, titulaire face à La Rochelle samedi après-midi (14 h 30), a longtemps voulu tout contrôler dans sa vie avant de se lancer dans une quête de légèreté. Un équilibre pas toujours évident à trouver.",
+      "source": "L'Équipe Rugby",
+      "url": "https://www.lequipe.fr/Rugby/Article/Emilien-gailleton-confessions-d-un-obsede-de-la-perfection-qui-essaie-de-se-mettre-moins-de-pression-c-est-debile-de-rester-enferme-dans-un-schema/1754015#at_medium=RSS_feeds",
+      "publishedAt": "2027-01-02T07:33:00.000Z",
+      "category": "presse",
+      "competition": "general",
+      "audioUrl": "https://medias.lequipe.fr/img-photo-png/-/1500000000833469/0-828-552-75/0cb67.png",
+      "tags": []
+    },
+    {
+      "id": "ladepeche-rugby-iHarS5rAIlXwFo",
+      "title": "Rugby : à Auch, les anciens du FCAG présentent leurs vœux pour 2027... et annoncent deux dates incontournables",
+      "summary": "L'Amicale des Anciens Joueurs du FCAG annonce deux événements majeurs pour 2027 à Auch. Le 6 février, un rassemblement annuel avec repas et match de rugby est prévu. Le 30 avril, un concert du groupe \"Combo Jazz 124\"...",
+      "source": "La Dépêche Rugby XV",
+      "url": "https://www.ladepeche.fr/2027/01/02/rugby-a-auch-les-anciens-du-fcag-presentent-leurs-voeux-pour-2027-et-annoncent-deux-dates-incontournables-13726463.php",
+      "publishedAt": "2027-01-02T07:30:02.000Z",
+      "category": "presse-regionale",
+      "competition": "general",
+      "audioUrl": "https://images.ladepeche.fr/api/v1/images/view/6b3661e92c62c4dcfa0415ad/standard/image.jpg?v=1",
+      "tags": []
+    },
+    {
+      "id": "lequipe-rugby-FbaF1x-WMgE2fp",
+      "title": "« Il faut développer la culture de la gagne et l'envie d'aller au Stade de France » : septième à mi-saison, Bayonne veut voir plus grand en Top 14",
+      "summary": "Septième à mi-parcours, Bayonne peine encore à jouer les premiers rôles en Top 14. Les dirigeants et le staff ont identifié des lacunes, à la fois financières et sportives, à combler.",
+      "source": "L'Équipe Rugby",
+      "url": "https://www.lequipe.fr/Rugby/Article/-il-faut-developper-la-culture-de-la-gagne-et-l-envie-d-aller-au-stade-de-france-en-milieu-de-tableau-du-top-14-bayonne-voit-plus-grand/1754039#at_medium=RSS_feeds",
+      "publishedAt": "2027-01-02T07:11:00.000Z",
+      "category": "presse",
+      "competition": "general",
+      "audioUrl": "https://medias.lequipe.fr/img-photo-jpg/les-bayonnais-lors-de-la-defaite-a-bordeaux-fin-octobre-19-14-f-lancelot-l-equipe/1500000002693594/276:336,1521:1166-828-552-75/c5ccd.jpg",
+      "tags": [
+        "top14"
+      ]
+    },
+    {
+      "id": "sudouest-landes-RThknkavjD1_J5",
+      "title": "Tanguy Viel, Ruben Barrouk, la bio de Vivant Denon, les injures et les petits noms en politique… La sélection de livres de « Sud Ouest »",
+      "summary": "Que lit-on cette semaine ? La rédaction vous fait part de ses coups de cœur. À vous de piocher",
+      "source": "Sud Ouest Landes",
+      "url": "https://www.sudouest.fr/culture/litterature/tanguy-viel-ruben-barrouk-la-bio-de-vivant-denon-les-injures-et-les-petits-noms-en-politique-la-selection-de-livres-de-sud-ouest-32081714.php",
+      "publishedAt": "2027-01-02T07:00:00.000Z",
+      "category": "presse-locale",
+      "competition": "general",
+      "clubSlug": "stade-montois",
+      "tags": []
+    },
+    {
+      "id": "sudouest-landes-8_cBKbVqG5jIv3",
+      "title": "Pouillon : une équipe composée de sept agents pour la campagne de recensement qui débutera le 21 janvier",
+      "summary": "La campagne de recensement se déroulera du 21 janvier au 20 février",
+      "source": "Sud Ouest Landes",
+      "url": "https://www.sudouest.fr/landes/pouillon/pouillon-une-equipe-composee-de-sept-agents-pour-la-campagne-de-recensement-qui-debutera-le-21-janvier-32066938.php",
+      "publishedAt": "2027-01-02T07:00:00.000Z",
+      "category": "presse-locale",
+      "competition": "general",
+      "clubSlug": "stade-montois",
+      "tags": []
+    },
+    {
+      "id": "sudouest-landes-gP4dfvoY0h8kjt",
+      "title": "EN IMAGES. L’année sportive 2026 dans les Landes vue par nos photographes",
+      "summary": "Entre joies et peines, retour sur quelques moments forts de l’actualité sportive 2026 dans les Landes",
+      "source": "Sud Ouest Landes",
+      "url": "https://www.sudouest.fr/landes/saint-sever/en-images-l-annee-sportive-2026-dans-les-landes-vue-par-nos-photographes-32080143.php",
+      "publishedAt": "2027-01-02T07:00:00.000Z",
+      "category": "presse-locale",
+      "competition": "general",
+      "clubSlug": "stade-montois",
+      "tags": []
+    },
+    {
+      "id": "ladepeche-rugby-blNKLoaGtv1fAh",
+      "title": "Stade Toulousain : \"Ça ne collait pas...\" Ugo Mola explique comment \"un garçon qui était hyper talentueux chez nous\" a dû partir du club avant de devenir international",
+      "summary": "Véritable usine à champions, le Stade Toulousain a également vu certains de ses plus grands talents partir éclore sous d'autres horizons. Manager des \"rouge et noir\", Ugo Mola a pris l'exemple de Florian Verhaghe, \"un...",
+      "source": "La Dépêche Rugby XV",
+      "url": "https://www.ladepeche.fr/2027/01/02/stade-toulousain-ca-ne-collait-pas-ugo-mola-explique-comment-un-garcon-qui-etait-hyper-talentueux-chez-nous-a-du-partir-du-club-avant-de-devenir-13727518.php",
+      "publishedAt": "2027-01-02T06:31:03.000Z",
+      "category": "presse-regionale",
+      "competition": "general",
+      "audioUrl": "https://images.ladepeche.fr/api/v1/images/view/6b380766d3e4889daa0d0243/standard/image.jpg?v=1",
+      "tags": []
+    },
+    {
+      "id": "ladepeche-rugby-SalyD6CjxLsv1l",
+      "title": "\"Ne pas incriminer untel ou untel...\" Pourquoi le défi du staff du Castres Olympique touche autant le rugby que la dimension mentale du groupe ?",
+      "summary": "Le CO se déplace à Paris dans la peau de lanterne rouge du Top 14, ce samedi 2 janvier (16h35, sur Canal +). Dans ce contexte délicat, le rôle du staff s’avère plus complexe, avec cette nécessité de jongler entre...",
+      "source": "La Dépêche Rugby XV",
+      "url": "https://www.ladepeche.fr/2027/01/02/ne-pas-incriminer-untel-ou-untel-pourquoi-le-defi-du-staff-du-castres-olympique-touche-autant-le-rugby-que-la-dimension-mentale-du-groupe-13727286.php",
+      "publishedAt": "2027-01-02T06:31:02.000Z",
+      "category": "presse-regionale",
+      "competition": "general",
+      "audioUrl": "https://images.ladepeche.fr/api/v1/images/view/6b37a2c7ebd3b783a90343dc/standard/image.jpg?v=1",
+      "tags": [
+        "top14"
+      ]
+    },
+    {
+      "id": "sudouest-landes-1eN2pi6j8QtU5Z",
+      "title": "Lit-et-Mixe : une nouvelle séance gratuite pour le documentaire « Irréductibles », le dimanche 10 janvier",
+      "summary": "Après le succès de la projection du 20 décembre, qui affichait complet, le cinéma propose une nouvelle séance gratuite du film d’Anthony Martin, qui retrace l’histoire de la réunion des deux anciennes",
+      "source": "Sud Ouest Landes",
+      "url": "https://www.sudouest.fr/landes/lit-et-mixe/lit-et-mixe-une-nouvelle-seance-gratuite-pour-le-documentaire-irreductibles-le-dimanche-10-janvier-32062273.php",
+      "publishedAt": "2027-01-02T06:30:00.000Z",
+      "category": "presse-locale",
+      "competition": "general",
+      "clubSlug": "stade-montois",
+      "tags": []
+    },
+    {
+      "id": "sudouest-landes-_34IPwwsDEi0nI",
+      "title": "La Landaise Isabelle Comte signe le roman « Léon, enfant d’une ‘’décision spéciale’’ », tiré de l’histoire de son grand-père, entre abandon, secret et violences de la guerre",
+      "summary": "La Biscarrossaise a publié son roman, « Léon, enfant d’une ‘’décision spéciale’’ », une œuvre tirée de l’histoire de son grand-père, qui éclaire un dispositif méconnu, créé en 1915. Entre violences de",
+      "source": "Sud Ouest Landes",
+      "url": "https://www.sudouest.fr/landes/biscarrosse/biscarrosse-la-landaise-isabelle-comte-signe-le-roman-leon-enfant-d-une-decision-speciale-tire-de-l-histoire-de-son-grand-pere-entre-abandon-secret-et-violences-de-la-guerre-32034096.php",
+      "publishedAt": "2027-01-02T06:30:00.000Z",
+      "category": "presse-locale",
+      "competition": "general",
+      "clubSlug": "stade-montois",
+      "tags": []
+    },
+    {
+      "id": "sudouest-rugby-I4V7LyUwH9fRuK",
+      "title": "Top 14. Face au Stade Toulousain, l’Aviron Bayonnais attaque un copieux mois de janvier par le plat principal",
+      "summary": "On espère qu’il leur reste encore de la place après les fêtes. Pour commencer l’année, les Bayonnais démarrent fort avec la réception du Stade Toulousain, toutefois privé de nombreux cadres, dont Antoine",
+      "source": "Sud Ouest Rugby",
+      "url": "https://www.sudouest.fr/sport/rugby/aviron-bayonnais/top-14-face-au-stade-toulousain-l-aviron-bayonnais-attaque-un-copieux-mois-de-janvier-par-le-plat-principal-32080578.php",
+      "publishedAt": "2027-01-02T06:25:00.000Z",
+      "category": "presse-regionale",
+      "competition": "general",
+      "tags": [
+        "top14"
+      ]
+    },
+    {
       "id": "sudouest-landes-ZYlWcGY-EpXH8f",
-      "title": "DIRECT. Tempête Eric : 12 départements encore en vigilance orange, la Gironde et les Landes toujours en rouge, 5 blessés... Suivez l’évolution de la situation ce samedi 2 janvier",
+      "title": "DIRECT. Tempête Eric : fin de la vigilance rouge en Gironde et dans les Landes, routes coupées, inondations... Le Sud-Ouest se réveille sous les eaux ce samedi matin",
       "summary": "Si le vent qui accompagne la tempête Eric s’est bien atténué ce samedi 2 janvier, la pluie, elle, continue à tomber, en particulier en Gironde et dans les Landes",
       "source": "Sud Ouest Landes",
       "url": "https://www.sudouest.fr/environnement/meteo/intemperies/tempetes/direct-tempete-eric-12-departements-encore-en-vigilance-orange-la-gironde-et-les-landes-toujours-en-rouge-5-blesses-suivez-l-evolution-de-la-situation-ce-samedi-2-janvier-32084394.php",
@@ -11,9 +216,7 @@
       "category": "presse-locale",
       "competition": "general",
       "clubSlug": "stade-montois",
-      "tags": [
-        "infirmerie-discipline"
-      ]
+      "tags": []
     },
     {
       "id": "rugbyrama-ka8bPlfvrOJ_J1",
@@ -105,32 +308,6 @@
       "competition": "general",
       "audioUrl": "https://images.ladepeche.fr/api/v1/images/view/6b33d4a7c64e78ddb504ff9e/standard/image.jpg?v=1",
       "tags": []
-    },
-    {
-      "id": "lequipe-rugby-ozp-4qVVjImiDm",
-      "title": "Émilien Gailleton, confessions d'un obsédé de la perfection qui essaie de se mettre moins de pression : « C'est débile de rester enfermé dans un schéma »",
-      "summary": "Le centre international de Pau Émilien Gailleton, titulaire face à La Rochelle samedi après-midi (14 h 30), a longtemps voulu tout contrôler dans sa vie avant de se lancer dans une quête de légèreté. Un équilibre pas toujours évident à trouver.",
-      "source": "L'Équipe Rugby",
-      "url": "https://www.lequipe.fr/Rugby/Article/Emilien-gailleton-confessions-d-un-obsede-de-la-perfection-qui-essaie-de-se-mettre-moins-de-pression-c-est-debile-de-rester-enferme-dans-un-schema/1754015#at_medium=RSS_feeds",
-      "publishedAt": "2027-01-02T04:55:00.000Z",
-      "category": "presse",
-      "competition": "general",
-      "audioUrl": "https://medias.lequipe.fr/img-photo-png/-/1500000000833469/0-828-552-75/0cb67.png",
-      "tags": []
-    },
-    {
-      "id": "lequipe-rugby-FbaF1x-WMgE2fp",
-      "title": "« Il faut développer la culture de la gagne et l'envie d'aller au Stade de France » : septième à mi-saison, Bayonne veut voir plus grand en Top 14",
-      "summary": "Septième à mi-parcours, Bayonne peine encore à jouer les premiers rôles en Top 14. Les dirigeants et le staff ont identifié des lacunes, à la fois financières et sportives, à combler.",
-      "source": "L'Équipe Rugby",
-      "url": "https://www.lequipe.fr/Rugby/Article/-il-faut-developper-la-culture-de-la-gagne-et-l-envie-d-aller-au-stade-de-france-en-milieu-de-tableau-du-top-14-bayonne-voit-plus-grand/1754039#at_medium=RSS_feeds",
-      "publishedAt": "2027-01-02T04:50:00.000Z",
-      "category": "presse",
-      "competition": "general",
-      "audioUrl": "https://medias.lequipe.fr/img-photo-jpg/les-bayonnais-lors-de-la-defaite-a-bordeaux-fin-octobre-19-14-f-lancelot-l-equipe/1500000002693594/276:336,1521:1166-828-552-75/c5ccd.jpg",
-      "tags": [
-        "top14"
-      ]
     },
     {
       "id": "sudouest-landes-qMgkb8hUJmYrix",
@@ -253,18 +430,6 @@
       "tags": [
         "top14"
       ]
-    },
-    {
-      "id": "ladepeche-rugby-91SJYB-nih6CUD",
-      "title": "Monclar-de-Quercy. Ovale et rond, un siècle de ballon à Monclar",
-      "summary": "En 2027, le club de rugby fêtera ses 60 ans d’existence officielle, mais en réalité, l’histoire des jeux de ballon à Monclar-de-Quercy remonte à un siècle.",
-      "source": "La Dépêche Rugby XV",
-      "url": "https://www.ladepeche.fr/2027/01/02/ovale-et-rond-un-siecle-de-ballon-a-monclar-13728195.php",
-      "publishedAt": "2027-01-02T04:26:13.000Z",
-      "category": "presse-regionale",
-      "competition": "general",
-      "audioUrl": "https://images.ladepeche.fr/api/v1/images/view/6b3879981c06f4c69208a13f/standard/image.jpg?v=1",
-      "tags": []
     },
     {
       "id": "sudouest-landes-7jfymAg-p7m5iV",
@@ -1031,18 +1196,6 @@
       ]
     },
     {
-      "id": "sudouest-landes-IA3ddCErd0-KuL",
-      "title": "Barcelonne-du-Gers : le chœur d’hommes Vaya con Dios propose un concert de Noël",
-      "summary": "L’ensemble vocal se produira le samedi 9 janvier en l’église Notre-Dame-du-Mont-Carmel, pour un rendez-vous entre tradition et chants sacrés",
-      "source": "Sud Ouest Landes",
-      "url": "https://www.sudouest.fr/landes/barcelonne-du-gers-le-choeur-d-hommes-vaya-con-dios-propose-un-concert-de-noel-32059177.php",
-      "publishedAt": "2027-01-01T10:01:18.000Z",
-      "category": "presse-locale",
-      "competition": "general",
-      "clubSlug": "stade-montois",
-      "tags": []
-    },
-    {
       "id": "rmc-rugby-mDyD2QioYyfLEW",
       "title": "Top 14 : Le programme de la J14 avec Stade Rochelais - Section Paloise",
       "summary": "Quatorzième journée de Top 14, à suivre les 2 et 3 janvier. Le leader Pau se déplace à La Rochelle. Son dauphin Toulouse est en déplacement à Bayonne. Le RC Toulon accueille Montpellier.",
@@ -1069,55 +1222,6 @@
       "tags": [
         "top14"
       ]
-    },
-    {
-      "id": "sudouest-landes-eS45VseKEe2X7F",
-      "title": "Landes : les dates incontournables de l’année 2027",
-      "summary": "Entre fêtes populaires, festivals, événements sportifs et culturels, sans oublier une série d’hommages, l’année 2027 sera très animée dans le département",
-      "source": "Sud Ouest Landes",
-      "url": "https://www.sudouest.fr/culture/landes-les-dates-incontournables-de-l-annee-2027-32035530.php",
-      "publishedAt": "2027-01-01T08:00:00.000Z",
-      "category": "presse-locale",
-      "competition": "general",
-      "clubSlug": "stade-montois",
-      "tags": []
-    },
-    {
-      "id": "sudouest-landes-RT-QW-WjQI5JtJ",
-      "title": "Incendies, municipales, faits divers : avez-vous bien suivi l’actualité dans les Landes en 2026 ?",
-      "summary": "L’année 2026 a connu une actualité des plus intenses dans les Landes. Avez-vous tout bien suivi au cours de ces douze derniers mois ? On vous propose de tester vos connaissances à travers 15 questions…",
-      "source": "Sud Ouest Landes",
-      "url": "https://www.sudouest.fr/landes/incendies-municipales-faits-divers-avez-vous-bien-suivi-l-actualite-dans-les-landes-en-2026-31902540.php",
-      "publishedAt": "2027-01-01T07:05:00.000Z",
-      "category": "presse-locale",
-      "competition": "general",
-      "clubSlug": "stade-montois",
-      "tags": []
-    },
-    {
-      "id": "sudouest-landes-tCJhyrYqmT56mC",
-      "title": "Tempête Eric : un homme blessé par une chute d’arbre en Gironde, quatre départements du Sud-Ouest en vigilance samedi pour les pluies et risques de crues",
-      "summary": "La tempête Eric s’est traduite par de violentes rafales qui ont balayé le littoral atlantique vendredi. Samedi, les Landes et la Gironde sont placés en vigilance rouge pour les pluies et le risque de crue",
-      "source": "Sud Ouest Landes",
-      "url": "https://www.sudouest.fr/environnement/meteo/intemperies/tempetes/direct-tempete-eric-premieres-rafales-a-plus-de-100km-h-sur-la-pointe-bretonne-64-departements-en-vigilance-orange-bombe-meteorologique-suivez-l-evolution-ce-vendredi-1er-janvier-32076680.php",
-      "publishedAt": "2027-01-01T06:24:39.000Z",
-      "category": "presse-locale",
-      "competition": "general",
-      "clubSlug": "stade-montois",
-      "tags": [
-        "infirmerie-discipline"
-      ]
-    },
-    {
-      "id": "sudouest-rugby-Zxsu53-4QmP7eM",
-      "title": "ENTRETIEN. « Je suis très fier d’être un Gersois qui habite à La Rochelle » : Grégory Alldritt vit sa 10e saison au Stade Rochelais et raconte le lien qui l’unit à sa ville d’adoption",
-      "summary": "Quand Grégory Alldritt rallie le Stade Rochelais, en 2017, personne ne devine qu’il deviendra son capitaine emblématique. Le 3e ligne centre de 29 ans a rembobiné pour « Sud Ouest » le fil qu’il a tissé",
-      "source": "Sud Ouest Rugby",
-      "url": "https://www.sudouest.fr/sport/rugby/stade-rochelais/entretien-je-suis-tres-fier-d-etre-un-gersois-qui-habite-a-la-rochelle-gregory-alldritt-vit-sa-10e-saison-au-stade-rochelais-et-raconte-le-lien-qui-l-unit-a-sa-ville-d-adoption-32047992.php",
-      "publishedAt": "2027-01-01T06:00:00.000Z",
-      "category": "presse-regionale",
-      "competition": "general",
-      "tags": []
     },
     {
       "id": "ladepeche-rugby-j77qMauVvpbrVs",
@@ -1161,56 +1265,6 @@
       "tags": [
         "top14"
       ]
-    },
-    {
-      "id": "sudouest-landes-vKYRmcZwXQO0Nu",
-      "title": "« C’est indispensable quand on n’a pas envie de finir aux urgences pour une gastro » : dans les Landes, un centre médical pour des soins sans rendez-vous",
-      "summary": "Le centre médical de soins immédiats sans rendez-vous est une initiative citoyenne portée notamment par un médecin retraité militaire, pour compléter l’offre d’accès aux soins dans les Landes. Un succès",
-      "source": "Sud Ouest Landes",
-      "url": "https://www.sudouest.fr/sante/c-est-indispensable-quand-on-n-a-pas-envie-de-finir-aux-urgences-pour-une-gastro-dans-les-landes-un-centre-medical-pour-des-soins-sans-rendez-vous-32016521.php",
-      "publishedAt": "2027-01-01T05:00:00.000Z",
-      "category": "presse-locale",
-      "competition": "general",
-      "clubSlug": "stade-montois",
-      "tags": [
-        "france"
-      ]
-    },
-    {
-      "id": "sudouest-landes-ckQWigr7OA1iJ4",
-      "title": "Météo du 1er janvier 2027 à Mont-de-Marsan : bruine puis pluie modérée, rafales jusqu’à 68,7 km/h",
-      "summary": "À Mont-de-Marsan, les précipitations ne laisseront aucun répit le 1er janvier 2027, de minuit jusqu’à 23 heures",
-      "source": "Sud Ouest Landes",
-      "url": "https://www.sudouest.fr/landes/mont-de-marsan/meteo-du-1er-janvier-2027-a-mont-de-marsan-bruine-puis-pluie-moderee-rafales-jusqu-a-68-7-km-h-32076468.php",
-      "publishedAt": "2027-01-01T04:37:29.000Z",
-      "category": "presse-locale",
-      "competition": "general",
-      "clubSlug": "stade-montois",
-      "tags": [
-        "stade-montois"
-      ]
-    },
-    {
-      "id": "ladepeche-rugby-ib9NRRqD2wghRF",
-      "title": "Gruissanais et Leucatois iront loin en phase finale, montée en prime",
-      "summary": "Qui aurait cru à l’intersaison que l’Aviron Gruissanais et le Sporting Club Leucate seraient dos à dos à l’issue de la 12e journée de championnat ? Pas grand monde, mais les deux formations auraient assurément signé...",
-      "source": "La Dépêche Rugby XV",
-      "url": "https://www.ladepeche.fr/2027/01/01/gruissanais-et-leucatois-iront-loin-en-phase-finale-montee-en-prime-13726924.php",
-      "publishedAt": "2027-01-01T04:18:09.000Z",
-      "category": "presse-regionale",
-      "competition": "general",
-      "tags": []
-    },
-    {
-      "id": "ladepeche-rugby-ExGMInZ131Y2k7",
-      "title": "Une finale audoise reste une possibilité pour Carcassonne, Limoux et Lézignan",
-      "summary": "Carcassonne le favoriRien n’est jamais sûr et beaucoup de choses peuvent se passer d’ici la fin de saison. Mais il y a des choses qui ne trompent pas. Les Carcassonnais en se montrant d’une grande régularité ont...",
-      "source": "La Dépêche Rugby XV",
-      "url": "https://www.ladepeche.fr/2027/01/01/une-finale-audoise-reste-une-possibilite-pour-carcassonne-limoux-et-lezignan-13726926.php",
-      "publishedAt": "2027-01-01T04:18:09.000Z",
-      "category": "presse-regionale",
-      "competition": "general",
-      "tags": []
     },
     {
       "id": "rugbyrama-xllI7uo7tgSWhs",
@@ -1262,18 +1316,6 @@
       "category": "presse-regionale",
       "competition": "general",
       "audioUrl": "https://images.ladepeche.fr/api/v1/images/view/6b3675abc58198935f04b072/standard/image.jpg?v=1",
-      "tags": []
-    },
-    {
-      "id": "rugbyrama-NdCgx11Wyr28vt",
-      "title": "Championnat des Nations 2030 - Pourquoi les réticences s'intensifient contre l’instauration du système de relégation - promotion pour l'édition 2030 ?",
-      "summary": "Derrière l'enthousiasme de la première édition, le futur système de promotion-relégation du Championnat des nations divise déjà. Menacées financièrement et sportivement, plusieurs fédérations du Tier 1 veulent freiner...",
-      "source": "Rugbyrama",
-      "url": "https://www.rugbyrama.fr/2026/12/31/championnat-des-nations-2030-pourquoi-les-reticences-sintensifient-contre-linstauration-du-systeme-de-relegation-promotion-pour-ledition-2030-13722558.php",
-      "publishedAt": "2026-12-31T14:01:03.000Z",
-      "category": "presse",
-      "competition": "general",
-      "audioUrl": "https://images.rugbyrama.fr/api/v1/images/view/6b3625eb917acdbac402614e/standard/image.jpg?v=10",
       "tags": []
     },
     {
@@ -1532,18 +1574,6 @@
       "category": "presse",
       "competition": "general",
       "audioUrl": "https://images.rugbyrama.fr/api/v1/images/view/6b329246d53219110108479e/standard/image.jpg?v=1",
-      "tags": []
-    },
-    {
-      "id": "ladepeche-rugby-jlaEFgXJR8p8Ph",
-      "title": "\"On ne s’entraîne plus, on fait passer la fête avant le sport\" : du terrain de rugby aux cours de prison, le combat discret de cette figure emblématique du Lot",
-      "summary": "Série : Ces bénévoles hors pair. Jean-Claude Tardieu (67 ans), à la tête du comité départemental de rugby du Lot depuis plus de vingt ans, s'engage depuis mars 2022 dans la réinsertion des jeunes sortant de prison. À...",
-      "source": "La Dépêche Rugby XV",
-      "url": "https://www.ladepeche.fr/2026/12/31/on-ne-sentraine-plus-on-fait-passer-la-fete-avant-le-sport-du-terrain-de-rugby-aux-cours-de-prison-le-combat-discret-de-cette-figure-emblematique-du-13724955.php",
-      "publishedAt": "2026-12-31T05:06:02.000Z",
-      "category": "presse-regionale",
-      "competition": "general",
-      "audioUrl": "https://images.ladepeche.fr/api/v1/images/view/6b34c886a691fcdca7064100/standard/image.jpg?v=1",
       "tags": []
     },
     {
@@ -1837,18 +1867,6 @@
       "tags": [
         "prod2"
       ]
-    },
-    {
-      "id": "ladepeche-rugby-IkG8TZYBPYrlnh",
-      "title": "\"Une très belle et grande nouvelle\" : le Stade Toulousain et ses internationaux vont venir s'entraîner en Ariège en mai",
-      "summary": "Le Stade Toulousain posera ses valises à Mirepoix, en Ariège, le mercredi 12 mai 2027, pour un entraînement délocalisé. Une annonce réalisée par Kamel Chibli, vice-président de la région Occitanie, qui est d'autant...",
-      "source": "La Dépêche Rugby XV",
-      "url": "https://www.ladepeche.fr/2026/12/30/une-tres-belle-et-grande-nouvelle-le-stade-toulousain-et-ses-internationaux-vont-venir-sentrainer-en-ariege-en-mai-13722814.php",
-      "publishedAt": "2026-12-30T09:22:02.000Z",
-      "category": "presse-regionale",
-      "competition": "general",
-      "audioUrl": "https://images.ladepeche.fr/api/v1/images/view/6b3277833d417fcd2b0a84b0/standard/image.jpg?v=1",
-      "tags": []
     },
     {
       "id": "rugbyrama-kZoD9BXv71OJnS",
@@ -2924,20 +2942,6 @@
       "tags": [
         "france",
         "infirmerie-discipline"
-      ]
-    },
-    {
-      "id": "lequipe-rugby-YR9wQQ5JK5yhlu",
-      "title": "La Rochelle encore battue par la lanterne rouge du Top 14, Castres écrasé par l'UBB",
-      "summary": "Déjà surpris par Castres la semaine dernière, le Stade Rochelais a à nouveau été dominé par la lanterne rouge, dimanche, en s'inclinant sur la pelouse de Vannes (30-32). Ce résultat fait rechuter Castres, nettement battu par l'UBB (17-45) à la dernière place du classement. Perpignan s'est imposé de justesse contre Lyon (17-15) tandis que Montpellier a battu Bayonne (27-13).",
-      "source": "L'Équipe Rugby",
-      "url": "https://www.lequipe.fr/Rugby/Actualites/La-rochelle-encore-battue-par-la-lanterne-rouge-du-top-14-castres-ecrase-par-l-ubb/1753402#at_medium=RSS_feeds",
-      "publishedAt": "2026-12-27T16:53:06.000Z",
-      "category": "presse",
-      "competition": "general",
-      "audioUrl": "https://medias.lequipe.fr/img-photo-png/-/1500000000833469/0-828-552-75/0cb67.png",
-      "tags": [
-        "top14"
       ]
     }
   ]
