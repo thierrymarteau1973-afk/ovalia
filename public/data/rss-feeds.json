@@ -1,6 +1,102 @@
 {
-  "updatedAt": "2027-01-02T08:32:50.214Z",
+  "updatedAt": "2027-01-02T10:24:17.208Z",
   "articles": [
+    {
+      "id": "sudouest-landes-8W07_h0DYbS95J",
+      "title": "Tempête Éric : plusieurs records de pluie battus dans les Landes, notamment à Sabres et à Labouheyre",
+      "summary": "De fortes précipitations se sont accumulées ces dernières heures dans plusieurs coins du département. Le point sur la situation",
+      "source": "Sud Ouest Landes",
+      "url": "https://www.sudouest.fr/landes/moliets-et-maa/tempete-eric-plusieurs-records-de-pluie-battus-dans-les-landes-notamment-a-sabres-et-a-labouheyre-32085006.php",
+      "publishedAt": "2027-01-02T10:03:51.000Z",
+      "category": "presse-locale",
+      "competition": "general",
+      "clubSlug": "stade-montois",
+      "tags": []
+    },
+    {
+      "id": "rugbyrama-EA_zujA825XqEu",
+      "title": "Direct video. Top 14. On fait notre équipe La Grande Mêlée pour la 14ème journée de championnat !",
+      "summary": "Les streams La Grande Mêlée font leur grand retour pour cette saison 2026/2027 ! On se retrouve en direct sur Twitch chaque samedi 11h pour composer notre équipe pour la quatorzième journée du championnat.",
+      "source": "Rugbyrama",
+      "url": "https://www.rugbyrama.fr/2027/01/02/direct-video-top-14-on-fait-notre-equipe-la-grande-melee-pour-la-14eme-journee-de-championnat-13728497.php",
+      "publishedAt": "2027-01-02T09:59:10.000Z",
+      "category": "presse",
+      "competition": "general",
+      "audioUrl": "https://images.rugbyrama.fr/api/v1/images/view/6331d986d213a8304e3ba153/standard/image.png?v=1",
+      "tags": [
+        "top14"
+      ]
+    },
+    {
+      "id": "rugbyrama--UNlfB_pbl1w2s",
+      "title": "Top 14 - Toulouse trébuche, La Rochelle s'embourbe... Nos pronostics pour la quatorzième journée de championnat",
+      "summary": "De jolis duels sont au programme ce week-end et pour démarrer l'année ! Le Top 14 offrira un alléchant La Rochelle - Pau samedi à 14h30. S'ensuivront en affiches de la journée Bayonne - Toulouse samedi soir et Toulon ...",
+      "source": "Rugbyrama",
+      "url": "https://www.rugbyrama.fr/2027/01/01/top-14-toulouse-trebuche-la-rochelle-sembourbe-nos-pronostics-pour-la-quatorzieme-journee-de-championnat-13726281.php",
+      "publishedAt": "2027-01-02T09:48:38.000Z",
+      "category": "presse",
+      "competition": "general",
+      "audioUrl": "https://images.rugbyrama.fr/api/v1/images/view/6b3672d104eeea11c80bdded/standard/image.jpg?v=11",
+      "tags": [
+        "top14",
+        "france"
+      ]
+    },
+    {
+      "id": "ladepeche-rugby-YUa5GNL1b9BCOv",
+      "title": "Débuts à Moissac, échec à Agen et éclosion au Stade Toulousain : le parcours atypique du Tarn-et-Garonnais Célian Pouzelgues raconté par ceux qui l'ont vu grandir",
+      "summary": "Passé par Moissac, Agen puis Valence-d’Agen avant de rejoindre le Stade Toulousain, Célian Pouzelgues a construit son parcours loin des trajectoires toutes tracées. À 23 ans, le jeune Tarn-et-Garonnais commence à se...",
+      "source": "La Dépêche Rugby XV",
+      "url": "https://www.ladepeche.fr/2027/01/02/debuts-a-moissac-echec-a-agen-et-eclosion-au-stade-toulousain-le-parcours-atypique-du-tarn-et-garonnais-celian-pouzelgues-raconte-par-ceux-qui-lont-vu-13724119.php",
+      "publishedAt": "2027-01-02T09:43:12.000Z",
+      "category": "presse-regionale",
+      "competition": "general",
+      "audioUrl": "https://images.ladepeche.fr/api/v1/images/view/6b33d4a7c64e78ddb504ff9e/standard/image.jpg?v=1",
+      "tags": []
+    },
+    {
+      "id": "ladepeche-rugby-cSS5aZGJaHcNRF",
+      "title": "Stade Toulousain : privés d'Antoine Dupont et de Thomas Ramos, les \"rouge et noir\" parviendront-ils à l'emporter à Bayonne... À quelle heure et sur quelle chaîne suivre la rencontre ?",
+      "summary": "Toulouse se déplace à Bayonne ce samedi 2 janvier pour le début de la phase retour du Top 14. Malgré l'absence de certains cadres, les Haut-Garonnais font tout de même le voyage au pays Basque avec des ambitions....",
+      "source": "La Dépêche Rugby XV",
+      "url": "https://www.ladepeche.fr/2027/01/02/stade-toulousain-prives-dantoine-dupont-et-de-thomas-ramos-les-rouge-et-noir-parviendront-ils-a-lemporter-a-bayonne-a-quelle-heure-et-sur-quelle-13728453.php",
+      "publishedAt": "2027-01-02T09:41:04.000Z",
+      "category": "presse-regionale",
+      "competition": "general",
+      "audioUrl": "https://images.ladepeche.fr/api/v1/images/view/6b38bdd2c87d67cec6010122/standard/image.jpg?v=1",
+      "tags": [
+        "top14"
+      ]
+    },
+    {
+      "id": "rugbyrama-ATnLTDeu00OgD3",
+      "title": "Top 14 - Comment la mêlée est devenue le symbole du redressement de Clermont ?",
+      "summary": "En grande difficulté durant le début de saison, la mêlée clermontoise a retrouvé ses couleurs et devient à nouveau une arme à exploiter pour l’ASM.",
+      "source": "Rugbyrama",
+      "url": "https://www.rugbyrama.fr/2027/01/02/top-14-comment-la-melee-est-devenue-le-symbole-du-redressement-de-clermont-13725161.php",
+      "publishedAt": "2027-01-02T09:01:04.000Z",
+      "category": "presse",
+      "competition": "general",
+      "audioUrl": "https://images.rugbyrama.fr/api/v1/images/view/6b34e479fb5e4bea3f0127c4/standard/image.jpg?v=4",
+      "tags": [
+        "top14",
+        "stade-montois"
+      ]
+    },
+    {
+      "id": "rugbyrama-nT_RUy3hJs5HF9",
+      "title": "Top 14 - \"Ça va être le copier-coller de la préparation du match de La Rochelle\" : Vannes à l’assaut de la montagne Clermont !",
+      "summary": "Clermont accueille Vannes pour un match de rugby crucial, après une défaite serrée 27-26 à la Rabine le 24 octobre. Vannes, en quête de sa première victoire à l'extérieur cette saison, doit composer avec plusieurs...",
+      "source": "Rugbyrama",
+      "url": "https://www.rugbyrama.fr/2027/01/02/top-14-ca-va-etre-le-copier-coller-de-la-preparation-du-match-de-la-rochelle-vannes-a-lassaut-de-la-montagne-clermont-13725160.php",
+      "publishedAt": "2027-01-02T09:01:03.000Z",
+      "category": "presse",
+      "competition": "general",
+      "audioUrl": "https://images.rugbyrama.fr/api/v1/images/view/6b37b0a8edec7de9720d6240/standard/image.jpg?v=2",
+      "tags": [
+        "top14"
+      ]
+    },
     {
       "id": "ladepeche-rugby-xbu-zC3-CFZqVh",
       "title": "Oyonnax leader du classement, meilleure attaque et meilleure défense de la phase aller de Pro D2 2026-2027",
@@ -208,7 +304,7 @@
     },
     {
       "id": "sudouest-landes-ZYlWcGY-EpXH8f",
-      "title": "DIRECT. Tempête Eric : fin de la vigilance rouge en Gironde et dans les Landes, routes coupées, inondations... Le Sud-Ouest se réveille sous les eaux ce samedi matin",
+      "title": "DIRECT. Tempête Eric : routes coupées, inondations... Le Sud-Ouest sous les eaux ce samedi matin",
       "summary": "Si le vent qui accompagne la tempête Eric s’est bien atténué ce samedi 2 janvier, la pluie, elle, continue à tomber, en particulier en Gironde et dans les Landes",
       "source": "Sud Ouest Landes",
       "url": "https://www.sudouest.fr/environnement/meteo/intemperies/tempetes/direct-tempete-eric-12-departements-encore-en-vigilance-orange-la-gironde-et-les-landes-toujours-en-rouge-5-blesses-suivez-l-evolution-de-la-situation-ce-samedi-2-janvier-32084394.php",
@@ -296,18 +392,6 @@
       "tags": [
         "top14"
       ]
-    },
-    {
-      "id": "ladepeche-rugby-YUa5GNL1b9BCOv",
-      "title": "Débuts à Moissac, échec à Agen et éclosion au Stade Toulousain : le parcours atypique du Tarn-et-Garonnais Célian Pouzelgues raconté par ceux qui l'ont vu grandir",
-      "summary": "Passé par Moissac, Agen puis Valence-d’Agen avant de rejoindre le Stade Toulousain, Célian Pouzelgues a construit son parcours loin des trajectoires toutes tracées. À 23 ans, le jeune Tarn-et-Garonnais commence à se...",
-      "source": "La Dépêche Rugby XV",
-      "url": "https://www.ladepeche.fr/2027/01/02/debuts-a-moissac-echec-a-agen-et-eclosion-au-stade-toulousain-le-parcours-atypique-du-tarn-et-garonnais-celian-pouzelgues-raconte-par-ceux-qui-lont-vu-13724119.php",
-      "publishedAt": "2027-01-02T05:01:03.000Z",
-      "category": "presse-regionale",
-      "competition": "general",
-      "audioUrl": "https://images.ladepeche.fr/api/v1/images/view/6b33d4a7c64e78ddb504ff9e/standard/image.jpg?v=1",
-      "tags": []
     },
     {
       "id": "sudouest-landes-qMgkb8hUJmYrix",
@@ -1169,33 +1253,6 @@
       "tags": []
     },
     {
-      "id": "sudouest-landes-eyCoqfr1RNJ3r_",
-      "title": "Les jeunes de l’AS Soustons Running investis",
-      "summary": "Le responsable de l’école de running, Jean-Jacques Labonne, se réjouit des progrès obtenus depuis la rentrée et de l’investissement des jeunes",
-      "source": "Sud Ouest Landes",
-      "url": "https://www.sudouest.fr/landes/soustons/soustons-les-jeunes-pousses-de-l-as-running-investis-32071367.php",
-      "publishedAt": "2027-01-01T11:13:16.000Z",
-      "category": "presse-locale",
-      "competition": "general",
-      "clubSlug": "stade-montois",
-      "tags": []
-    },
-    {
-      "id": "rugbyrama--UNlfB_pbl1w2s",
-      "title": "Top 14 - Toulouse trébuche, La Rochelle s'embourbe... Nos pronostics pour la quatorzième journée de championnat",
-      "summary": "De jolis duels sont au programme ce week-end et pour démarrer l'année ! Le Top 14 offrira un alléchant La Rochelle - Pau samedi à 14h30. S'ensuivront en affiches de la journée Bayonne - Toulouse samedi soir et Toulon ...",
-      "source": "Rugbyrama",
-      "url": "https://www.rugbyrama.fr/2027/01/01/top-14-toulouse-trebuche-la-rochelle-sembourbe-nos-pronostics-pour-la-quatorzieme-journee-de-championnat-13726281.php",
-      "publishedAt": "2027-01-01T11:01:02.000Z",
-      "category": "presse",
-      "competition": "general",
-      "audioUrl": "https://images.rugbyrama.fr/api/v1/images/view/6b3672d104eeea11c80bdded/standard/image.jpg?v=11",
-      "tags": [
-        "top14",
-        "france"
-      ]
-    },
-    {
       "id": "rmc-rugby-mDyD2QioYyfLEW",
       "title": "Top 14 : Le programme de la J14 avec Stade Rochelais - Section Paloise",
       "summary": "Quatorzième journée de Top 14, à suivre les 2 et 3 janvier. Le leader Pau se déplace à La Rochelle. Son dauphin Toulouse est en déplacement à Bayonne. Le RC Toulon accueille Montpellier.",
@@ -1453,20 +1510,6 @@
       "competition": "general",
       "audioUrl": "https://medias.lequipe.fr/img-photo-jpg/francois-cros-eben-etzebeth-et-theo-attissogbe-font-partie-de-l-equipe-type-monde-2026-selectionnee-par-les-internautes-de-l-equipe-p-lahalle-et-a-mounic-l-equipe/1500000002693455/0:0,1500:1000-828-552-75/86107.jpg",
       "tags": []
-    },
-    {
-      "id": "ladepeche-rugby-TwaXfgZI1cJr3r",
-      "title": "Stade Toulousain : \"Mais Ugo, ils vont être fumés !\" L'anecdote d'Ugo Mola sur deux joueurs et deux membres de son staff jouant 2 h 30 au badminton à la veille d'une finale",
-      "summary": "Au lendemain du match de Top 14 remporté face à Toulon ce dimanche 27 décembre (31-6), le manager \"rouge et noir\" s'est longuement confié dans le podcast \"Rugby Confidential\". Avec une anecdote savoureuse à la clé.",
-      "source": "La Dépêche Rugby XV",
-      "url": "https://www.ladepeche.fr/2026/12/31/stade-toulousain-mais-ugo-ils-vont-etre-fumes-lanecdote-dugo-mola-sur-deux-joueurs-et-deux-membres-de-son-staff-jouant-2-h-30-au-badminton-a-la-veille-13726162.php",
-      "publishedAt": "2026-12-31T09:47:07.000Z",
-      "category": "presse-regionale",
-      "competition": "general",
-      "audioUrl": "https://images.ladepeche.fr/api/v1/images/view/6b36240d2267e0faba01e5ab/standard/image.jpg?v=1",
-      "tags": [
-        "top14"
-      ]
     },
     {
       "id": "rugbyrama-l_uIsRCZa64PQx",
@@ -2656,20 +2699,6 @@
       ]
     },
     {
-      "id": "rugbyrama-cJjU9fElM12crH",
-      "title": "Top 14 - \"Ça gonfle la confiance à bloc\", dit Ryan Chapuis (Stade français) après la victoire parisienne dans le derby",
-      "summary": "Auteur d'une belle performance à Nanterre, Ryan Chapuis ne cachait pas sa joie en conférence de presse, après sa victoire dans le derby francilien.",
-      "source": "Rugbyrama",
-      "url": "https://www.rugbyrama.fr/2026/12/28/top-14-ca-gonfle-la-confiance-a-bloc-dit-ryan-chapuis-stade-francais-apres-la-victoire-parisienne-dans-le-derby-13721917.php",
-      "publishedAt": "2026-12-28T09:55:12.000Z",
-      "category": "presse",
-      "competition": "general",
-      "audioUrl": "https://images.rugbyrama.fr/api/v1/images/view/6b316d2ae0160e7eb306f3ee/standard/image.jpg?v=4",
-      "tags": [
-        "top14"
-      ]
-    },
-    {
       "id": "rugbyrama-9f_YxH73bfeP-P",
       "title": "Top 14 - La Section Paloise championne d'automne, la compétition prend un nouveau tournant à l’approche de la nouvelle année",
       "summary": "Partenaire - La 13e journée de TOP 14 a été riche en affiches et en rebondissements, avec plusieurs rencontres importantes aussi bien dans la course aux premières places que dans la lutte pour le maintien.",
@@ -2695,34 +2724,6 @@
       "audioUrl": "https://io-fsly-bfmtv.cdn.nextradiotv.com/SH6Pa1840BLBhzLntsa3TcBOflA=/0x0:1280x720/800x0/images/Top-14-Pau-champion-d-automne-le-chemin-est-long-relativise-Thuery-Stade-Toulousain-2407882.jpg",
       "tags": [
         "top14"
-      ]
-    },
-    {
-      "id": "rugbyrama-DxZoBaiGIKJbFL",
-      "title": "Top 14 - Ioane Iashagashvili en déménageur : découvrez le XV de la 13e journée",
-      "summary": "Encore excellent et auteur d'un doublé face à La Rochelle, Ioane Iashagashvili est l'Oscar de la semaine. Découvrez le XV de la 13e journée de Top 14.",
-      "source": "Rugbyrama",
-      "url": "https://www.rugbyrama.fr/2026/12/28/top-14-ioane-iashagashvili-en-demenageur-decouvrez-le-xv-de-la-13e-journee-13721981.php",
-      "publishedAt": "2026-12-28T09:00:37.000Z",
-      "category": "presse",
-      "competition": "general",
-      "audioUrl": "https://images.rugbyrama.fr/api/v1/images/view/6b322381fb22d535f404168a/standard/image.jpg?v=5",
-      "tags": [
-        "top14"
-      ]
-    },
-    {
-      "id": "rugbyrama-wD054Wwc_6REMk",
-      "title": "XV de France - \"Où est l’ovni ?\" : l'édito du lundi 28 décembre sur la liste des 33 réalisée par la rédaction du Midi Olympique",
-      "summary": "C’est le sport préféré du café du commerce et des réseaux sociaux où chacun donne volontiers son avis sur tout et n’importe quoi : faire et défaire l’équipe de France. à l’approche de la Coupe du monde australienne et...",
-      "source": "Rugbyrama",
-      "url": "https://www.rugbyrama.fr/2026/12/28/xv-de-france-ou-est-lovni-ledito-du-lundi-28-decembre-sur-la-liste-des-33-realisee-par-la-redaction-du-midi-olympique-13721987.php",
-      "publishedAt": "2026-12-28T08:01:05.000Z",
-      "category": "presse",
-      "competition": "general",
-      "audioUrl": "https://images.rugbyrama.fr/api/v1/images/view/6b318e965384ff84d5070e1e/standard/image.jpg?v=2",
-      "tags": [
-        "france"
       ]
     },
     {
