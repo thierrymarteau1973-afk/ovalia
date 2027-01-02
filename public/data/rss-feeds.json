@@ -1,6 +1,151 @@
 {
-  "updatedAt": "2027-01-02T02:36:35.643Z",
+  "updatedAt": "2027-01-02T04:37:18.273Z",
   "articles": [
+    {
+      "id": "ladepeche-rugby-095xxfADhzjNzW",
+      "title": "Bilan parfait pour l’AS Passage invaincue à ce jour",
+      "summary": "Avec une armada comme jamais connue dans le club, l’ASP veut régler sa discipline dans la phase retour pour connaître un printemps heureux.",
+      "source": "La Dépêche Rugby XV",
+      "url": "https://www.ladepeche.fr/2027/01/02/bilan-parfait-pour-las-passage-invaincue-a-ce-jour-13728364.php",
+      "publishedAt": "2027-01-02T04:31:09.000Z",
+      "category": "presse-regionale",
+      "competition": "general",
+      "audioUrl": "https://images.ladepeche.fr/api/v1/images/view/6b387bd6038800fb9501c2be/standard/image.jpg?v=1",
+      "tags": []
+    },
+    {
+      "id": "ladepeche-rugby-RDoU7oeRo7s1qR",
+      "title": "Sainte-Livrade joue les gros bras",
+      "summary": "Le Stade Saint-Livradais, en tête de la Régionale 1 Nouvelle-Aquitaine, poule 3, affiche un parcours impressionnant à la trêve hivernale de la saison 2026-2027 avec cinq victoires consécutives.",
+      "source": "La Dépêche Rugby XV",
+      "url": "https://www.ladepeche.fr/2027/01/02/sainte-livrade-joue-les-gros-bras-13728363.php",
+      "publishedAt": "2027-01-02T04:31:08.000Z",
+      "category": "presse-regionale",
+      "competition": "general",
+      "audioUrl": "https://images.ladepeche.fr/api/v1/images/view/6b387bd4be225349f20e4003/standard/image.jpg?v=1",
+      "tags": []
+    },
+    {
+      "id": "ladepeche-rugby-gf99U_TXT7Zc7i",
+      "title": "La lutte à trois pour deux places continue",
+      "summary": "Cela va se jouer serré dans cette promotion de Régionale 3 pour une place en finale de terroir. Cette poule 4 de la division la plus basse de compétition a été tronquée au départ par la défection d’un club ; aussi le...",
+      "source": "La Dépêche Rugby XV",
+      "url": "https://www.ladepeche.fr/2027/01/02/la-lutte-a-trois-pour-deux-places-continue-13728362.php",
+      "publishedAt": "2027-01-02T04:31:08.000Z",
+      "category": "presse-regionale",
+      "competition": "general",
+      "tags": []
+    },
+    {
+      "id": "ladepeche-rugby-nGiwvdQCeKYEnm",
+      "title": "Salies-du-Salat. Un mois de janvier essentiel pour Saint-Gaudens/Luchon",
+      "summary": "Après un départ en trombes et une invincibilité de 7 matchs, le SSGL a marqué le pas avec un mois de décembre bien moins prolifique. Au terme de 3 déplacements consécutifs, le Stade termine l’année avec une victoire...",
+      "source": "La Dépêche Rugby XV",
+      "url": "https://www.ladepeche.fr/2027/01/02/un-mois-de-janvier-essentiel-pour-saint-gaudensluchon-13728341.php",
+      "publishedAt": "2027-01-02T04:29:08.000Z",
+      "category": "presse-regionale",
+      "competition": "general",
+      "audioUrl": "https://images.ladepeche.fr/api/v1/images/view/6b387b80186b761fec0a16b1/standard/image.jpg?v=1",
+      "tags": []
+    },
+    {
+      "id": "ladepeche-rugby--fbeNvhQC-Y5PE",
+      "title": "Aspet. Montréjeau/Gourdan : bon bilan et solides ambitions",
+      "summary": "Au terme des onze premières journées, l’équipe fanion de l’Union Sportive Montréjeau Gourdan-Polignan (USMGP) occupe la 6e place de la poule avec 27 points, portée par un bilan comptable parfaitement équilibré de cinq...",
+      "source": "La Dépêche Rugby XV",
+      "url": "https://www.ladepeche.fr/2027/01/02/montrejeaugourdan-bon-bilan-et-solides-ambitions-13728339.php",
+      "publishedAt": "2027-01-02T04:29:08.000Z",
+      "category": "presse-regionale",
+      "competition": "general",
+      "audioUrl": "https://images.ladepeche.fr/api/v1/images/view/6b387b73880c07f72100a2df/standard/image.jpg?v=1",
+      "tags": []
+    },
+    {
+      "id": "ladepeche-rugby-VzYHKHIdwmbZb_",
+      "title": "Promesses, rechutes et questions à Cazères",
+      "summary": "La trêve des confiseurs est venue mettre un terme provisoire à une série de 6 défaites des Commingeois dont les objectifs ont été plombés par un début de saison erratique.Un nul face à Magnoac, suivi d’un succès...",
+      "source": "La Dépêche Rugby XV",
+      "url": "https://www.ladepeche.fr/2027/01/02/promesses-rechutes-et-questions-a-cazeres-13728337.php",
+      "publishedAt": "2027-01-02T04:29:08.000Z",
+      "category": "presse-regionale",
+      "competition": "general",
+      "audioUrl": "https://images.ladepeche.fr/api/v1/images/view/6b387b67cd9f88c72c07548a/standard/image.jpg?v=1",
+      "tags": []
+    },
+    {
+      "id": "ladepeche-rugby-jbccYJgoJ8qJRk",
+      "title": "Pour l’Isle-en-Dodon chaque point comptera",
+      "summary": "À la trêve, l’US L’Isloise occupe la septième place de sa poule 8 de Fédérale 3 avec 19 points, après dix rencontres marquées par quatre victoires et six défaites. Pour ce groupe en reconstruction, qui compte...",
+      "source": "La Dépêche Rugby XV",
+      "url": "https://www.ladepeche.fr/2027/01/02/pour-lisle-en-dodon-chaque-point-comptera-13728338.php",
+      "publishedAt": "2027-01-02T04:29:08.000Z",
+      "category": "presse-regionale",
+      "competition": "general",
+      "audioUrl": "https://images.ladepeche.fr/api/v1/images/view/6b387b6dccc909e95a0451b0/standard/image.jpg?v=1",
+      "tags": []
+    },
+    {
+      "id": "ladepeche-rugby-4VIcNSeVU7O18E",
+      "title": "Mazères-sur-Salat. Le père Noël est passé à Mazères-Cassagne",
+      "summary": "Avant d’observer un repos bien mérité, toutes les équipes de jeunes, du Baby Rugby aux Juniors, ainsi que leurs éducateurs se sont retrouvés à la Salle des Fêtes de Cassagne, pour accueillir le Père Noël. Si les plus...",
+      "source": "La Dépêche Rugby XV",
+      "url": "https://www.ladepeche.fr/2027/01/02/le-pere-noel-est-passe-a-mazeres-cassagne-13728340.php",
+      "publishedAt": "2027-01-02T04:29:08.000Z",
+      "category": "presse-regionale",
+      "competition": "general",
+      "audioUrl": "https://images.ladepeche.fr/api/v1/images/view/6b387b7ab1a1b679b4091e4d/standard/image.jpg?v=1",
+      "tags": []
+    },
+    {
+      "id": "ladepeche-rugby-91SJYB-nih6CUD",
+      "title": "Monclar-de-Quercy. Ovale et rond, un siècle de ballon à Monclar",
+      "summary": "En 2027, le club de rugby fêtera ses 60 ans d’existence officielle, mais en réalité, l’histoire des jeux de ballon à Monclar-de-Quercy remonte à un siècle.",
+      "source": "La Dépêche Rugby XV",
+      "url": "https://www.ladepeche.fr/2027/01/02/ovale-et-rond-un-siecle-de-ballon-a-monclar-13728195.php",
+      "publishedAt": "2027-01-02T04:26:13.000Z",
+      "category": "presse-regionale",
+      "competition": "general",
+      "audioUrl": "https://images.ladepeche.fr/api/v1/images/view/6b3879981c06f4c69208a13f/standard/image.jpg?v=1",
+      "tags": []
+    },
+    {
+      "id": "sudouest-landes-7jfymAg-p7m5iV",
+      "title": "Météo du 2 janvier 2027 à Dax : une journée pluvieuse entre 5,9 et 11,6°C, avec des rafales jusqu’à 63 km/h",
+      "summary": "À Dax, ce samedi 2 janvier, aucune heure ne sera épargnée par la pluie, de minuit à 23 heures",
+      "source": "Sud Ouest Landes",
+      "url": "https://www.sudouest.fr/landes/dax/meteo-du-2-janvier-2027-a-dax-une-journee-pluvieuse-entre-5-9-et-11-60c-avec-des-rafales-jusqu-a-63-km-h-32084252.php",
+      "publishedAt": "2027-01-02T04:13:15.000Z",
+      "category": "presse-locale",
+      "competition": "general",
+      "clubSlug": "stade-montois",
+      "tags": []
+    },
+    {
+      "id": "sudouest-rugby-2vEC2iWrcO1t2z",
+      "title": "DIRECT. Top 14 : suivez Union Bordeaux-Bègles (UBB) - Perpignan en live commenté",
+      "summary": "Une semaine après s’être relancée à Castres, l’UBB doit faire le plein de points à domicile face à l’Usap, lors de la 14e journée du Top 14. Coup d’envoi à 16 h 35",
+      "source": "Sud Ouest Rugby",
+      "url": "https://www.sudouest.fr/sport/rugby/bordeaux-begles/direct-top-14-suivez-union-bordeaux-begles-ubb-perpignan-en-live-commente-32079284.php",
+      "publishedAt": "2027-01-02T04:00:00.000Z",
+      "category": "presse-regionale",
+      "competition": "general",
+      "tags": [
+        "top14"
+      ]
+    },
+    {
+      "id": "sudouest-rugby-qdKKc1nhaLmYs8",
+      "title": "DIRECT. Top 14 : suivez Stade Rochelais - Section Paloise en live commenté",
+      "summary": "Une série de trois défaites face à une de trois victoires : le Stade Rochelais reçoit Pau, ce samedi, avec l’espoir de renouer avec le succès, face à une équipe béarnaise qui étrenne son statut de leader.",
+      "source": "Sud Ouest Rugby",
+      "url": "https://www.sudouest.fr/sport/rugby/stade-rochelais/direct-top-14-suivez-stade-rochelais-section-paloise-en-live-commente-32079353.php",
+      "publishedAt": "2027-01-02T03:15:00.000Z",
+      "category": "presse-regionale",
+      "competition": "general",
+      "tags": [
+        "top14"
+      ]
+    },
     {
       "id": "rugbyrama-F3MTKtAQ5wTRzA",
       "title": "Pro D2 - \"Qualifier Nice de mercenaires, c'est un peu facile, je trouve\" : Étienne Falgoux se livre sur son départ de Clermont et son arrivée à Nissa Rugby",
@@ -754,18 +899,6 @@
       ]
     },
     {
-      "id": "ladepeche-rugby-r_3OJcPLLLmgpK",
-      "title": "ENTRETIEN. \"Les deux dernières défaites nous ont fait mal\"... Après plusieurs revers consécutifs, le SCA mise sur les vacances pour repartir sur de bonnes bases",
-      "summary": "À la trêve des confiseurs, le SCA pointe à une inhabituelle 8e place. Les Albigeois viennent d'encaisser trois défaites consécutives, dont deux lourdes face à Carcassonne à domicile et Orléans à l'extérieur....",
-      "source": "La Dépêche Rugby XV",
-      "url": "https://www.ladepeche.fr/2026/12/31/entretien-les-deux-dernieres-defaites-nous-ont-fait-mal-apres-plusieurs-revers-consecutifs-le-sca-mise-sur-les-vacances-pour-repartir-sur-de-bonnes-13722860.php",
-      "publishedAt": "2027-01-01T09:04:04.000Z",
-      "category": "presse-regionale",
-      "competition": "general",
-      "audioUrl": "https://images.ladepeche.fr/api/v1/images/view/6b328ed65412463bdd06ddae/standard/image.jpg?v=1",
-      "tags": []
-    },
-    {
       "id": "rugbyrama-URRKpqtSoFe5CX",
       "title": "Top 14 - \"J’ai découvert des facettes de chez moi qui étaient enfouies\" : Emerick Setiano se confie sur son nouveau départ à Bayonne",
       "summary": "Joueur de l'Aviron bayonnais depuis l'an passé, après onze saisons du côté de Toulon, Emerick Setiano a retrouvé un niveau intéressant et du temps de jeu au Pays basque. Avant de recevoir Toulouse, le pilier...",
@@ -912,20 +1045,6 @@
       "tags": []
     },
     {
-      "id": "ladepeche-rugby-Mv4XUxgW8PRQdW",
-      "title": "Séron. Les filles de L’USEP gâtées pour Noël",
-      "summary": "À l’occasion du repas de Noël organisé par les dirigeants de l’USEP, les joueuses de l’équipe féminine de rugby ont eu une belle surprise dans la commune de Sedze-Maubecq (64), où le club dispose d’installations...",
-      "source": "La Dépêche Rugby XV",
-      "url": "https://www.ladepeche.fr/2027/01/01/les-filles-de-lusep-gatees-pour-noel-13727064.php",
-      "publishedAt": "2027-01-01T04:29:06.000Z",
-      "category": "presse-regionale",
-      "competition": "general",
-      "audioUrl": "https://images.ladepeche.fr/api/v1/images/view/6b372884e6cf78025b0b3932/standard/image.jpg?v=1",
-      "tags": [
-        "elite1"
-      ]
-    },
-    {
       "id": "ladepeche-rugby-PVOyqpX62vTo99",
       "title": "Valence-d'Agen. Trophées du rugby amateur : l’Avenir valencien récompensé",
       "summary": "Retour sur la grande soirée annuelle du rugby amateur qui a vu le club \"ciel et blanc\" recevoir trois récompenses.",
@@ -935,30 +1054,6 @@
       "category": "presse-regionale",
       "competition": "general",
       "audioUrl": "https://images.ladepeche.fr/api/v1/images/view/6b37282712bca5d84f03ebee/standard/image.jpg?v=1",
-      "tags": []
-    },
-    {
-      "id": "ladepeche-rugby-ZoOtr3PUDxeCBG",
-      "title": "Bilan mitigé à la trêve pour un Confluent aux deux visages",
-      "summary": "Le Confluent, actuellement 5e de sa poule avec 22 points, traverse une période difficile après un début de saison prometteur. À 16 points du leader Sainte-Livrade, le club doit impérativement redresser la barre en...",
-      "source": "La Dépêche Rugby XV",
-      "url": "https://www.ladepeche.fr/2027/01/01/bilan-mitige-a-la-treve-pour-un-confluent-aux-deux-visages-13726995.php",
-      "publishedAt": "2027-01-01T04:23:09.000Z",
-      "category": "presse-regionale",
-      "competition": "general",
-      "audioUrl": "https://images.ladepeche.fr/api/v1/images/view/6b37277a5f577263fe012d30/standard/image.jpg?v=1",
-      "tags": []
-    },
-    {
-      "id": "ladepeche-rugby-MkMvSwmILmvsg9",
-      "title": "Nogaro. Les Tangos de la B, des dauphins pleins d’ambition",
-      "summary": "Leur belle première partie du championnat augure encore des victoires pour la suite de la saison. Retour sur le pré le 10 janvier.",
-      "source": "La Dépêche Rugby XV",
-      "url": "https://www.ladepeche.fr/2027/01/01/les-tangos-de-la-b-des-dauphins-pleins-dambition-13726956.php",
-      "publishedAt": "2027-01-01T04:18:11.000Z",
-      "category": "presse-regionale",
-      "competition": "general",
-      "audioUrl": "https://images.ladepeche.fr/api/v1/images/view/6b3726ed255b019e72013cd1/standard/image.jpg?v=1",
       "tags": []
     },
     {
@@ -982,19 +1077,6 @@
       "category": "presse-regionale",
       "competition": "general",
       "tags": []
-    },
-    {
-      "id": "ladepeche-rugby-1i6hImXbdfEN3_",
-      "title": "Le Racing en barrage pour le maintien",
-      "summary": "Le suspense est le carburant même de la Pro D2. Et cette saison encore, la course au maintien est folle. À mi-parcours, il faut être devin pour prétendre savoir ce qu’il se passera à l’issue des 30 journées de...",
-      "source": "La Dépêche Rugby XV",
-      "url": "https://www.ladepeche.fr/2027/01/01/le-racing-en-barrage-pour-le-maintien-13726925.php",
-      "publishedAt": "2027-01-01T04:18:09.000Z",
-      "category": "presse-regionale",
-      "competition": "general",
-      "tags": [
-        "prod2"
-      ]
     },
     {
       "id": "sudouest-landes-S8TR1PcYHgCkDk",
@@ -1086,18 +1168,6 @@
       "tags": []
     },
     {
-      "id": "sudouest-landes-ERPSl00C-ltCPm",
-      "title": "Landes : un père et son fils retrouvés morts à leur domicile dans des circonstances étranges",
-      "summary": "Un père et son fils ont été retrouvés morts ce jeudi 31 décembre à leur domicile de Duhort-Bachen. Étonnamment, les corps ne présentent aucune trace de violences, et rien ne « laisse supposer à ce stade",
-      "source": "Sud Ouest Landes",
-      "url": "https://www.sudouest.fr/faits-divers/faits-divers-dans-les-landes/info-sud-ouest-landes-un-pere-et-son-fils-retrouves-morts-a-leur-domicile-dans-des-circonstances-etranges-32073672.php",
-      "publishedAt": "2026-12-31T16:59:55.000Z",
-      "category": "presse-locale",
-      "competition": "general",
-      "clubSlug": "stade-montois",
-      "tags": []
-    },
-    {
       "id": "rugbyrama-1a4qcaA-3gs4ly",
       "title": "Insolite - \"Justice pour Jordie !\" Sept ans après son expulsion, Barrett retrouve le stade de sa mésaventure",
       "summary": "En 2019, Jordie Barrett avait écopé de 24 heures d’interdiction de stade pour avoir terminé sa bière dans les tribunes du Melbourne Cricket Ground. Ce lundi, les supporters néo-zélandais lui ont rendu un hommage pour...",
@@ -1122,19 +1192,6 @@
       "tags": []
     },
     {
-      "id": "sudouest-rugby-hrg8ZKjUS0uSbq",
-      "title": "TOP 14. « Very bad Triep », le raffut de Pierre Triep-Capdeville : « Réveillon plus grand »",
-      "summary": "Corrosif et décalé à souhait : comme chaque semaine de match de Top 14, et avant celui de la Section à La Rochelle (samedi, 14 h 30 à Marcel-Deflandre), l’ex-pilier palois nous lâche son petit billet",
-      "source": "Sud Ouest Rugby",
-      "url": "https://www.sudouest.fr/sport/rugby/section-paloise/top-14-very-bad-triep-le-raffut-de-pierre-triep-capdeville-reveillon-plus-grand-32072744.php",
-      "publishedAt": "2026-12-31T14:39:28.000Z",
-      "category": "presse-regionale",
-      "competition": "general",
-      "tags": [
-        "top14"
-      ]
-    },
-    {
       "id": "rugbyrama-NdCgx11Wyr28vt",
       "title": "Championnat des Nations 2030 - Pourquoi les réticences s'intensifient contre l’instauration du système de relégation - promotion pour l'édition 2030 ?",
       "summary": "Derrière l'enthousiasme de la première édition, le futur système de promotion-relégation du Championnat des nations divise déjà. Menacées financièrement et sportivement, plusieurs fédérations du Tier 1 veulent freiner...",
@@ -1157,20 +1214,6 @@
       "competition": "general",
       "audioUrl": "https://images.rugbyrama.fr/api/v1/images/view/6b34c851a19a25eb3807c72a/standard/image.jpg?v=12",
       "tags": [
-        "france"
-      ]
-    },
-    {
-      "id": "sudouest-rugby-p8wqw2cA58GI7-",
-      "title": "TOP 14. La Section égale son bilan sur le fond, mais régale peut-être plus sur la forme",
-      "summary": "Malgré un capital points similaire à celui de la saison passée au même stade, la Section, cette fois première, fait montre de vrais progrès dans le jeu matérialisé par les chiffres. Bilan à mi-parcours",
-      "source": "Sud Ouest Rugby",
-      "url": "https://www.sudouest.fr/sport/rugby/section-paloise/top-14-la-section-egale-son-bilan-sur-le-fond-mais-regale-peut-etre-plus-sur-la-forme-32064202.php",
-      "publishedAt": "2026-12-31T12:51:53.000Z",
-      "category": "presse-regionale",
-      "competition": "general",
-      "tags": [
-        "top14",
         "france"
       ]
     },
@@ -1445,18 +1488,6 @@
       ]
     },
     {
-      "id": "ladepeche-rugby-G4hmmaWXqEGMQg",
-      "title": "PORTRAIT. Il passe le réveillon à 20 000 kilomètres du Tarn-et-Garonne : le joueur de rugby Landry Bezombes monte des échafaudages en Australie et brille sur les terrains",
-      "summary": "Parti il y a trois ans de Montauban (Tarn-et-Garonne) pour changer d’horizon, l’ancien joueur du Racing Landry Besombes a multiplié les expériences, sans jamais échapper à l’appel du ballon ovale. Pour vivre une...",
-      "source": "La Dépêche Rugby XV",
-      "url": "https://www.ladepeche.fr/2026/12/30/portrait-il-passe-le-reveillon-a-20-000-kilometres-du-tarn-et-garonne-le-joueur-de-rugby-landry-bezombes-monte-des-echafaudages-en-australie-et-brille-13725643.php",
-      "publishedAt": "2026-12-30T20:01:03.000Z",
-      "category": "presse-regionale",
-      "competition": "general",
-      "audioUrl": "https://images.ladepeche.fr/api/v1/images/view/6b35577947a0289c6c066d9f/standard/image.jpg?v=1",
-      "tags": []
-    },
-    {
       "id": "rugbyrama-H4KopkXhTTuQ4O",
       "title": "Top 14 - \"Ce n'était qu'un match de championnat, pas une finale\", calme le manager du Stade français Paul Gustard",
       "summary": "À l'aube du début de la phase retour du Top 14, le manager du Stade Français Paul Gustard dresse un bilan lucide après deux sorties plus consistantes et l'expérience précieuse du match délocalisé au Stade de France....",
@@ -1497,20 +1528,6 @@
       "tags": [
         "top14",
         "infirmerie-discipline"
-      ]
-    },
-    {
-      "id": "ladepeche-rugby-gn5-scxIq9hvwF",
-      "title": "Stade Toulousain : \"On laisse quelques mecs au repos, mais plus par obligation que par volonté\", lance Clément Poitrenaud à propos des absences d'Antoine Dupont et de Thomas Ramos contre Bayonne",
-      "summary": "Le Stade Toulousain se rend à Bayonne dans le cadre de la 14e journée de Top 14. Pour cette rencontre, les \"rouge et noir\" devront faire sans Antoine Dupont, Thomas Ramos et plusieurs de leurs internationaux, laissés...",
-      "source": "La Dépêche Rugby XV",
-      "url": "https://www.ladepeche.fr/2026/12/30/stade-toulousain-on-laisse-quelques-mecs-au-repos-mais-plus-par-obligation-que-par-volonte-lance-clement-poitrenaud-sur-la-mise-au-repos-dantoine-13725564.php",
-      "publishedAt": "2026-12-30T18:26:42.000Z",
-      "category": "presse-regionale",
-      "competition": "general",
-      "audioUrl": "https://images.ladepeche.fr/api/v1/images/view/6b35474f960ff8c09a0bf020/standard/image.jpg?v=1",
-      "tags": [
-        "top14"
       ]
     },
     {
@@ -1591,20 +1608,6 @@
       "category": "presse",
       "competition": "general",
       "audioUrl": "https://medias.lequipe.fr/img-photo-jpg/tanginoa-halaifonua-face-a-toulouse-le-19-decembre-au-stade-de-france-a-mounic-l-equipe/1500000002693204/0:0,800:533-828-552-75/d5f31.jpg",
-      "tags": [
-        "france"
-      ]
-    },
-    {
-      "id": "ladepeche-rugby-dnqw1N8MWxvLTM",
-      "title": "Stade Toulousain : après son choc aux cervicales contre Toulouse, Tanginoa Halaifonua raconte sa \"nuit la plus effrayante\"",
-      "summary": "Près de deux semaines après son effroyable accident face aux \"Rouge et Noir\", le troisième ligne tongien du Stade Français Tanginoa Halaifonua a donné de ses nouvelles ce mercredi 30 décembre sur Instagram. Opéré avec...",
-      "source": "La Dépêche Rugby XV",
-      "url": "https://www.ladepeche.fr/2026/12/30/stade-toulousain-apres-son-choc-aux-cervicales-contre-toulouse-tanginoa-halaifonua-raconte-sa-nuit-la-plus-effrayante-13725515.php",
-      "publishedAt": "2026-12-30T16:45:03.000Z",
-      "category": "presse-regionale",
-      "competition": "general",
-      "audioUrl": "https://images.ladepeche.fr/api/v1/images/view/6b352f588a17bfd95e020e4e/standard/image.jpg?v=1",
       "tags": [
         "france"
       ]
@@ -1815,20 +1818,6 @@
       "audioUrl": "https://images.rugbyrama.fr/api/v1/images/view/6b337c0d3f300b89bc0622bc/standard/image.jpg?v=3",
       "tags": [
         "top14"
-      ]
-    },
-    {
-      "id": "ladepeche-rugby-TPtjXZGllbcmph",
-      "title": "\"Pendant deux semaines, je n'avais envie de rien, je ne parlais à personne, je ne sortais pas de chez moi...\" Matthieu Jalibert revient sur sa dépression après la Coupe du monde 2023",
-      "summary": "Invité du podcast Joli Mindset, Matthieu Jalibert est revenu sur l'épisode difficile qu'il a traversé après l'élimination de la Coupe du monde 2023 en France. Si le demi d'ouverture des Bleus estime qu'il s'agit du...",
-      "source": "La Dépêche Rugby XV",
-      "url": "https://www.ladepeche.fr/2026/12/30/pendant-deux-semaines-je-navais-envie-de-rien-je-ne-parlais-a-personne-je-ne-sortais-pas-de-chez-moi-matthieu-jalibert-revient-sur-sa-depression-apres-13724262.php",
-      "publishedAt": "2026-12-30T05:31:06.000Z",
-      "category": "presse-regionale",
-      "competition": "general",
-      "audioUrl": "https://images.ladepeche.fr/api/v1/images/view/6b33f4f3d1f51a6495029c7a/standard/image.jpg?v=1",
-      "tags": [
-        "france"
       ]
     },
     {
