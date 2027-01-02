@@ -1,6 +1,32 @@
 {
-  "updatedAt": "2027-01-01T20:27:39.947Z",
+  "updatedAt": "2027-01-02T00:31:52.520Z",
   "articles": [
+    {
+      "id": "rugbyrama-F3MTKtAQ5wTRzA",
+      "title": "Pro D2 - \"Qualifier Nice de mercenaires, c'est un peu facile, je trouve\" : Étienne Falgoux se livre sur son départ de Clermont et son arrivée à Nissa Rugby",
+      "summary": "Étienne Falgoux en rigole : jamais, à Clermont, il n'aurait pu se promener en short et en tee-shirt au mois de décembre. Assis au soleil, le pilier gauche international français (trois capes) s'est confié sur son...",
+      "source": "Rugbyrama",
+      "url": "https://www.rugbyrama.fr/2027/01/01/pro-d2-qualifier-nice-de-mercenaire-cest-un-peu-facile-je-trouve-etienne-falgoux-se-livre-sur-son-depart-de-clermont-et-son-arrivee-a-nissa-rugby-13718795.php",
+      "publishedAt": "2027-01-01T21:14:24.000Z",
+      "category": "presse",
+      "competition": "general",
+      "audioUrl": "https://images.rugbyrama.fr/api/v1/images/view/6b379a6c96feacb31601c2a5/standard/image.jpg?v=3",
+      "tags": [
+        "prod2"
+      ]
+    },
+    {
+      "id": "lequipe-rugby-n1_qW5pDyEH7RQ",
+      "title": "La Section Paloise a-t-elle franchi un cap ?",
+      "summary": "",
+      "source": "L'Équipe Rugby",
+      "url": "https://www.lequipe.fr/collection/podcasts/serie/crunch/#at_medium=RSS_feeds",
+      "publishedAt": "2027-01-01T21:05:00.000Z",
+      "category": "presse",
+      "competition": "general",
+      "audioUrl": "https://medias.lequipe.fr/img-photo-png/-/1500000000833469/0-828-552-75/0cb67.png",
+      "tags": []
+    },
     {
       "id": "sudouest-rugby-9Oqsycwnpv1eZK",
       "title": "Aviron Bayonnais : Jean-Dauger, cette terre hostile pour le Stade Toulousain",
@@ -75,20 +101,6 @@
       "audioUrl": "https://images.ladepeche.fr/api/v1/images/view/6b37de442aace8707c002b22/standard/image.jpg?v=1",
       "tags": [
         "top14"
-      ]
-    },
-    {
-      "id": "rugbyrama-F3MTKtAQ5wTRzA",
-      "title": "Pro D2 - \"Qualifier Nice de mercenaire, c'est un peu facile, je trouve\" : Étienne Falgoux se livre sur son départ de Clermont et son arrivée à Nissa Rugby",
-      "summary": "Étienne Falgoux en rigole : jamais, à Clermont, il n'aurait pu se promener en short et en tee-shirt au mois de décembre. Assis au soleil, le pilier gauche international français (trois capes) s'est confié sur son...",
-      "source": "Rugbyrama",
-      "url": "https://www.rugbyrama.fr/2027/01/01/pro-d2-qualifier-nice-de-mercenaire-cest-un-peu-facile-je-trouve-etienne-falgoux-se-livre-sur-son-depart-de-clermont-et-son-arrivee-a-nissa-rugby-13718795.php",
-      "publishedAt": "2027-01-01T18:56:02.000Z",
-      "category": "presse",
-      "competition": "general",
-      "audioUrl": "https://images.rugbyrama.fr/api/v1/images/view/6b379a6c96feacb31601c2a5/standard/image.jpg?v=3",
-      "tags": [
-        "prod2"
       ]
     },
     {
@@ -793,8 +805,8 @@
     },
     {
       "id": "sudouest-landes-tCJhyrYqmT56mC",
-      "title": "DIRECT. Tempête Eric : la Gironde et les Landes en vigilance rouge, un homme blessé par une chute d’arbre, cinq records mensuels de vent battus... Suivez l’évolution de la situation",
-      "summary": "La tempête Eric balaie une grande partie de la France ce vendredi 1er janvier. Qualifiée de “bombe météorologique” par Météo-France, elle arrive par la pointe bretonne, où le vent souffle en rafales de",
+      "title": "Tempête Eric : un homme blessé par une chute d’arbre en Gironde, quatre départements du Sud-Ouest en vigilance samedi pour les pluies et risques de crues",
+      "summary": "La tempête Eric s’est traduite par de violentes rafales qui ont balayé le littoral atlantique vendredi. Samedi, les Landes et la Gironde sont placés en vigilance rouge pour les pluies et le risque de crue",
       "source": "Sud Ouest Landes",
       "url": "https://www.sudouest.fr/environnement/meteo/intemperies/tempetes/direct-tempete-eric-premieres-rafales-a-plus-de-100km-h-sur-la-pointe-bretonne-64-departements-en-vigilance-orange-bombe-meteorologique-suivez-l-evolution-ce-vendredi-1er-janvier-32076680.php",
       "publishedAt": "2027-01-01T06:24:39.000Z",
@@ -1927,20 +1939,6 @@
       "tags": []
     },
     {
-      "id": "rmc-rugby-JAqZt2RPuCOCyf",
-      "title": "\"J'étais limite en dépression\": les confessions poignantes de Jalibert sur l'après-Coupe du monde 2023",
-      "summary": "Trois ans après le quart de finale de Coupe du monde perdu face à l'Afrique du Sud, Matthieu Jalibert est revenu sur cette élimination et sur la façon dont il a géré la déception, dans le podcast Joli Mindset. L'ouvreur de l'Union Bordeaux-Bègles, 28 ans, assure que c'était le moment le plus difficile de sa carrière avec le XV de France ou en club.",
-      "source": "RMC Sport Rugby",
-      "url": "https://rmcsport.bfmtv.com/rugby/xv-de-france/j-etais-limite-en-depression-les-confessions-poignantes-de-jalibert-sur-l-apres-coupe-du-monde-2023_AV-202612290361.html",
-      "publishedAt": "2026-12-29T16:20:16.000Z",
-      "category": "presse",
-      "competition": "general",
-      "audioUrl": "https://io-fsly-bfmtv.cdn.nextradiotv.com/GTtfhbsYC2Ou3u8PZN7wxsXa3S4=/0x106:2048x1258/800x0/images/Matthieu-Jalibert-avec-le-XV-de-France-contre-le-Japon-en-juillet-2026-2365895.jpg",
-      "tags": [
-        "france"
-      ]
-    },
-    {
       "id": "rmc-rugby-mQmhI7md6KngzZ",
       "title": "Matthieu Jalibert",
       "summary": "Matthieu Jalibert est né le 6 novembre 1998 à Saint-Germain-en-Laye. Il est rugbymen international français de rugby à XV et peut évoluer en demi d’ouverture et en arrière. Joueur de l’Union Bordeaux Bègles, son premier tournoi avec les Bleus est le tournoi des six nations en 2018.",
@@ -1950,6 +1948,20 @@
       "category": "presse",
       "competition": "general",
       "audioUrl": "https://io-fsly-bfmtv.cdn.nextradiotv.com/R_Hzj-_WCUgyrhgkYPhr4QQc-Xo=/0x40:768x472/800x0/images/L-ouvreur-du-XV-de-France-Matthieu-Jalibert-contre-l-Argentine-au-Stade-de-France-le-6-novembre-2021-1165244.jpg",
+      "tags": [
+        "france"
+      ]
+    },
+    {
+      "id": "rmc-rugby-JAqZt2RPuCOCyf",
+      "title": "\"J'étais limite en dépression\": les confessions poignantes de Jalibert sur l'après-Coupe du monde 2023",
+      "summary": "Trois ans après le quart de finale de Coupe du monde perdu face à l'Afrique du Sud, Matthieu Jalibert est revenu sur cette élimination et sur la façon dont il a géré la déception, dans le podcast Joli Mindset. L'ouvreur de l'Union Bordeaux-Bègles, 28 ans, assure que c'était le moment le plus difficile de sa carrière avec le XV de France ou en club.",
+      "source": "RMC Sport Rugby",
+      "url": "https://rmcsport.bfmtv.com/rugby/xv-de-france/j-etais-limite-en-depression-les-confessions-poignantes-de-jalibert-sur-l-apres-coupe-du-monde-2023_AV-202612290361.html",
+      "publishedAt": "2026-12-29T16:20:16.000Z",
+      "category": "presse",
+      "competition": "general",
+      "audioUrl": "https://io-fsly-bfmtv.cdn.nextradiotv.com/GTtfhbsYC2Ou3u8PZN7wxsXa3S4=/0x106:2048x1258/800x0/images/Matthieu-Jalibert-avec-le-XV-de-France-contre-le-Japon-en-juillet-2026-2365895.jpg",
       "tags": [
         "france"
       ]
@@ -2895,6 +2907,20 @@
       ]
     },
     {
+      "id": "rmc-rugby-pg0co13wItFteY",
+      "title": "RC Toulonnais",
+      "summary": "Club phare du rugby français dans les années 1980 et au début des années 1990, le Rugby Club Toulonnais a ensuite connu des années de galère, avant de retrouver l’élite à la fin des années 2000. Depuis, le club du charismatique président Mourad Boudjellal a retrouvé sa place au sommet du rugby tricolore et même européen, avec une double victoire en H Cup (2013 et 2014) et le doublé Top 14-Coupe d’Europe la saison der",
+      "source": "RMC Sport Rugby",
+      "url": "https://rmcsport.bfmtv.com/rugby/rc-toulonnais_DN-201503070179.html",
+      "publishedAt": "2026-12-27T16:39:41.000Z",
+      "category": "presse",
+      "competition": "general",
+      "audioUrl": "https://io-fsly-bfmtv.cdn.nextradiotv.com/BQ_IY3aAVGU3Paei4Ic5o7CE3ng=/0x75:800x525/800x0/images/-675468.jpg",
+      "tags": [
+        "top14"
+      ]
+    },
+    {
       "id": "rmc-rugby-NsUBLc43wk_0-Y",
       "title": "Stade Toulousain",
       "summary": "Le Stade Toulousain est le club de rugby de Toulouse et évolue en Top 14, première division du championnat de France. Il a remporté 25 fois le Bouclier de Brennus, qui marque le titre de champion de France, et six fois la Champions Cup, la plus prestigieuse des coupes d'Europe. Le stade où évolue le club est Ernest-Wallon. Ugo Mola entraîne le club depuis 2015 et son joueur phare est Antoine Dupont.",
@@ -2910,20 +2936,6 @@
       ]
     },
     {
-      "id": "rmc-rugby-pg0co13wItFteY",
-      "title": "RC Toulonnais",
-      "summary": "Club phare du rugby français dans les années 1980 et au début des années 1990, le Rugby Club Toulonnais a ensuite connu des années de galère, avant de retrouver l’élite à la fin des années 2000. Depuis, le club du charismatique président Mourad Boudjellal a retrouvé sa place au sommet du rugby tricolore et même européen, avec une double victoire en H Cup (2013 et 2014) et le doublé Top 14-Coupe d’Europe la saison der",
-      "source": "RMC Sport Rugby",
-      "url": "https://rmcsport.bfmtv.com/rugby/rc-toulonnais_DN-201503070179.html",
-      "publishedAt": "2026-12-27T16:39:41.000Z",
-      "category": "presse",
-      "competition": "general",
-      "audioUrl": "https://io-fsly-bfmtv.cdn.nextradiotv.com/BQ_IY3aAVGU3Paei4Ic5o7CE3ng=/0x75:800x525/800x0/images/-675468.jpg",
-      "tags": [
-        "top14"
-      ]
-    },
-    {
       "id": "lequipe-rugby-icqM9Lrz7oLG9V",
       "title": "« On s'est vraiment senti chez nous » : les adieux du Racing 92 à l'Arena, après neuf ans dans son impressionnant stade fermé",
       "summary": "Après neuf ans de résidence, le Racing quitte son gigantesque stade fermé sur un dernier derby face au Stade Français ce dimanche (18h05). Retour, un peu nostalgique, sur les années « Arena ».",
@@ -2935,20 +2947,6 @@
       "audioUrl": "https://medias.lequipe.fr/img-photo-jpg/le-racing-ici-contre-castres-en-janvier-2025-va-faire-ses-adieux-a-l-arena-ce-dimanche-apres-neuf-an/1500000002691222/210:107,1987:1292-828-552-75/5ce5b.jpg",
       "tags": [
         "transferts"
-      ]
-    },
-    {
-      "id": "lequipe-rugby-KE5ZWixDoTOjcm",
-      "title": "Pau préserve son invincibilité à domicile contre Clermont et sera champion d'automne en Top 14",
-      "summary": "La Section Paloise n'a pas brillé, mais a assuré une nouvelle victoire au stade du Hameau ce dimanche contre Clermont (30-26). Avec huit points d'avance sur le Stade Toulousain, les Béarnais sont certains d'être champions d'automne ce dimanche soir, peu importe le résultat de Toulouse-Toulon. L'ASM repart avec un bon point.",
-      "source": "L'Équipe Rugby",
-      "url": "https://www.lequipe.fr/Rugby/Actualites/Pau-preserve-son-invincibilite-a-domicile-contre-clermont-et-sera-champion-d-automne-en-top-14/1753388#at_medium=RSS_feeds",
-      "publishedAt": "2026-12-27T14:56:30.000Z",
-      "category": "presse",
-      "competition": "general",
-      "audioUrl": "https://medias.lequipe.fr/img-photo-png/-/1500000000833469/0-828-552-75/0cb67.png",
-      "tags": [
-        "top14"
       ]
     }
   ]
